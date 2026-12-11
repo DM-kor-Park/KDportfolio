@@ -38,6 +38,17 @@
       background-size: 40px 40px;
     }
 
+    /* ⭐️ 건축 모노라인 SVG 아이콘 시스템 ⭐️ */
+    .arch-ico {
+      display: inline-block;
+      width: 1.55em;
+      height: 1.55em;
+      vertical-align: -0.34em;
+      margin-right: 0.15em;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.16));
+    }
+
     /* ⭐️ 로즈 그라데이션 A (버튼 & 포인트 배지) ⭐️ */
     .btn-rose-grad {
       background: linear-gradient(135deg, #E11D48 0%, #FB7185 50%, #F97316 100%);
@@ -215,33 +226,33 @@
               class="editor-only px-3.5 py-2 rounded-xl bg-zinc-100 hover:bg-zinc-900 hover:text-white border border-zinc-300 text-zinc-900 text-xs font-bold tracking-wider transition-all flex items-center gap-1.5 cursor-pointer"
               title="대문(홈) 상단 배지, 메인 슬로건 및 소개글을 직접 수정합니다"
             >
-              <span>🏠 대문 문구 수정</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2.5 21.5,9.5 12,14 2.5,9.5" fill="#FB7185"/><polygon points="4.5,10.5 12,14 12,21.5 4.5,18" fill="#F4F4F5"/><polygon points="19.5,10.5 12,14 12,21.5 19.5,18" fill="#D4D4D8"/><polygon points="9.5,15.5 12,16.8 12,21.5 9.5,20.2" fill="#E11D48"/></svg> 대문 문구 수정</span>
             </button>
             <button 
               onclick="openResumeModal('resume')"
               class="editor-only px-3.5 py-2 rounded-xl bg-zinc-100 hover:bg-zinc-900 hover:text-white border border-zinc-300 text-zinc-900 text-xs font-bold tracking-wider transition-all flex items-center gap-1.5 cursor-pointer"
               title="이력서와 자기소개서 세부 내용을 실시간으로 직접 수정합니다"
             >
-              <span>✏️ 이력서·자소서 편집</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3.5l4 4L9 19l-5.5 1.5L5 15L16.5 3.5z" fill="#FB923C"/><path d="M16.5 3.5l4 4-2.5 2.5-4-4 2.5-2.5z" fill="#E11D48"/><polygon points="5,15 9,19 3.5,20.5" fill="#27272A"/><path d="M14 6l4 4" stroke="#FFF7ED" stroke-width="1.2"/></svg> 이력서·자소서 편집</span>
             </button>
             <button 
               onclick="exportCurrentWebsiteHTML()"
               class="editor-only px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold tracking-wider transition-all flex items-center gap-1.5 shadow-sm cursor-pointer"
               title="현재까지 수정한 모든 내용이 영구 반영된 최신 index.html 파일을 다운로드합니다"
             >
-              <span>💾 수정본 영구 저장</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="#10B981"/><rect x="6.5" y="3" width="10" height="6.5" rx="1" fill="#ECFDF5"/><rect x="6.5" y="13" width="11" height="8" rx="1.5" fill="#047857"/><rect x="13" y="4.5" width="2" height="3.5" rx="0.6" fill="#059669"/></svg> 수정본 영구 저장</span>
             </button>
             <button 
               onclick="generatePDF('resume')"
-              class="px-4 py-2 rounded-xl bg-white border border-zinc-300 text-zinc-900 text-xs font-bold tracking-wider hover:border-zinc-900 hover:bg-zinc-50 transition-all flex items-center gap-1.5 cursor-pointer"
+              class="px-5 py-2.5 rounded-xl bg-white border border-zinc-300 text-zinc-900 text-[13px] font-bold tracking-wider hover:border-zinc-900 hover:bg-zinc-50 transition-all flex items-center gap-2 cursor-pointer"
             >
-              <span>📄 이력서·자소서 다운로드</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> 이력서·자소서 다운로드</span>
             </button>
             <button 
               onclick="generatePDF('portfolio')"
-              class="px-4 py-2 rounded-xl btn-rose-grad text-xs font-bold tracking-wider flex items-center gap-1.5 shadow-sm cursor-pointer"
+              class="px-5 py-2.5 rounded-xl btn-rose-grad text-[13px] font-bold tracking-wider flex items-center gap-2 shadow-sm cursor-pointer"
             >
-              <span>📥 포트폴리오 다운로드</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="15" width="18" height="6" rx="2.5" fill="#27272A"/><rect x="3" y="14" width="18" height="5" rx="2.5" fill="#52525B"/><path d="M12 3v10" stroke="#FB7185" stroke-width="3" stroke-linecap="round"/><polygon points="7,10 17,10 12,15.5" fill="#E11D48"/></svg> 포트폴리오 다운로드</span>
             </button>
           </div>
         </nav>
@@ -292,7 +303,7 @@
             <a
               href="#portfolio"
               onclick="event.stopPropagation()"
-              class="shrink-0 px-6 py-3.5 rounded-xl btn-rose-grad text-xs font-bold tracking-wider uppercase shadow-lg inline-flex items-center justify-center gap-2 self-start lg:self-end"
+              class="shrink-0 px-7 py-4 rounded-xl btn-rose-grad text-sm font-bold tracking-wider uppercase shadow-lg inline-flex items-center justify-center gap-2 self-start lg:self-end"
             >
               <span>05 WORKS 보기 ↓</span>
             </a>
@@ -308,22 +319,22 @@
               언제나 활기차고 긍정적인 에너지로 팀과 함께 좋은 공간을 만들어 가겠습니다.
             </p>
 
-            <div class="flex flex-wrap items-center gap-2.5">
-              <button onclick="generatePDF('portfolio', true)" class="px-4 py-2.5 rounded-xl bg-zinc-50 border border-zinc-300 text-zinc-900 text-xs font-bold hover:bg-zinc-100 cursor-pointer">포트폴리오 미리보기</button>
-              <button onclick="generatePDF('resume', true)" class="px-4 py-2.5 rounded-xl bg-zinc-50 border border-zinc-300 text-zinc-900 text-xs font-bold hover:bg-zinc-100 cursor-pointer">이력서·자소서 미리보기</button>
+            <div class="flex flex-wrap items-center gap-3">
+              <button onclick="generatePDF('portfolio', true)" class="px-5 py-3 rounded-xl bg-zinc-50 border border-zinc-300 text-zinc-900 text-[13px] font-bold hover:bg-zinc-100 cursor-pointer">포트폴리오 미리보기</button>
+              <button onclick="generatePDF('resume', true)" class="px-5 py-3 rounded-xl bg-zinc-50 border border-zinc-300 text-zinc-900 text-[13px] font-bold hover:bg-zinc-100 cursor-pointer">이력서·자소서 미리보기</button>
 
               <button
                 onclick="generatePDF('portfolio')"
-                class="px-4 py-2.5 rounded-xl btn-rose-grad text-xs font-bold tracking-wider uppercase shadow-sm inline-flex items-center gap-1.5 cursor-pointer"
+                class="px-5 py-3 rounded-xl btn-rose-grad text-[13px] font-bold tracking-wider uppercase shadow-sm inline-flex items-center gap-2 cursor-pointer"
               >
-                <span>📥 포트폴리오 북 PDF</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="15" width="18" height="6" rx="2.5" fill="#27272A"/><rect x="3" y="14" width="18" height="5" rx="2.5" fill="#52525B"/><path d="M12 3v10" stroke="#FB7185" stroke-width="3" stroke-linecap="round"/><polygon points="7,10 17,10 12,15.5" fill="#E11D48"/></svg> 포트폴리오 북 PDF</span>
               </button>
 
               <button
                 onclick="generatePDF('resume')"
-                class="px-4 py-2.5 rounded-xl bg-white hover:bg-zinc-100 border border-zinc-300 text-zinc-900 text-xs font-bold tracking-wider uppercase transition-all inline-flex items-center gap-1.5 cursor-pointer"
+                class="px-5 py-3 rounded-xl bg-white hover:bg-zinc-100 border border-zinc-300 text-zinc-900 text-[13px] font-bold tracking-wider uppercase transition-all inline-flex items-center gap-2 cursor-pointer"
               >
-                <span>📄 이력서·자소서 PDF</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> 이력서·자소서 PDF</span>
               </button>
 
               <button
@@ -331,7 +342,7 @@
                 class="editor-only px-4 py-2.5 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-zinc-900 text-xs font-bold tracking-wider uppercase transition-all inline-flex items-center gap-1.5 border border-zinc-300 cursor-pointer"
                 title="대문(홈) 상단 배지, 메인 슬로건 및 소개글을 직접 수정합니다"
               >
-                <span>🏠 대문 문구 수정</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2.5 21.5,9.5 12,14 2.5,9.5" fill="#FB7185"/><polygon points="4.5,10.5 12,14 12,21.5 4.5,18" fill="#F4F4F5"/><polygon points="19.5,10.5 12,14 12,21.5 19.5,18" fill="#D4D4D8"/><polygon points="9.5,15.5 12,16.8 12,21.5 9.5,20.2" fill="#E11D48"/></svg> 대문 문구 수정</span>
               </button>
               
               <button
@@ -339,7 +350,7 @@
                 class="editor-only px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-zinc-950 text-xs font-bold tracking-wider uppercase transition-all inline-flex items-center gap-1.5 cursor-pointer"
                 title="이력서와 자기소개서 세부 내용을 실시간으로 직접 수정합니다"
               >
-                <span>✏️ 이력서·자소서 수정</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3.5l4 4L9 19l-5.5 1.5L5 15L16.5 3.5z" fill="#FB923C"/><path d="M16.5 3.5l4 4-2.5 2.5-4-4 2.5-2.5z" fill="#E11D48"/><polygon points="5,15 9,19 3.5,20.5" fill="#27272A"/><path d="M14 6l4 4" stroke="#FFF7ED" stroke-width="1.2"/></svg> 이력서·자소서 수정</span>
               </button>
             </div>
           </div>
@@ -382,7 +393,7 @@
               class="editor-only px-4 py-2 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-amber-300 hover:text-white text-xs font-mono font-bold transition-all flex items-center gap-1.5 cursor-pointer"
               title="새로운 프로젝트를 포트폴리오에 추가합니다"
             >
-              <span>➕</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg></span>
               <span>새 프로젝트 추가</span>
             </button>
             <button 
@@ -466,18 +477,18 @@
               <button 
                 type="button" 
                 onclick="openResumeModal('resume')"
-                class="editor-only w-full py-3.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-zinc-950 font-bold text-center uppercase tracking-wider transition-colors shadow-sm flex items-center justify-center gap-2 cursor-pointer"
+                class="editor-only w-full py-4 rounded-xl bg-amber-400 hover:bg-amber-300 text-zinc-950 text-sm font-bold text-center uppercase tracking-wider transition-colors shadow-sm flex items-center justify-center gap-2 cursor-pointer"
                 title="이력서 인적사항, 학력, 자격증, 소프트웨어 역량 및 자기소개서 4개 항목을 직접 수정합니다"
               >
-                <span>✏️ 이력서 &amp; 자기소개서 내용 직접 수정하기</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3.5l4 4L9 19l-5.5 1.5L5 15L16.5 3.5z" fill="#FB923C"/><path d="M16.5 3.5l4 4-2.5 2.5-4-4 2.5-2.5z" fill="#E11D48"/><polygon points="5,15 9,19 3.5,20.5" fill="#27272A"/><path d="M14 6l4 4" stroke="#FFF7ED" stroke-width="1.2"/></svg> 이력서 &amp; 자기소개서 내용 직접 수정하기</span>
               </button>
               
               <button 
                 type="button" 
                 onclick="generatePDF('resume')"
-                class="w-full py-3.5 rounded-xl bg-zinc-950 text-white font-bold text-center uppercase tracking-wider hover:bg-rose-600 transition-colors shadow-sm flex items-center justify-center gap-2 cursor-pointer"
+                class="w-full py-4 rounded-xl bg-zinc-950 text-white text-sm font-bold text-center uppercase tracking-wider hover:bg-rose-600 transition-colors shadow-sm flex items-center justify-center gap-2 cursor-pointer"
               >
-                <span>📄 신입 이력서 &amp; 자기소개서 다운로드</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> 신입 이력서 &amp; 자기소개서 다운로드</span>
               </button>
 
               <button 
@@ -485,11 +496,11 @@
                 onclick="generatePDF('portfolio')"
                 class="w-full py-3.5 rounded-xl bg-white border border-zinc-300 text-zinc-900 font-bold text-center uppercase tracking-wider hover:border-zinc-950 hover:bg-zinc-50 transition-colors flex items-center justify-center gap-2 shadow-2xs cursor-pointer"
               >
-                <span>📥 포트폴리오 북 다운로드</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="15" width="18" height="6" rx="2.5" fill="#27272A"/><rect x="3" y="14" width="18" height="5" rx="2.5" fill="#52525B"/><path d="M12 3v10" stroke="#FB7185" stroke-width="3" stroke-linecap="round"/><polygon points="7,10 17,10 12,15.5" fill="#E11D48"/></svg> 포트폴리오 북 다운로드</span>
               </button>
               
               <span class="text-[11px] text-zinc-400 block text-center">
-                💡 수정하신 모든 내용이 실시간으로 A4 인쇄물과 웹 화면에 100% 반영됩니다.
+                <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 수정하신 모든 내용이 실시간으로 A4 인쇄물과 웹 화면에 100% 반영됩니다.
               </span>
             </div>
           </div>
@@ -515,7 +526,7 @@
             <span class="font-mono font-bold text-zinc-500 shrink-0">폰트:</span>
             <select id="preview-font-select" onchange="setPrintFont(this.value)" class="bg-transparent text-zinc-900 font-bold focus:outline-none cursor-pointer text-xs" aria-label="출력 폰트 선택"></select>
           </div>
-          <button type="button" onclick="savePrintSettings()" class="rounded-lg bg-emerald-600 hover:bg-emerald-500 px-3.5 py-2 text-xs sm:text-sm font-bold text-white shadow-sm cursor-pointer transition-colors" title="현재 선택한 레이아웃·표지·목차·용지·폰트를 저장하여 포트폴리오 다운로드에 바로 적용합니다">💾 설정 저장</button>
+          <button type="button" onclick="savePrintSettings()" class="rounded-lg bg-emerald-600 hover:bg-emerald-500 px-3.5 py-2 text-xs sm:text-sm font-bold text-white shadow-sm cursor-pointer transition-colors" title="현재 선택한 레이아웃·표지·목차·용지·폰트를 저장하여 포트폴리오 다운로드에 바로 적용합니다"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="#10B981"/><rect x="6.5" y="3" width="10" height="6.5" rx="1" fill="#ECFDF5"/><rect x="6.5" y="13" width="11" height="8" rx="1.5" fill="#047857"/><rect x="13" y="4.5" width="2" height="3.5" rx="0.6" fill="#059669"/></svg> 설정 저장</button>
           <button id="preview-print-btn" class="rounded-lg btn-rose-grad px-4 py-2 text-xs sm:text-sm font-bold shadow-sm cursor-pointer">인쇄·PDF 저장</button>
           <button onclick="closePreview()" class="rounded-lg border border-zinc-300 px-4 py-2 text-xs sm:text-sm font-bold text-zinc-900 hover:bg-zinc-100 cursor-pointer" aria-label="미리보기 닫기">닫기</button>
         </div>
@@ -596,7 +607,7 @@
                 class="flex items-center gap-1.5 px-3 py-1.5 text-xs font-mono font-bold transition-all shadow-xs bg-stone-800 md:bg-stone-900 text-white cursor-pointer"
                 title="3D 렌더 투시도 구역으로 이동"
               >
-                <span>🖼️ 3D</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 21,7 12,12 3,7" fill="#FDBA74"/><polygon points="3,7 12,12 12,22 3,17" fill="#FB7185"/><polygon points="21,7 12,12 12,22 21,17" fill="#BE123C"/><polygon points="12,2 21,7 12,12 3,7" fill="#FFFFFF" opacity="0.25"/><path d="M12 12v10M12 12L3 7M12 12l9-5" stroke="#FFFFFF" stroke-width="0.9" opacity="0.6"/></svg> 3D</span>
                 <span id="modal-badge-count-3d" class="text-[10px] px-1.5 py-0.5 bg-stone-700 md:bg-stone-800 text-stone-200 font-semibold font-mono">2컷</span>
               </button>
               <button 
@@ -606,7 +617,7 @@
                 class="flex items-center gap-1.5 px-3 py-1.5 text-xs font-mono font-bold transition-all text-stone-400 md:text-stone-700 hover:bg-stone-800 md:hover:bg-stone-200 cursor-pointer"
                 title="2D CAD 실시도면 구역으로 이동"
               >
-                <span>📐 2D</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,3 22,8.5 12,14 2,8.5" fill="#F4F4F5"/><polygon points="2,8.5 12,14 12,17.5 2,12" fill="#D4D4D8"/><polygon points="22,8.5 12,14 12,17.5 22,12" fill="#A1A1AA"/><polygon points="12,5.5 18.5,9 12,12.5 5.5,9" fill="#FDA4AF"/><polygon points="12,5.5 15.5,7.4 12,9.3 8.5,7.4" fill="#E11D48"/><path d="M12 14V17.5M2 8.5L12 14L22 8.5" stroke="#18181B" stroke-width="0.9" fill="none" opacity="0.35"/></svg> 2D</span>
                 <span id="modal-badge-count-2d" class="text-[10px] px-1.5 py-0.5 bg-stone-800 md:bg-stone-200 text-stone-300 md:text-stone-700 font-semibold font-mono">3종</span>
               </button>
             </div>
@@ -643,7 +654,7 @@
                 class="editor-only flex items-center gap-1 px-2.5 py-1.5 text-xs font-mono font-medium text-stone-700 hover:text-stone-950 bg-stone-100 hover:bg-stone-200 border border-stone-300 transition-colors cursor-pointer"
                 title="도면을 추가하거나 필요 없는 도면을 제외(숨김)합니다"
               >
-                <span>⚙️ 도면 추가/제외</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="8.5" cy="6.5" r="3" fill="#E11D48"/><circle cx="8.5" cy="6.5" r="1.2" fill="#FFF1F2"/><rect x="3" y="10.5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="15.5" cy="12" r="3" fill="#27272A"/><circle cx="15.5" cy="12" r="1.2" fill="#F4F4F5"/><rect x="3" y="16" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="10.5" cy="17.5" r="3" fill="#FB923C"/><circle cx="10.5" cy="17.5" r="1.2" fill="#FFF7ED"/></svg> 도면 추가/제외</span>
               </button>
             </div>
           </div>
@@ -672,7 +683,7 @@
                 class="hidden px-2.5 py-1.5 bg-stone-800 hover:bg-stone-700 text-stone-200 font-mono font-bold text-xs items-center gap-1.5 shadow-sm transition-colors border border-stone-600 cursor-pointer"
                 title="현재 보고 있는 3D 렌더를 이 프로젝트의 대표 메인 썸네일로 지정합니다"
               >
-                <span>⭐ 대표 썸네일로 지정</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 대표 썸네일로 지정</span>
               </button>
               
               <!-- ⭐️ [2D 도면 열람 중 원클릭 제외 버튼] ⭐️ -->
@@ -683,7 +694,7 @@
                 class="hidden px-2.5 py-1.5 bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-300 font-mono font-bold text-xs items-center gap-1 shadow-sm transition-colors cursor-pointer"
                 title="이 2D 도면을 포트폴리오 및 미리보기에서 제외(숨김)합니다"
               >
-                <span>🚫 이 도면 제외</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#E11D48"/><circle cx="12" cy="12" r="6.5" fill="#FFF1F2"/><path d="M7.5 7.5l9 9" stroke="#E11D48" stroke-width="2.4" stroke-linecap="round"/></svg> 이 도면 제외</span>
               </button>
 
               <input type="file" id="direct-viewer-file-input" accept="image/*,.svg" class="hidden" onchange="onDirectViewerFileSelected(event)">
@@ -693,7 +704,7 @@
                 class="px-2.5 py-1.5 bg-stone-900 text-white hover:bg-stone-800 text-xs font-mono font-bold flex items-center gap-1 shadow-sm transition-colors border border-stone-800 cursor-pointer"
                 title="현재 열려있는 도면 또는 이미지를 내 파일로 바로 교체합니다"
               >
-                <span>📤 파일 교체</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="15" width="18" height="6" rx="2.5" fill="#27272A"/><rect x="3" y="14" width="18" height="5" rx="2.5" fill="#52525B"/><path d="M12 14V5" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/><polygon points="7,8.5 17,8.5 12,3" fill="#0284C7"/></svg> 파일 교체</span>
               </button>
               <button 
                 type="button"
@@ -701,7 +712,7 @@
                 class="px-2.5 py-1.5 bg-white text-stone-800 hover:bg-stone-50 border border-stone-300 text-xs font-mono font-semibold flex items-center gap-1 shadow-sm transition-colors cursor-pointer"
                 title="이 프로젝트의 3D 렌더 다중 추가 및 2D 도면 자율 추가/빼기(제외)를 관리합니다"
               >
-                <span>⚙️ 전체 관리</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="8.5" cy="6.5" r="3" fill="#E11D48"/><circle cx="8.5" cy="6.5" r="1.2" fill="#FFF1F2"/><rect x="3" y="10.5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="15.5" cy="12" r="3" fill="#27272A"/><circle cx="15.5" cy="12" r="1.2" fill="#F4F4F5"/><rect x="3" y="16" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="10.5" cy="17.5" r="3" fill="#FB923C"/><circle cx="10.5" cy="17.5" r="1.2" fill="#FFF7ED"/></svg> 전체 관리</span>
               </button>
             </div>
           </div>
@@ -735,7 +746,7 @@
             
             <!-- ⭐️ 2D CAD 4대 도면 검증 체계 퀵링크 ⭐️ -->
             <div class="border-b border-stone-200 pb-3 space-y-2">
-              <span class="text-stone-400 block font-mono">📐 2D CAD 실시도면 4종 체계:</span>
+              <span class="text-stone-400 block font-mono"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,3 22,8.5 12,14 2,8.5" fill="#F4F4F5"/><polygon points="2,8.5 12,14 12,17.5 2,12" fill="#D4D4D8"/><polygon points="22,8.5 12,14 12,17.5 22,12" fill="#A1A1AA"/><polygon points="12,5.5 18.5,9 12,12.5 5.5,9" fill="#FDA4AF"/><polygon points="12,5.5 15.5,7.4 12,9.3 8.5,7.4" fill="#E11D48"/><path d="M12 14V17.5M2 8.5L12 14L22 8.5" stroke="#18181B" stroke-width="0.9" fill="none" opacity="0.35"/></svg> 2D CAD 실시도면 4종 체계:</span>
               <div id="modal-cad-list" class="space-y-1.5 font-mono text-[11px]"></div>
             </div>
 
@@ -782,7 +793,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
           <div class="sm:col-span-7 flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-2">
             <label class="text-xs font-mono font-bold text-amber-300 shrink-0 flex items-center gap-1">
-              <span>🏷️ 프로젝트 명:</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h6.8a2 2 0 0 1 1.4.6l8 8a2 2 0 0 1 0 2.8l-5.3 5.3a2 2 0 0 1-2.8 0l-8-8a2 2 0 0 1-.6-1.4V4.5z" fill="#FB7185"/><circle cx="8" cy="8" r="1.8" fill="#FFFFFF"/></svg> 프로젝트 명:</span>
             </label>
             <input 
               type="text" 
@@ -794,7 +805,7 @@
           </div>
           <div class="sm:col-span-5 flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-2">
             <label class="text-xs font-mono font-bold text-amber-300 shrink-0 flex items-center gap-1">
-              <span>📂 공간 분류:</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H10l2 2.5h6.5A2.5 2.5 0 0 1 21 9v9.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-12z" fill="#F59E0B"/><rect x="3" y="8.5" width="18" height="12.5" rx="2.5" fill="#FBBF24"/></svg> 공간 분류:</span>
             </label>
             <input 
               type="text" 
@@ -810,7 +821,7 @@
         <div class="bg-stone-900/90 border border-stone-700/80 p-2.5 rounded flex flex-col lg:flex-row lg:items-center justify-between gap-3 text-xs">
           <div class="flex flex-wrap items-center gap-2">
             <span class="font-mono font-bold text-amber-300 flex items-center gap-1">
-              <span>📐 면적·평수 자동 계산:</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2.5 21,7.5 12,12.5 3,7.5" fill="#93C5FD"/><polygon points="3,7.5 12,12.5 12,21.5 3,16.5" fill="#2563EB"/><polygon points="21,7.5 12,12.5 12,21.5 21,16.5" fill="#1E3A8A"/><path d="M7.5 7.5h9M12 5v5" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/></svg> 면적·평수 자동 계산:</span>
             </span>
             <div class="flex items-center gap-1 bg-stone-950 px-2.5 py-1 border border-stone-700">
               <span class="text-[11px] font-mono text-stone-400">면적:</span>
@@ -850,7 +861,7 @@
 
           <div class="flex items-center gap-2 justify-between lg:justify-end shrink-0">
             <span id="studio-meta-save-badge" class="px-2.5 py-1 text-[11px] font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 rounded flex items-center gap-1">
-              <span>🟢 실시간 자동 반영</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 실시간 자동 반영</span>
             </span>
             <button 
               type="button" 
@@ -867,7 +878,7 @@
         <div class="bg-stone-900/90 border border-stone-700/80 p-2.5 rounded space-y-2 text-xs">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
             <label class="font-mono font-bold text-amber-300 flex items-center gap-1.5">
-              <span>📝 공간 기획 의도 및 콘셉트 (브랜드 &amp; 공간 해설):</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> 공간 기획 의도 및 콘셉트 (브랜드 &amp; 공간 해설):</span>
             </label>
             <div class="flex flex-wrap items-center gap-2">
               <button 
@@ -876,7 +887,7 @@
                 class="px-2 py-1 bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-400/40 rounded font-mono font-bold text-[11px] flex items-center gap-1 cursor-pointer transition-colors"
                 title="현재 작성된 콘셉트 문장을 사람이 쓴 듯한 자연스러운 실무 건축가 문장으로 교정/교열합니다"
               >
-                <span>✨ 사람이 쓴 듯한 AI 교정</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 사람이 쓴 듯한 AI 교정</span>
               </button>
               <button 
                 type="button" 
@@ -884,7 +895,7 @@
                 class="text-amber-400 hover:text-amber-300 font-mono font-bold text-[11px] underline flex items-center gap-1 cursor-pointer"
                 title="명칭과 공간 분류에 맞춰 기획 콘셉트만 자동 작성합니다"
               >
-                <span>✨ 기획 콘셉트 자동 작성</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 기획 콘셉트 자동 작성</span>
               </button>
               <button 
                 type="button" 
@@ -892,7 +903,7 @@
                 class="px-2.5 py-1 bg-amber-400 hover:bg-amber-300 text-stone-950 font-mono font-bold text-[11px] rounded shadow-sm flex items-center gap-1 transition-transform active:scale-95 cursor-pointer"
                 title="이 프로젝트의 기획 콘셉트, 평면도·천장도·입면도·상세도 및 모든 3D 렌더 설명을 영역별로 각기 다르게 일괄 자동 완성합니다"
               >
-                <span>⚡ 전체 도면 &amp; 렌더 설명 일괄 자동완성</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13.5,2 4.5,13.5 11.5,13.5 10.5,22 19.5,10.5 12.5,10.5" fill="#F59E0B"/><polygon points="13.5,2 4.5,13.5 11.5,13.5 12.5,10.5" fill="#FDE047"/></svg> 전체 도면 &amp; 렌더 설명 일괄 자동완성</span>
               </button>
             </div>
           </div>
@@ -913,7 +924,7 @@
           onclick="switchUploadModalTab('drawings')"
           class="px-4 py-2.5 text-xs font-mono font-bold border-t-2 border-stone-900 bg-white text-stone-950 shadow-sm flex items-center gap-2 transition-all"
         >
-          <span>📐 2D CAD 도면 자율 추가 &amp; 빼기(제외)</span>
+          <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,3 22,8.5 12,14 2,8.5" fill="#F4F4F5"/><polygon points="2,8.5 12,14 12,17.5 2,12" fill="#D4D4D8"/><polygon points="22,8.5 12,14 12,17.5 22,12" fill="#A1A1AA"/><polygon points="12,5.5 18.5,9 12,12.5 5.5,9" fill="#FDA4AF"/><polygon points="12,5.5 15.5,7.4 12,9.3 8.5,7.4" fill="#E11D48"/><path d="M12 14V17.5M2 8.5L12 14L22 8.5" stroke="#18181B" stroke-width="0.9" fill="none" opacity="0.35"/></svg> 2D CAD 도면 자율 추가 &amp; 빼기(제외)</span>
           <span id="badge-upload-drawings-count" class="px-1.5 py-0.5 bg-stone-900 text-white text-[10px]">4개</span>
         </button>
         <button 
@@ -921,7 +932,7 @@
           onclick="switchUploadModalTab('renders')"
           class="px-4 py-2.5 text-xs font-mono font-bold border-t-2 border-transparent bg-stone-200/70 text-stone-600 hover:text-stone-900 flex items-center gap-2 transition-all cursor-pointer"
         >
-          <span>🖼️ 3D 렌더 / 공간 이미지 (다중 등록)</span>
+          <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 21,7 12,12 3,7" fill="#FDBA74"/><polygon points="3,7 12,12 12,22 3,17" fill="#FB7185"/><polygon points="21,7 12,12 12,22 21,17" fill="#BE123C"/><polygon points="12,2 21,7 12,12 3,7" fill="#FFFFFF" opacity="0.25"/><path d="M12 12v10M12 12L3 7M12 12l9-5" stroke="#FFFFFF" stroke-width="0.9" opacity="0.6"/></svg> 3D 렌더 / 공간 이미지 (다중 등록)</span>
           <span id="badge-upload-renders-count" class="px-1.5 py-0.5 bg-stone-400 text-white text-[10px]">2장</span>
         </button>
         <button 
@@ -929,7 +940,7 @@
           onclick="switchUploadModalTab('specs')"
           class="px-4 py-2.5 text-xs font-mono font-bold border-t-2 border-transparent bg-stone-200/70 text-stone-600 hover:text-stone-900 flex items-center gap-2 transition-all cursor-pointer"
         >
-          <span>⚙️ 상세 제원 &amp; 마감재 스펙</span>
+          <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="8.5" cy="6.5" r="3" fill="#E11D48"/><circle cx="8.5" cy="6.5" r="1.2" fill="#FFF1F2"/><rect x="3" y="10.5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="15.5" cy="12" r="3" fill="#27272A"/><circle cx="15.5" cy="12" r="1.2" fill="#F4F4F5"/><rect x="3" y="16" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="10.5" cy="17.5" r="3" fill="#FB923C"/><circle cx="10.5" cy="17.5" r="1.2" fill="#FFF7ED"/></svg> 상세 제원 &amp; 마감재 스펙</span>
         </button>
       </div>
 
@@ -940,16 +951,16 @@
           <div class="bg-stone-50 border border-stone-300 p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div class="space-y-1 text-xs text-stone-700">
               <p class="font-bold text-stone-900 flex items-center gap-1.5">
-                <span>💡 2D 도면 자율 구성 안내</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 2D 도면 자율 구성 안내</span>
               </p>
-              <p>• 입면도나 상세도를 빼고 싶으시면 해당 도면의 <strong>[🚫 제외(빼기)]</strong> 버튼을 누르세요. 웹 뷰어 및 A4 PDF 출력에서 즉시 깔끔하게 빠집니다.</p>
-              <p>• 가구도, 바닥패턴도 등 새 도면을 넣고 싶으시면 <strong>[➕ 새 2D 도면 직접 추가]</strong> 버튼을 누르세요.</p>
+              <p>• 입면도나 상세도를 빼고 싶으시면 해당 도면의 <strong>[<svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#E11D48"/><circle cx="12" cy="12" r="6.5" fill="#FFF1F2"/><path d="M7.5 7.5l9 9" stroke="#E11D48" stroke-width="2.4" stroke-linecap="round"/></svg> 제외(빼기)]</strong> 버튼을 누르세요. 웹 뷰어 및 A4 PDF 출력에서 즉시 깔끔하게 빠집니다.</p>
+              <p>• 가구도, 바닥패턴도 등 새 도면을 넣고 싶으시면 <strong>[<svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 새 2D 도면 직접 추가]</strong> 버튼을 누르세요.</p>
             </div>
             <button 
               onclick="toggleNewDrawingForm()"
               class="px-3.5 py-2 bg-stone-900 hover:bg-stone-800 text-amber-300 hover:text-white border border-stone-700 text-xs font-mono font-bold flex items-center gap-1.5 shadow-sm transition-all shrink-0"
             >
-              <span>➕ 새 2D 도면 직접 추가</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 새 2D 도면 직접 추가</span>
             </button>
           </div>
 
@@ -957,7 +968,7 @@
           <div id="new-drawing-form" class="hidden bg-stone-100 border-2 border-dashed border-stone-400 p-4 space-y-3">
             <div class="flex items-center justify-between border-b border-stone-300 pb-2">
               <span class="font-mono font-bold text-xs text-stone-900 flex items-center gap-1.5">
-                <span>✨ 신규 2D CAD 도면 등록</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 신규 2D CAD 도면 등록</span>
               </span>
               <button onclick="toggleNewDrawingForm(false)" class="text-stone-500 hover:text-stone-900 font-mono text-xs">✕ 닫기</button>
             </div>
@@ -969,7 +980,7 @@
             <div class="space-y-1 text-xs">
               <div class="flex items-center justify-between">
                 <label class="font-mono font-bold text-stone-700">도면 실무 해설:</label>
-                <button type="button" onclick="autoGenerateNewDrawingDesc()" class="text-stone-800 hover:text-stone-950 font-mono font-bold underline text-[11px]">✨ 명칭 기반 AI 실무 해설 자동 생성</button>
+                <button type="button" onclick="autoGenerateNewDrawingDesc()" class="text-stone-800 hover:text-stone-950 font-mono font-bold underline text-[11px]"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 명칭 기반 AI 실무 해설 자동 생성</button>
               </div>
               <textarea id="new-drawing-desc" rows="2" placeholder="도면의 설계 의도와 치수, 마감재 특성을 작성하세요." class="w-full p-2 border border-stone-300 bg-white text-xs font-sans focus:border-stone-900 focus:outline-none"></textarea>
             </div>
@@ -994,7 +1005,7 @@
           <div class="bg-stone-50 border border-stone-300 p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div class="space-y-1 text-xs text-stone-700">
               <p class="font-bold text-stone-900 flex items-center gap-1.5">
-                <span>💡 3D 렌더 &amp; 현장 사진 다중 등록 안내</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 3D 렌더 &amp; 현장 사진 다중 등록 안내</span>
               </p>
               <p>• 메인 투시도뿐만 아니라 <strong>주간/야간 씬, 아이소메트릭, 부분 렌더 컷</strong> 등 여러 장의 이미지를 자유롭게 추가하여 포트폴리오를 풍성하게 구성할 수 있습니다.</p>
               <p>• 등록된 다중 이미지는 모달 뷰어에서 <strong>슬라이더 갤러리</strong> 형태로 부드럽게 감상할 수 있습니다.</p>
@@ -1005,7 +1016,7 @@
                 onclick="document.getElementById('add-render-file-input').click()"
                 class="px-3.5 py-2 bg-stone-900 hover:bg-stone-800 text-amber-300 hover:text-white border border-stone-700 text-xs font-mono font-bold flex items-center gap-1.5 shadow-sm transition-all"
               >
-                <span>➕ 새 렌더/사진 추가</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 새 렌더/사진 추가</span>
               </button>
             </div>
           </div>
@@ -1020,7 +1031,7 @@
         <div id="upload-tab-specs-content" class="hidden space-y-5">
           <div class="bg-stone-50 border border-stone-300 p-4 space-y-1 text-xs text-stone-700">
             <p class="font-bold text-stone-900 flex items-center gap-1.5">
-              <span>💡 프로젝트 상세 제원 및 스펙 직접 수정</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 프로젝트 상세 제원 및 스펙 직접 수정</span>
             </p>
             <p>• 핵심 설계 포인트 3가지, 사용 소프트웨어, 적용 마감재 스펙, 작업 기간 및 성격을 자유롭게 수정할 수 있습니다.</p>
             <p>• 수정 내용은 프로젝트 상세 모달 및 A4 PDF 인쇄물에 실시간으로 반영되고 영구 저장됩니다.</p>
@@ -1029,7 +1040,7 @@
           <!-- 핵심 설계 포인트 (Features) -->
           <div class="bg-white border border-stone-300 p-4 space-y-3">
             <label class="block text-xs font-mono font-bold text-stone-900 border-b border-stone-200 pb-1.5">
-              🎯 01. 공간 설계 핵심 포인트 (Key Spatial Points - 3가지):
+              <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#E11D48"/><circle cx="12" cy="12" r="6" fill="#FFFFFF"/><circle cx="12" cy="12" r="3" fill="#FB7185"/></svg> 01. 공간 설계 핵심 포인트 (Key Spatial Points - 3가지):
             </label>
             <div class="space-y-2">
               <div class="flex items-center gap-2">
@@ -1051,7 +1062,7 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div class="bg-white border border-stone-300 p-4 space-y-2">
               <label class="block text-xs font-mono font-bold text-stone-900">
-                🛠️ 사용 소프트웨어 (Tools - 쉼표로 구분):
+                <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="8.5" cy="6.5" r="3" fill="#E11D48"/><circle cx="8.5" cy="6.5" r="1.2" fill="#FFF1F2"/><rect x="3" y="10.5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="15.5" cy="12" r="3" fill="#27272A"/><circle cx="15.5" cy="12" r="1.2" fill="#F4F4F5"/><rect x="3" y="16" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="10.5" cy="17.5" r="3" fill="#FB923C"/><circle cx="10.5" cy="17.5" r="1.2" fill="#FFF7ED"/></svg> 사용 소프트웨어 (Tools - 쉼표로 구분):
               </label>
               <input type="text" id="studio-spec-tools" oninput="onStudioSpecToolsInput(this.value)" class="w-full p-2 bg-stone-50 border border-stone-300 text-xs focus:bg-white focus:border-stone-900 focus:outline-none" placeholder="예: AutoCAD, SketchUp, D5 Render, Photoshop" />
               <span class="text-[11px] text-stone-500 block">쉼표(,)로 구분하여 입력하시면 배지로 표시됩니다.</span>
@@ -1059,7 +1070,7 @@
 
             <div class="bg-white border border-stone-300 p-4 space-y-2">
               <label class="block text-xs font-mono font-bold text-stone-900">
-                🧱 적용 마감재 스펙 (Materials - 쉼표로 구분):
+                <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,3 21.5,8 12,13 2.5,8" fill="#FB7185"/><polygon points="2.5,12 12,17 21.5,12 19,10.7 12,14.4 5,10.7" fill="#E11D48"/><polygon points="2.5,16 12,21 21.5,16 19,14.7 12,18.4 5,14.7" fill="#9F1239"/></svg> 적용 마감재 스펙 (Materials - 쉼표로 구분):
               </label>
               <input type="text" id="studio-spec-materials" oninput="onStudioSpecMaterialsInput(this.value)" class="w-full p-2 bg-stone-50 border border-stone-300 text-xs focus:bg-white focus:border-stone-900 focus:outline-none" placeholder="예: Warm Beige Stucco, Natural Oak Wood, Cove LED" />
               <span class="text-[11px] text-stone-500 block">주요 적용 마감재를 쉼표(,)로 구분하여 입력하세요.</span>
@@ -1074,7 +1085,7 @@
 
             <div class="bg-white border border-stone-300 p-4 space-y-2">
               <label class="block text-xs font-mono font-bold text-stone-900">
-                📍 프로젝트 성격 / 위치 (Location):
+                <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 15.8 12 22 12 22z" fill="#E11D48"/><circle cx="12" cy="10.5" r="3" fill="#FFF1F2"/></svg> 프로젝트 성격 / 위치 (Location):
               </label>
               <input type="text" id="studio-spec-location" oninput="onStudioSpecLocationInput(this.value)" class="w-full p-2 bg-stone-50 border border-stone-300 text-xs focus:bg-white focus:border-stone-900 focus:outline-none" placeholder="예: 프리미엄 헤어살롱 &amp; 뷰티 공간 기획" />
             </div>
@@ -1084,11 +1095,11 @@
         <div class="border-t border-stone-200 pt-4 flex flex-col sm:flex-row justify-between items-center gap-3">
           <div class="flex items-center gap-3 flex-wrap">
             <button onclick="resetAllUploadsForProject()" class="text-xs font-mono text-stone-500 hover:text-stone-900 hover:underline flex items-center gap-1 cursor-pointer">
-              <span>🔄 기본 샘플로 되돌리기</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#3B82F6"/><path d="M16.5 10a5 5 0 0 0-8.6-1.5M7.5 14a5 5 0 0 0 8.6 1.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/><polygon points="17.5,7.5 17.5,11 14,10.5" fill="#FFFFFF"/><polygon points="6.5,16.5 6.5,13 10,13.5" fill="#FFFFFF"/></svg> 기본 샘플로 되돌리기</span>
             </button>
             <span class="text-stone-300 text-xs">|</span>
             <button onclick="deleteProject(currentUploadProjectId)" class="text-xs font-mono text-rose-600 hover:text-rose-800 hover:underline flex items-center gap-1 cursor-pointer">
-              <span>🗑️ 이 프로젝트 포트폴리오에서 제외</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="14" rx="2.5" fill="#F43F5E"/><rect x="3.5" y="5" width="17" height="3" rx="1.5" fill="#BE123C"/><rect x="9" y="2.5" width="6" height="2.5" rx="1" fill="#881337"/><path d="M9.5 11v6.5M14.5 11v6.5" stroke="#FFF1F2" stroke-width="1.6" stroke-linecap="round"/></svg> 이 프로젝트 포트폴리오에서 제외</span>
             </button>
           </div>
           <button onclick="closeUploadModal()" class="w-full sm:w-auto px-6 py-2.5 bg-stone-950 text-white text-xs font-mono font-bold hover:bg-stone-800 transition-colors shadow-sm cursor-pointer">
@@ -1115,7 +1126,7 @@
             class="px-2.5 py-1.5 bg-amber-400 hover:bg-amber-300 text-stone-950 text-xs font-mono font-bold shadow-sm transition-colors flex items-center gap-1 cursor-pointer"
             title="새 프로젝트를 추가합니다"
           >
-            <span>➕ 새 프로젝트 추가</span>
+            <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 새 프로젝트 추가</span>
           </button>
           <button onclick="closeProjectOrderModal()" class="text-stone-400 hover:text-white font-bold text-xs px-3 py-1.5 border border-stone-700 hover:border-white transition-colors cursor-pointer">
             ✕ 닫기 (ESC)
@@ -1126,10 +1137,10 @@
       <!-- Description & Tips -->
       <div class="bg-stone-50 border-b border-stone-200 px-6 py-3.5 text-xs font-mono text-stone-600 space-y-1">
         <div class="flex items-center gap-2 font-bold text-stone-900">
-          <span class="text-amber-600">💡</span>
+          <span class="text-amber-600"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg></span>
           <span>프로젝트 자율 구성 및 배치 순서 안내</span>
         </div>
-        <p>• <strong>[➕ 새 프로젝트 추가]</strong>로 원하는 프로젝트를 언제든 추가하고, <strong>[🗑️ 제외]</strong> 버튼으로 불필요한 프로젝트를 뺄 수 있습니다.</p>
+        <p>• <strong>[<svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 새 프로젝트 추가]</strong>로 원하는 프로젝트를 언제든 추가하고, <strong>[<svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="14" rx="2.5" fill="#F43F5E"/><rect x="3.5" y="5" width="17" height="3" rx="1.5" fill="#BE123C"/><rect x="9" y="2.5" width="6" height="2.5" rx="1" fill="#881337"/><path d="M9.5 11v6.5M14.5 11v6.5" stroke="#FFF1F2" stroke-width="1.6" stroke-linecap="round"/></svg> 제외]</strong> 버튼으로 불필요한 프로젝트를 뺄 수 있습니다.</p>
         <p>• <strong>[▲ 위로] / [▼ 아래로]</strong> 버튼이나 번호 드롭다운으로 실시간 순서를 재배치할 수 있으며, 상단 <strong>'포트폴리오 구분'</strong>과 <strong>A4 PDF 인쇄물</strong>에 100% 자동 동기화됩니다.</p>
       </div>
 
@@ -1142,12 +1153,12 @@
       <div class="bg-stone-100 border-t border-stone-200 px-6 py-4 flex flex-col sm:flex-row justify-between items-center gap-3">
         <div class="flex items-center gap-2">
           <button onclick="resetProjectOrder()" class="text-xs font-mono text-stone-600 hover:text-stone-950 underline flex items-center gap-1 cursor-pointer">
-            <span>🔄 초기 기본 프로젝트 구성으로 리셋</span>
+            <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#3B82F6"/><path d="M16.5 10a5 5 0 0 0-8.6-1.5M7.5 14a5 5 0 0 0 8.6 1.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/><polygon points="17.5,7.5 17.5,11 14,10.5" fill="#FFFFFF"/><polygon points="6.5,16.5 6.5,13 10,13.5" fill="#FFFFFF"/></svg> 초기 기본 프로젝트 구성으로 리셋</span>
           </button>
         </div>
         <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
           <button onclick="addNewProject()" class="px-4 py-2 bg-stone-900 hover:bg-stone-800 text-amber-300 hover:text-white text-xs font-mono font-bold transition-colors shadow-sm cursor-pointer">
-            ➕ 새 프로젝트 추가
+            <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 새 프로젝트 추가
           </button>
           <button onclick="closeProjectOrderModal()" class="px-6 py-2 bg-stone-950 text-white text-xs font-mono font-bold hover:bg-stone-800 transition-colors shadow-sm cursor-pointer">
             ✓ 설정 완료
@@ -1165,7 +1176,7 @@
         <div class="flex items-center gap-3">
           <span class="px-2.5 py-0.5 text-xs font-mono bg-amber-400 text-stone-950 uppercase font-black">AI COPYWRITING &amp; POLISH</span>
           <h3 class="text-sm sm:text-base font-bold font-display flex items-center gap-1.5">
-            <span>✨ 실무 디자이너 문장 교정·교열 AI</span>
+            <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 실무 디자이너 문장 교정·교열 AI</span>
           </h3>
         </div>
         <button onclick="closeAIProofreadModal()" class="text-stone-400 hover:text-white font-bold text-xs px-3 py-1.5 border border-stone-700 hover:border-white transition-colors cursor-pointer">
@@ -1184,7 +1195,7 @@
             </div>
           </div>
           <span id="ai-mode-badge" class="text-[11px] font-mono text-emerald-900 bg-emerald-100/90 px-2.5 py-1 rounded border border-emerald-300 flex items-center gap-1 self-start sm:self-auto font-bold shadow-xs">
-            <span>🟢 작성자 원문 100% 보존형 실무 교정·교열</span>
+            <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 작성자 원문 100% 보존형 실무 교정·교열</span>
           </span>
         </div>
 
@@ -1192,7 +1203,7 @@
         <div class="bg-stone-50 border border-stone-300 p-4 space-y-2">
           <div class="flex items-center justify-between">
             <label class="block font-mono text-xs text-stone-700 font-bold flex items-center gap-1.5">
-              <span>📄 초안 원문 (사용자 작성 내용):</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> 초안 원문 (사용자 작성 내용):</span>
             </label>
             <div class="flex items-center gap-2">
               <span id="ai-source-char-count" class="font-mono text-[11px] text-stone-500">0자</span>
@@ -1201,7 +1212,7 @@
                 onclick="runAIProofreading()" 
                 class="px-3 py-1 bg-stone-900 hover:bg-stone-800 text-amber-300 font-mono font-bold text-xs shadow-sm flex items-center gap-1 cursor-pointer transition-transform active:scale-95"
               >
-                <span>⚡ 내 작성글 기반으로 다시 다듬기</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13.5,2 4.5,13.5 11.5,13.5 10.5,22 19.5,10.5 12.5,10.5" fill="#F59E0B"/><polygon points="13.5,2 4.5,13.5 11.5,13.5 12.5,10.5" fill="#FDE047"/></svg> 내 작성글 기반으로 다시 다듬기</span>
               </button>
             </div>
           </div>
@@ -1213,7 +1224,7 @@
             oninput="updateAISourceCharCount()"
           ></textarea>
           <div class="flex items-center gap-1 text-[11px] font-mono text-stone-500 pt-0.5">
-            <span>🛡️ 원문 보존 원칙: 작성하신 고유한 경험, 프로젝트명, 수치, 의도를 100% 온전히 유지하며 비문과 어투만 정밀 교열합니다.</span>
+            <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 11V7.5a4 4 0 0 1 8 0V11" stroke="#71717A" stroke-width="2.4" fill="none"/><rect x="4.5" y="10.5" width="15" height="11" rx="3" fill="#27272A"/><circle cx="12" cy="16" r="1.8" fill="#FB7185"/></svg> 원문 보존 원칙: 작성하신 고유한 경험, 프로젝트명, 수치, 의도를 100% 온전히 유지하며 비문과 어투만 정밀 교열합니다.</span>
           </div>
         </div>
 
@@ -1222,14 +1233,14 @@
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
             <div class="flex items-center gap-2">
               <span class="text-xs font-mono font-bold text-blue-950 flex items-center gap-1">
-                <span>📏 채용 공고 표준 글자 수 맞춤:</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2.5 21,7.5 12,12.5 3,7.5" fill="#93C5FD"/><polygon points="3,7.5 12,12.5 12,21.5 3,16.5" fill="#2563EB"/><polygon points="21,7.5 12,12.5 12,21.5 21,16.5" fill="#1E3A8A"/><path d="M7.5 7.5h9M12 5v5" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/></svg> 채용 공고 표준 글자 수 맞춤:</span>
               </span>
               <span id="ai-target-chars-badge" class="text-[10.5px] font-mono px-2 py-0.5 bg-blue-100 text-blue-800 border border-blue-300 rounded font-bold">
                 목표 500자 (공백 포함)
               </span>
             </div>
             <span class="text-[11px] font-mono text-blue-700">
-              💡 지원하시는 기업의 글자 수 제한을 누르시면 해당 분량(85%~98%)에 정밀 맞춤 교열합니다.
+              <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 지원하시는 기업의 글자 수 제한을 누르시면 해당 분량(85%~98%)에 정밀 맞춤 교열합니다.
             </span>
           </div>
           <div class="flex flex-wrap items-center gap-2 pt-0.5">
@@ -1286,7 +1297,7 @@
         <div class="space-y-1.5">
           <div class="flex items-center justify-between">
             <span class="text-xs font-mono font-bold text-stone-800 flex items-center gap-1">
-              <span>🎛️ 실무 톤 &amp; 어조 미세 조율:</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="8.5" cy="6.5" r="3" fill="#E11D48"/><circle cx="8.5" cy="6.5" r="1.2" fill="#FFF1F2"/><rect x="3" y="10.5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="15.5" cy="12" r="3" fill="#27272A"/><circle cx="15.5" cy="12" r="1.2" fill="#F4F4F5"/><rect x="3" y="16" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="10.5" cy="17.5" r="3" fill="#FB923C"/><circle cx="10.5" cy="17.5" r="1.2" fill="#FFF7ED"/></svg> 실무 톤 &amp; 어조 미세 조율:</span>
             </span>
             <span class="text-[11px] font-mono text-stone-500">원하는 어조를 누르면 추천 문장이 즉시 재구성됩니다</span>
           </div>
@@ -1296,28 +1307,28 @@
               onclick="applyAITweak('more_professional')" 
               class="px-2.5 py-1 bg-stone-100 hover:bg-stone-200 border border-stone-300 text-stone-700 hover:text-stone-900 font-mono text-[11px] rounded transition-colors flex items-center gap-1 cursor-pointer"
             >
-              <span>📐 실무 설계·도면 역량 강조</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,3 22,8.5 12,14 2,8.5" fill="#F4F4F5"/><polygon points="2,8.5 12,14 12,17.5 2,12" fill="#D4D4D8"/><polygon points="22,8.5 12,14 12,17.5 22,12" fill="#A1A1AA"/><polygon points="12,5.5 18.5,9 12,12.5 5.5,9" fill="#FDA4AF"/><polygon points="12,5.5 15.5,7.4 12,9.3 8.5,7.4" fill="#E11D48"/><path d="M12 14V17.5M2 8.5L12 14L22 8.5" stroke="#18181B" stroke-width="0.9" fill="none" opacity="0.35"/></svg> 실무 설계·도면 역량 강조</span>
             </button>
             <button 
               type="button" 
               onclick="applyAITweak('more_concise')" 
               class="px-2.5 py-1 bg-stone-100 hover:bg-stone-200 border border-stone-300 text-stone-700 hover:text-stone-900 font-mono text-[11px] rounded transition-colors flex items-center gap-1 cursor-pointer"
             >
-              <span>🎯 간결·임팩트 요약</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#E11D48"/><circle cx="12" cy="12" r="6" fill="#FFFFFF"/><circle cx="12" cy="12" r="3" fill="#FB7185"/></svg> 간결·임팩트 요약</span>
             </button>
             <button 
               type="button" 
               onclick="applyAITweak('more_sincere')" 
               class="px-2.5 py-1 bg-stone-100 hover:bg-stone-200 border border-stone-300 text-stone-700 hover:text-stone-900 font-mono text-[11px] rounded transition-colors flex items-center gap-1 cursor-pointer"
             >
-              <span>🤝 진정성 &amp; 협업 마인드 부각</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#10B981"/><path d="M8 12.2l2.6 2.6 5.4-5.4" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> 진정성 &amp; 협업 마인드 부각</span>
             </button>
             <button 
               type="button" 
               onclick="applyAITweak('more_proactive')" 
               class="px-2.5 py-1 bg-stone-100 hover:bg-stone-200 border border-stone-300 text-stone-700 hover:text-stone-900 font-mono text-[11px] rounded transition-colors flex items-center gap-1 cursor-pointer"
             >
-              <span>⚡ 현장 시공성 &amp; 적극적 태도</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13.5,2 4.5,13.5 11.5,13.5 10.5,22 19.5,10.5 12.5,10.5" fill="#F59E0B"/><polygon points="13.5,2 4.5,13.5 11.5,13.5 12.5,10.5" fill="#FDE047"/></svg> 현장 시공성 &amp; 적극적 태도</span>
             </button>
           </div>
         </div>
@@ -1326,10 +1337,10 @@
         <div class="space-y-3">
           <div class="flex items-center justify-between">
             <h4 class="text-xs font-mono font-bold text-stone-900 flex items-center gap-1.5">
-              <span>🎯 AI 추천 교정 후보 (3가지 스타일):</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#E11D48"/><circle cx="12" cy="12" r="6" fill="#FFFFFF"/><circle cx="12" cy="12" r="3" fill="#FB7185"/></svg> AI 추천 교정 후보 (3가지 스타일):</span>
             </h4>
             <span id="ai-engine-status-badge" class="text-[10px] font-mono px-2 py-0.5 bg-emerald-100 text-emerald-800 border border-emerald-300 rounded font-semibold">
-              ⚡ 초고속 실무 뉴럴 엔진 활성
+              <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13.5,2 4.5,13.5 11.5,13.5 10.5,22 19.5,10.5 12.5,10.5" fill="#F59E0B"/><polygon points="13.5,2 4.5,13.5 11.5,13.5 12.5,10.5" fill="#FDE047"/></svg> 초고속 실무 뉴럴 엔진 활성
             </span>
           </div>
 
@@ -1346,7 +1357,7 @@
             class="w-full px-3 py-2 bg-stone-50 hover:bg-stone-100 text-left font-mono font-bold text-stone-700 flex items-center justify-between cursor-pointer"
           >
             <span class="flex items-center gap-1.5">
-              <span>🔑 외부 LLM API 연결 (선택 사항: Google Gemini / OpenAI)</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="5" fill="#F59E0B"/><circle cx="8" cy="15" r="2" fill="#FEF3C7"/><path d="M11.8 11.8L20 4m-2.5 2.5l2.5 2.5m-4.5-0.5l2 2" stroke="#D97706" stroke-width="2.6" stroke-linecap="round"/></svg> 외부 LLM API 연결 (선택 사항: Google Gemini / OpenAI)</span>
             </span>
             <span id="ai-llm-chevron" class="text-stone-500 font-mono text-[11px]">펼치기 ▼</span>
           </button>
@@ -1425,7 +1436,7 @@
             class="text-stone-300 hover:text-white font-mono font-bold text-xs px-2.5 py-1.5 border border-stone-700 hover:border-white transition-colors flex items-center gap-1 cursor-pointer"
             title="수정된 내용으로 A4 이력서 및 자기소개서를 인쇄/다운로드합니다"
           >
-            <span>📄 A4 인쇄 미리보기</span>
+            <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> A4 인쇄 미리보기</span>
           </button>
           <button onclick="closeResumeModal()" class="text-stone-400 hover:text-white font-bold text-xs px-3 py-1.5 border border-stone-700 hover:border-white transition-colors cursor-pointer">
             ✕ 닫기 (ESC)
@@ -1440,7 +1451,7 @@
           onclick="switchResumeModalTab('resume')"
           class="px-4 py-2.5 text-xs font-mono font-bold border-t-2 border-stone-900 bg-white text-stone-950 shadow-sm flex items-center gap-2 transition-all cursor-pointer"
         >
-          <span>📄 01. 이력서 (Resume &amp; Skills)</span>
+          <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> 01. 이력서 (Resume &amp; Skills)</span>
         </button>
         <button 
           id="btn-resume-tab-cover"
@@ -1454,14 +1465,14 @@
           onclick="switchResumeModalTab('meta')"
           class="px-4 py-2.5 text-xs font-mono font-bold border-t-2 border-transparent bg-stone-200/70 text-stone-600 hover:text-stone-900 flex items-center gap-2 transition-all cursor-pointer"
         >
-          <span>🏷️ 03. 포트폴리오 표지·기본 정보</span>
+          <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h6.8a2 2 0 0 1 1.4.6l8 8a2 2 0 0 1 0 2.8l-5.3 5.3a2 2 0 0 1-2.8 0l-8-8a2 2 0 0 1-.6-1.4V4.5z" fill="#FB7185"/><circle cx="8" cy="8" r="1.8" fill="#FFFFFF"/></svg> 03. 포트폴리오 표지·기본 정보</span>
         </button>
         <button 
           id="btn-resume-tab-landing"
           onclick="switchResumeModalTab('landing')"
           class="px-4 py-2.5 text-xs font-mono font-bold border-t-2 border-transparent bg-stone-200/70 text-stone-600 hover:text-stone-900 flex items-center gap-2 transition-all cursor-pointer"
         >
-          <span>🏠 04. 대문(홈) 메인 문구</span>
+          <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2.5 21.5,9.5 12,14 2.5,9.5" fill="#FB7185"/><polygon points="4.5,10.5 12,14 12,21.5 4.5,18" fill="#F4F4F5"/><polygon points="19.5,10.5 12,14 12,21.5 19.5,18" fill="#D4D4D8"/><polygon points="9.5,15.5 12,16.8 12,21.5 9.5,20.2" fill="#E11D48"/></svg> 04. 대문(홈) 메인 문구</span>
         </button>
       </div>
 
@@ -1472,7 +1483,7 @@
         <div id="resume-tab-resume-content" class="space-y-6">
           <div class="bg-stone-50 border border-stone-300 p-4 space-y-1 text-xs text-stone-700">
             <p class="font-bold text-stone-900 flex items-center gap-1.5">
-              <span>💡 이력서 실시간 자율 편집 안내</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 이력서 실시간 자율 편집 안내</span>
             </p>
             <p>• 성명, 연락처, 학력 이수 내역, 자격증 및 소프트웨어 숙련도를 직접 타이핑하여 수정하세요.</p>
             <p>• 수정 내용은 웹 페이지 프로필 섹션과 <strong>[A4 2장 이력서 인쇄물]</strong>에 실시간(0ms)으로 동기화됩니다.</p>
@@ -1481,7 +1492,7 @@
           <!-- 1. 기본 인적사항 -->
           <div class="bg-white border border-stone-300 p-4 space-y-3">
             <h4 class="text-xs font-mono font-bold text-stone-900 border-b border-stone-200 pb-2">
-              👤 01. 지원자 기본 인적사항 (Personal Information)
+              <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 01. 지원자 기본 인적사항 (Personal Information)
             </h4>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
               <div>
@@ -1517,7 +1528,7 @@
                     class="text-amber-800 hover:text-stone-900 text-[11px] font-mono font-bold flex items-center gap-1 cursor-pointer bg-amber-100 hover:bg-amber-200 border border-amber-300 px-2 py-0.5 rounded shadow-xs transition-colors"
                     title="사람이 작성한 것 같은 자연스러운 실무 문장으로 교정/교열합니다"
                   >
-                    <span>✨ 사람이 쓴 듯한 AI 교정</span>
+                    <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 사람이 쓴 듯한 AI 교정</span>
                   </button>
                 </div>
                 <textarea id="input-resume-intro" rows="2" oninput="onInputResumeField('intro', this.value)" class="w-full p-2 bg-stone-50 border border-stone-300 focus:bg-white focus:border-stone-900 focus:outline-none leading-relaxed" placeholder="공간에 머무는 사람의 행태를 분석하고, 심미성과 시공 가능성을 동시에 갖춘 도면을 그립니다."></textarea>
@@ -1529,14 +1540,14 @@
           <div class="bg-white border border-stone-300 p-4 space-y-3">
             <div class="flex items-center justify-between border-b border-stone-200 pb-2">
               <h4 class="text-xs font-mono font-bold text-stone-900">
-                🎓 02. 학력 및 전문 교육 이수 (Education)
+                <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> 02. 학력 및 전문 교육 이수 (Education)
               </h4>
               <button 
                 type="button" 
                 onclick="addResumeEducationRow()" 
                 class="px-2.5 py-1 bg-stone-900 hover:bg-stone-800 text-amber-300 hover:text-white font-mono font-bold text-[11px] shadow-sm flex items-center gap-1 cursor-pointer"
               >
-                <span>➕ 학력 항목 추가</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 학력 항목 추가</span>
               </button>
             </div>
             <div class="overflow-x-auto">
@@ -1561,14 +1572,14 @@
           <div class="bg-white border border-stone-300 p-4 space-y-3">
             <div class="flex items-center justify-between border-b border-stone-200 pb-2">
               <h4 class="text-xs font-mono font-bold text-stone-900">
-                📜 03. 보유 자격 면허 (Certificates)
+                <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> 03. 보유 자격 면허 (Certificates)
               </h4>
               <button 
                 type="button" 
                 onclick="addResumeCertRow()" 
                 class="px-2.5 py-1 bg-stone-900 hover:bg-stone-800 text-amber-300 hover:text-white font-mono font-bold text-[11px] shadow-sm flex items-center gap-1 cursor-pointer"
               >
-                <span>➕ 자격증 항목 추가</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 자격증 항목 추가</span>
               </button>
             </div>
             <div class="overflow-x-auto">
@@ -1594,7 +1605,7 @@
             <div class="flex items-center justify-between border-b border-stone-200 pb-2">
               <div class="flex items-center gap-2">
                 <h4 class="text-xs font-mono font-bold text-stone-900">
-                  💻 04. 소프트웨어 실무 숙련도 (Software Proficiency)
+                  <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="8.5" cy="6.5" r="3" fill="#E11D48"/><circle cx="8.5" cy="6.5" r="1.2" fill="#FFF1F2"/><rect x="3" y="10.5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="15.5" cy="12" r="3" fill="#27272A"/><circle cx="15.5" cy="12" r="1.2" fill="#F4F4F5"/><rect x="3" y="16" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="10.5" cy="17.5" r="3" fill="#FB923C"/><circle cx="10.5" cy="17.5" r="1.2" fill="#FFF7ED"/></svg> 04. 소프트웨어 실무 숙련도 (Software Proficiency)
                 </h4>
                 <span class="text-[11px] font-mono text-stone-500 hidden sm:inline">슬라이더 및 수치 실시간 조절</span>
               </div>
@@ -1603,7 +1614,7 @@
                 onclick="addResumeSoftwareItem()"
                 class="px-2.5 py-1 bg-stone-900 hover:bg-stone-800 text-amber-300 hover:text-white font-mono font-bold text-[11px] shadow-sm flex items-center gap-1 cursor-pointer"
               >
-                <span>➕ 소프트웨어 항목 추가</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 소프트웨어 항목 추가</span>
               </button>
             </div>
             <div id="resume-software-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
@@ -1618,7 +1629,7 @@
         <div id="resume-tab-cover-content" class="hidden space-y-6">
           <div class="bg-stone-50 border border-stone-300 p-4 space-y-1 text-xs text-stone-700">
             <p class="font-bold text-stone-900 flex items-center gap-1.5">
-              <span>💡 자기소개서 4개 문항 실시간 편집 안내</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 자기소개서 4개 문항 실시간 편집 안내</span>
             </p>
             <p>• 각 항목의 <strong>소제목과 본문 내용</strong>을 자유롭게 수정하거나 추가/삭제할 수 있습니다.</p>
             <p>• 수정된 내용은 <strong>A4 2페이지 자기소개서 인쇄물</strong>에 줄바꿈과 서식이 완벽하게 유지되어 반영됩니다.</p>
@@ -1627,7 +1638,7 @@
           <!-- 자소서 상단 타이틀 설정 -->
           <div class="bg-white border border-stone-300 p-4 space-y-3 text-xs">
             <h4 class="font-mono font-bold text-stone-900 border-b border-stone-200 pb-2">
-              📑 자기소개서 상단 표기 정보
+              <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> 자기소개서 상단 표기 정보
             </h4>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
@@ -1645,14 +1656,14 @@
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <h4 class="text-xs font-mono font-bold text-stone-900">
-                📝 자기소개서 문항 목록 (총 <span id="cover-letter-items-count">4</span>개):
+                <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> 자기소개서 문항 목록 (총 <span id="cover-letter-items-count">4</span>개):
               </h4>
               <button 
                 type="button" 
                 onclick="addCoverLetterItem()" 
                 class="px-3 py-1.5 bg-stone-900 hover:bg-stone-800 text-amber-300 hover:text-white font-mono font-bold text-xs shadow-sm flex items-center gap-1 cursor-pointer"
               >
-                <span>➕ 새 자기소개서 문항 추가</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 새 자기소개서 문항 추가</span>
               </button>
             </div>
 
@@ -1668,7 +1679,7 @@
         <div id="resume-tab-meta-content" class="hidden space-y-6">
           <div class="bg-stone-50 border border-stone-300 p-4 space-y-1 text-xs text-stone-700">
             <p class="font-bold text-stone-900 flex items-center gap-1.5">
-              <span>💡 포트폴리오 표지 및 지원자 기본 정보 안내</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 포트폴리오 표지 및 지원자 기본 정보 안내</span>
             </p>
             <p>• A4 포트폴리오 북 첫 페이지(표지)에 들어갈 지원자 성명, 직무, 보유 자격증 및 인트로 문구를 직접 수정하세요.</p>
             <p>• 포트폴리오 다운로드 시 수정하신 표지 정보가 100% 깔끔하게 인쇄됩니다.</p>
@@ -1676,7 +1687,7 @@
 
           <div class="bg-white border border-stone-300 p-4 space-y-3 text-xs">
             <h4 class="font-mono font-bold text-stone-900 border-b border-stone-200 pb-2">
-              🏷️ 포트폴리오 표지 및 메타 정보
+              <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h6.8a2 2 0 0 1 1.4.6l8 8a2 2 0 0 1 0 2.8l-5.3 5.3a2 2 0 0 1-2.8 0l-8-8a2 2 0 0 1-.6-1.4V4.5z" fill="#FB7185"/><circle cx="8" cy="8" r="1.8" fill="#FFFFFF"/></svg> 포트폴리오 표지 및 메타 정보
             </h4>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
@@ -1700,7 +1711,7 @@
                     class="text-amber-800 hover:text-stone-900 text-[11px] font-mono font-bold flex items-center gap-1 cursor-pointer bg-amber-100 hover:bg-amber-200 border border-amber-300 px-2 py-0.5 rounded shadow-xs transition-colors"
                     title="표지 슬로건을 실무 건축가 스타일로 다듬습니다"
                   >
-                    <span>✨ AI 슬로건 교정</span>
+                    <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> AI 슬로건 교정</span>
                   </button>
                 </div>
                 <input type="text" id="input-meta-subtitle" oninput="onInputPortfolioMetaField('portfolioSubtitle', this.value)" class="w-full p-2 bg-stone-50 border border-stone-300 text-xs focus:bg-white focus:border-stone-900 focus:outline-none" placeholder="Logic in Design, Precision in Drafting." />
@@ -1714,7 +1725,7 @@
                     class="text-amber-800 hover:text-stone-900 text-[11px] font-mono font-bold flex items-center gap-1 cursor-pointer bg-amber-100 hover:bg-amber-200 border border-amber-300 px-2 py-0.5 rounded shadow-xs transition-colors"
                     title="표지 기획 인트로를 자연스럽고 깊이 있는 실무 문장으로 다듬습니다"
                   >
-                    <span>✨ 사람이 쓴 듯한 AI 교정</span>
+                    <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 사람이 쓴 듯한 AI 교정</span>
                   </button>
                 </div>
                 <textarea id="input-meta-intro" rows="2" oninput="onInputPortfolioMetaField('portfolioIntro', this.value)" class="w-full p-2 bg-stone-50 border border-stone-300 text-xs focus:bg-white focus:border-stone-900 focus:outline-none leading-relaxed" placeholder="기획 논리와 2D CAD 실시설계, 3D 실시간 렌더링으로 완성한 신입 공간 디자이너 포트폴리오"></textarea>
@@ -1729,7 +1740,7 @@
         <div id="resume-tab-landing-content" class="hidden space-y-6">
           <div class="bg-stone-50 border border-stone-300 p-4 space-y-1 text-xs text-stone-700">
             <p class="font-bold text-stone-900 flex items-center gap-1.5">
-              <span>💡 대문(홈) 메인 문구 실시간 자율 편집 안내</span>
+              <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 대문(홈) 메인 문구 실시간 자율 편집 안내</span>
             </p>
             <p>• 웹사이트 첫 화면(대문)에 노출되는 <strong>상단 배지 라벨, 메인 슬로건(2개 줄), 상세 소개문, 프로젝트 섹션 타이틀</strong>을 자유롭게 수정하세요.</p>
             <p>• 수정 내용은 대문 화면에 실시간(0ms)으로 즉시 반영되며 브라우저에 안전하게 자동 저장됩니다.</p>
@@ -1737,7 +1748,7 @@
 
           <div class="bg-white border border-stone-300 p-4 space-y-3 text-xs">
             <h4 class="font-mono font-bold text-stone-900 border-b border-stone-200 pb-2">
-              🏠 대문(Hero) 상단 배지 및 메인 슬로건
+              <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2.5 21.5,9.5 12,14 2.5,9.5" fill="#FB7185"/><polygon points="4.5,10.5 12,14 12,21.5 4.5,18" fill="#F4F4F5"/><polygon points="19.5,10.5 12,14 12,21.5 19.5,18" fill="#D4D4D8"/><polygon points="9.5,15.5 12,16.8 12,21.5 9.5,20.2" fill="#E11D48"/></svg> 대문(Hero) 상단 배지 및 메인 슬로건
             </h4>
             <div class="space-y-3">
               <div>
@@ -1781,7 +1792,7 @@
                     class="text-amber-800 hover:text-stone-900 text-[11px] font-mono font-bold flex items-center gap-1 cursor-pointer bg-amber-100 hover:bg-amber-200 border border-amber-300 px-2 py-0.5 rounded shadow-xs transition-colors"
                     title="대문 소개글을 사람이 작성한 듯한 자연스러운 한국어로 교정/교열합니다"
                   >
-                    <span>✨ 사람이 쓴 듯한 AI 교정</span>
+                    <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 사람이 쓴 듯한 AI 교정</span>
                   </button>
                 </div>
                 <textarea 
@@ -1823,15 +1834,15 @@
       <div class="bg-stone-100 border-t border-stone-200 px-6 py-4 flex flex-col sm:flex-row justify-between items-center gap-3">
         <div class="flex items-center gap-3">
           <span class="px-2.5 py-1 text-[11px] font-mono font-bold bg-emerald-500/20 text-emerald-800 border border-emerald-500/40 rounded flex items-center gap-1">
-            <span>🟢 실시간 자동 저장 및 반영 중</span>
+            <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 실시간 자동 저장 및 반영 중</span>
           </span>
           <button onclick="resetAllResumeData()" class="text-xs font-mono text-stone-500 hover:text-stone-900 hover:underline flex items-center gap-1 cursor-pointer">
-            <span>🔄 기본 표준 샘플로 복원</span>
+            <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#3B82F6"/><path d="M16.5 10a5 5 0 0 0-8.6-1.5M7.5 14a5 5 0 0 0 8.6 1.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/><polygon points="17.5,7.5 17.5,11 14,10.5" fill="#FFFFFF"/><polygon points="6.5,16.5 6.5,13 10,13.5" fill="#FFFFFF"/></svg> 기본 표준 샘플로 복원</span>
           </button>
         </div>
         <div class="flex items-center gap-2 w-full sm:w-auto justify-end flex-wrap">
           <button onclick="generatePDF('resume')" class="px-4 py-2 bg-white border border-stone-400 text-stone-900 text-xs font-mono font-bold hover:bg-stone-50 shadow-sm transition-colors cursor-pointer">
-            📄 A4 이력서 인쇄
+            <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="14" height="17" rx="2.5" fill="#D4D4D8"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1"/><polygon points="14,2 19,7 14,7" fill="#FB7185"/><rect x="7" y="10.5" width="8.5" height="1.8" rx="0.9" fill="#52525B"/><rect x="7" y="14" width="6" height="1.8" rx="0.9" fill="#A1A1AA"/><rect x="7" y="17.5" width="7.5" height="1.8" rx="0.9" fill="#E11D48"/></svg> A4 이력서 인쇄
           </button>
           <button onclick="closeResumeModal()" class="px-6 py-2 bg-stone-950 text-white text-xs font-mono font-bold hover:bg-stone-800 transition-colors shadow-sm cursor-pointer">
             ✓ 적용 확인 및 닫기
@@ -1843,12 +1854,19 @@
 
   <!-- 알림 토스트 (Toast) -->
   <div id="upload-toast" class="fixed bottom-6 right-6 z-50 bg-stone-900 text-white px-4 py-3 rounded shadow-2xl border border-stone-700 text-xs font-mono hidden items-center gap-2">
-    <span id="upload-toast-message">✅ 도면이 성공적으로 적용되었습니다.</span>
+    <span id="upload-toast-message"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#10B981"/><path d="M8 12.2l2.6 2.6 5.4-5.4" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> 도면이 성공적으로 적용되었습니다.</span>
   </div>
 
   <!-- JavaScript Logic -->
   <script>
     // ========================================================
+
+    const ARCH_ICON_PATHS = {"floor":"<polygon points=\"12,3 22,8.5 12,14 2,8.5\" fill=\"#F4F4F5\"/><polygon points=\"2,8.5 12,14 12,17.5 2,12\" fill=\"#D4D4D8\"/><polygon points=\"22,8.5 12,14 12,17.5 22,12\" fill=\"#A1A1AA\"/><polygon points=\"12,5.5 18.5,9 12,12.5 5.5,9\" fill=\"#FDA4AF\"/><polygon points=\"12,5.5 15.5,7.4 12,9.3 8.5,7.4\" fill=\"#E11D48\"/><path d=\"M12 14V17.5M2 8.5L12 14L22 8.5\" stroke=\"#18181B\" stroke-width=\"0.9\" fill=\"none\" opacity=\"0.35\"/>","ceiling":"<polygon points=\"12,3 22,8.5 12,14 2,8.5\" fill=\"#27272A\"/><polygon points=\"2,8.5 12,14 12,17 2,11.5\" fill=\"#52525B\"/><polygon points=\"22,8.5 12,14 12,17 22,11.5\" fill=\"#18181B\"/><polygon points=\"12,5.2 19,9 12,12.8 5,9\" fill=\"#3F3F46\"/><circle cx=\"12\" cy=\"9\" r=\"2.1\" fill=\"#FBBF24\"/><circle cx=\"12\" cy=\"9\" r=\"1\" fill=\"#FEF3C7\"/><circle cx=\"8.5\" cy=\"9\" r=\"0.9\" fill=\"#F59E0B\"/><circle cx=\"15.5\" cy=\"9\" r=\"0.9\" fill=\"#F59E0B\"/>","elevation":"<polygon points=\"12,2.5 21,7 12,11.5 3,7\" fill=\"#FDA4AF\"/><polygon points=\"3,7 12,11.5 12,21.5 3,17\" fill=\"#E11D48\"/><polygon points=\"21,7 12,11.5 12,21.5 21,17\" fill=\"#9F1239\"/><polygon points=\"5.5,10 9.5,12 9.5,14.5 5.5,12.5\" fill=\"#FFF1F2\" opacity=\"0.9\"/><polygon points=\"5.5,14 9.5,16 9.5,18.5 5.5,16.5\" fill=\"#FFF1F2\" opacity=\"0.65\"/><polygon points=\"14.5,12 18.5,10 18.5,12.5 14.5,14.5\" fill=\"#FECDD3\" opacity=\"0.75\"/><polygon points=\"14.5,16 18.5,14 18.5,16.5 14.5,18.5\" fill=\"#FECDD3\" opacity=\"0.5\"/>","detail":"<circle cx=\"10.5\" cy=\"10.5\" r=\"7.5\" fill=\"#E11D48\"/><circle cx=\"10.5\" cy=\"10.5\" r=\"5.5\" fill=\"#FFF1F2\"/><path d=\"M7.5 8.5a4 4 0 0 1 5-1\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M10.5 7.5v6M7.5 10.5h6\" stroke=\"#E11D48\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M16 16l5 5\" stroke=\"#18181B\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M16 16l5 5\" stroke=\"#FB7185\" stroke-width=\"1.4\" stroke-linecap=\"round\"/>","area":"<polygon points=\"12,2.5 21,7.5 12,12.5 3,7.5\" fill=\"#93C5FD\"/><polygon points=\"3,7.5 12,12.5 12,21.5 3,16.5\" fill=\"#2563EB\"/><polygon points=\"21,7.5 12,12.5 12,21.5 21,16.5\" fill=\"#1E3A8A\"/><path d=\"M7.5 7.5h9M12 5v5\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\" opacity=\"0.85\"/>","render":"<polygon points=\"12,2 21,7 12,12 3,7\" fill=\"#FDBA74\"/><polygon points=\"3,7 12,12 12,22 3,17\" fill=\"#FB7185\"/><polygon points=\"21,7 12,12 12,22 21,17\" fill=\"#BE123C\"/><polygon points=\"12,2 21,7 12,12 3,7\" fill=\"#FFFFFF\" opacity=\"0.25\"/><path d=\"M12 12v10M12 12L3 7M12 12l9-5\" stroke=\"#FFFFFF\" stroke-width=\"0.9\" opacity=\"0.6\"/>","download":"<rect x=\"3\" y=\"15\" width=\"18\" height=\"6\" rx=\"2.5\" fill=\"#27272A\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"5\" rx=\"2.5\" fill=\"#52525B\"/><path d=\"M12 3v10\" stroke=\"#FB7185\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"7,10 17,10 12,15.5\" fill=\"#E11D48\"/>","upload":"<rect x=\"3\" y=\"15\" width=\"18\" height=\"6\" rx=\"2.5\" fill=\"#27272A\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"5\" rx=\"2.5\" fill=\"#52525B\"/><path d=\"M12 14V5\" stroke=\"#38BDF8\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"7,8.5 17,8.5 12,3\" fill=\"#0284C7\"/>","doc":"<rect x=\"6\" y=\"4\" width=\"14\" height=\"17\" rx=\"2.5\" fill=\"#D4D4D8\"/><path d=\"M4 4.5A2.5 2.5 0 0 1 6.5 2H14l5 5v12.5A2.5 2.5 0 0 1 16.5 22h-10A2.5 2.5 0 0 1 4 19.5v-15z\" fill=\"#FFFFFF\" stroke=\"#D4D4D8\" stroke-width=\"1\"/><polygon points=\"14,2 19,7 14,7\" fill=\"#FB7185\"/><rect x=\"7\" y=\"10.5\" width=\"8.5\" height=\"1.8\" rx=\"0.9\" fill=\"#52525B\"/><rect x=\"7\" y=\"14\" width=\"6\" height=\"1.8\" rx=\"0.9\" fill=\"#A1A1AA\"/><rect x=\"7\" y=\"17.5\" width=\"7.5\" height=\"1.8\" rx=\"0.9\" fill=\"#E11D48\"/>","edit":"<path d=\"M16.5 3.5l4 4L9 19l-5.5 1.5L5 15L16.5 3.5z\" fill=\"#FB923C\"/><path d=\"M16.5 3.5l4 4-2.5 2.5-4-4 2.5-2.5z\" fill=\"#E11D48\"/><polygon points=\"5,15 9,19 3.5,20.5\" fill=\"#27272A\"/><path d=\"M14 6l4 4\" stroke=\"#FFF7ED\" stroke-width=\"1.2\"/>","home":"<polygon points=\"12,2.5 21.5,9.5 12,14 2.5,9.5\" fill=\"#FB7185\"/><polygon points=\"4.5,10.5 12,14 12,21.5 4.5,18\" fill=\"#F4F4F5\"/><polygon points=\"19.5,10.5 12,14 12,21.5 19.5,18\" fill=\"#D4D4D8\"/><polygon points=\"9.5,15.5 12,16.8 12,21.5 9.5,20.2\" fill=\"#E11D48\"/>","save":"<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3.5\" fill=\"#10B981\"/><rect x=\"6.5\" y=\"3\" width=\"10\" height=\"6.5\" rx=\"1\" fill=\"#ECFDF5\"/><rect x=\"6.5\" y=\"13\" width=\"11\" height=\"8\" rx=\"1.5\" fill=\"#047857\"/><rect x=\"13\" y=\"4.5\" width=\"2\" height=\"3.5\" rx=\"0.6\" fill=\"#059669\"/>","settings":"<rect x=\"3\" y=\"5\" width=\"18\" height=\"3\" rx=\"1.5\" fill=\"#D4D4D8\"/><circle cx=\"8.5\" cy=\"6.5\" r=\"3\" fill=\"#E11D48\"/><circle cx=\"8.5\" cy=\"6.5\" r=\"1.2\" fill=\"#FFF1F2\"/><rect x=\"3\" y=\"10.5\" width=\"18\" height=\"3\" rx=\"1.5\" fill=\"#D4D4D8\"/><circle cx=\"15.5\" cy=\"12\" r=\"3\" fill=\"#27272A\"/><circle cx=\"15.5\" cy=\"12\" r=\"1.2\" fill=\"#F4F4F5\"/><rect x=\"3\" y=\"16\" width=\"18\" height=\"3\" rx=\"1.5\" fill=\"#D4D4D8\"/><circle cx=\"10.5\" cy=\"17.5\" r=\"3\" fill=\"#FB923C\"/><circle cx=\"10.5\" cy=\"17.5\" r=\"1.2\" fill=\"#FFF7ED\"/>","trash":"<rect x=\"5\" y=\"7\" width=\"14\" height=\"14\" rx=\"2.5\" fill=\"#F43F5E\"/><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"3\" rx=\"1.5\" fill=\"#BE123C\"/><rect x=\"9\" y=\"2.5\" width=\"6\" height=\"2.5\" rx=\"1\" fill=\"#881337\"/><path d=\"M9.5 11v6.5M14.5 11v6.5\" stroke=\"#FFF1F2\" stroke-width=\"1.6\" stroke-linecap=\"round\"/>","plus":"<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5.5\" fill=\"#E11D48\"/><path d=\"M12 7.5v9M7.5 12h9\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"9.5\" fill=\"#F59E0B\"/><circle cx=\"10\" cy=\"9.5\" r=\"5\" fill=\"#FDE68A\" opacity=\"0.35\"/><path d=\"M12 11v5.5\" stroke=\"#FFFFFF\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"7.5\" r=\"1.3\" fill=\"#FFFFFF\"/>","ban":"<circle cx=\"12\" cy=\"12\" r=\"9.5\" fill=\"#E11D48\"/><circle cx=\"12\" cy=\"12\" r=\"6.5\" fill=\"#FFF1F2\"/><path d=\"M7.5 7.5l9 9\" stroke=\"#E11D48\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>","spark":"<polygon points=\"12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9\" fill=\"#F97316\"/><polygon points=\"12,2 15,9 12,12 9,9\" fill=\"#FDBA74\"/><polygon points=\"12,12 15,15 12,22 9,15\" fill=\"#E11D48\"/>","bolt":"<polygon points=\"13.5,2 4.5,13.5 11.5,13.5 10.5,22 19.5,10.5 12.5,10.5\" fill=\"#F59E0B\"/><polygon points=\"13.5,2 4.5,13.5 11.5,13.5 12.5,10.5\" fill=\"#FDE047\"/>","tag":"<path d=\"M3 4.5A1.5 1.5 0 0 1 4.5 3h6.8a2 2 0 0 1 1.4.6l8 8a2 2 0 0 1 0 2.8l-5.3 5.3a2 2 0 0 1-2.8 0l-8-8a2 2 0 0 1-.6-1.4V4.5z\" fill=\"#FB7185\"/><circle cx=\"8\" cy=\"8\" r=\"1.8\" fill=\"#FFFFFF\"/>","folder":"<path d=\"M3 6.5A2.5 2.5 0 0 1 5.5 4H10l2 2.5h6.5A2.5 2.5 0 0 1 21 9v9.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-12z\" fill=\"#F59E0B\"/><rect x=\"3\" y=\"8.5\" width=\"18\" height=\"12.5\" rx=\"2.5\" fill=\"#FBBF24\"/>","target":"<circle cx=\"12\" cy=\"12\" r=\"9.5\" fill=\"#E11D48\"/><circle cx=\"12\" cy=\"12\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"12\" cy=\"12\" r=\"3\" fill=\"#FB7185\"/>","layers":"<polygon points=\"12,3 21.5,8 12,13 2.5,8\" fill=\"#FB7185\"/><polygon points=\"2.5,12 12,17 21.5,12 19,10.7 12,14.4 5,10.7\" fill=\"#E11D48\"/><polygon points=\"2.5,16 12,21 21.5,16 19,14.7 12,18.4 5,14.7\" fill=\"#9F1239\"/>","pin":"<path d=\"M12 22s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 15.8 12 22 12 22z\" fill=\"#E11D48\"/><circle cx=\"12\" cy=\"10.5\" r=\"3\" fill=\"#FFF1F2\"/>","refresh":"<circle cx=\"12\" cy=\"12\" r=\"9.5\" fill=\"#3B82F6\"/><path d=\"M16.5 10a5 5 0 0 0-8.6-1.5M7.5 14a5 5 0 0 0 8.6 1.5\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"17.5,7.5 17.5,11 14,10.5\" fill=\"#FFFFFF\"/><polygon points=\"6.5,16.5 6.5,13 10,13.5\" fill=\"#FFFFFF\"/>","lock":"<path d=\"M8 11V7.5a4 4 0 0 1 8 0V11\" stroke=\"#71717A\" stroke-width=\"2.4\" fill=\"none\"/><rect x=\"4.5\" y=\"10.5\" width=\"15\" height=\"11\" rx=\"3\" fill=\"#27272A\"/><circle cx=\"12\" cy=\"16\" r=\"1.8\" fill=\"#FB7185\"/>","key":"<circle cx=\"8\" cy=\"15\" r=\"5\" fill=\"#F59E0B\"/><circle cx=\"8\" cy=\"15\" r=\"2\" fill=\"#FEF3C7\"/><path d=\"M11.8 11.8L20 4m-2.5 2.5l2.5 2.5m-4.5-0.5l2 2\" stroke=\"#D97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/>","check":"<circle cx=\"12\" cy=\"12\" r=\"9.5\" fill=\"#10B981\"/><path d=\"M8 12.2l2.6 2.6 5.4-5.4\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/>","dot":"<circle cx=\"12\" cy=\"12\" r=\"6\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"#FFFFFF\" opacity=\"0.6\"/>"};
+    function archIcon(key) {
+      const p = ARCH_ICON_PATHS[key] || ARCH_ICON_PATHS.doc;
+      return '<svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true">' + p + '</svg>';
+    }
+
     // ⭐️ [이력서, 자기소개서, 포트폴리오 기본 메타 데이터 정의] ⭐️
     // ========================================================
     const DEFAULT_RESUME_DATA = {
@@ -2468,8 +2486,8 @@
           title: r.title || `3D 하이퍼리얼 렌더 컷 #${idx + 1}`,
           desc: r.desc || '공간의 마감재 질감과 조명 연출을 실시간 레이트레이싱 기법으로 시각화한 투시도입니다.',
           image: r.image,
-          scale: idx === 0 ? '⭐ 3D MAIN' : '3D VIEW',
-          tag: `🖼️ 3D Render Perspective (${idx + 1}/${renders.length || 1})`,
+          scale: idx === 0 ? '3D MAIN' : '3D VIEW',
+          tag: `3D Render Perspective (${idx + 1}/${renders.length || 1})`,
           isPrimary: idx === 0
         });
       });
@@ -2478,7 +2496,7 @@
       const drawings = p.drawings || [];
       const activeDrawings = drawings.filter(d => d.enabled === true);
       activeDrawings.forEach((d, idx) => {
-        const icon = d.key === 'floor' ? '📐' : (d.key === 'ceiling' ? '💡' : (d.key === 'elevation' ? '🏛️' : (d.key === 'detail' ? '🔍' : '📄')));
+        const icon = archIcon(d.key === 'floor' ? 'floor' : (d.key === 'ceiling' ? 'ceiling' : (d.key === 'elevation' ? 'elevation' : (d.key === 'detail' ? 'detail' : 'doc'))));
         items.push({
           mediaType: '2d',
           id: d.id,
@@ -2488,7 +2506,7 @@
           scale: d.scale || '2D CAD',
           desc: d.desc,
           image: d.image,
-          tag: `📐 2D CAD 도면 (${idx + 1}/${activeDrawings.length}) · ${d.title}`,
+          tag: `2D CAD 도면 (${idx + 1}/${activeDrawings.length}) · ${d.title}`,
           icon: icon,
           isPrimary: false
         });
@@ -2537,7 +2555,7 @@
                     class="w-full h-full object-contain"
                   />
                   <span class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-[10px] uppercase font-mono tracking-widest bg-zinc-950 text-white font-bold shadow-md">
-                    📐 CAD X-RAY (${hoverDrawing.title.split(' ')[0]})
+                    CAD X-RAY (${hoverDrawing.title.split(' ')[0]})
                   </span>
                 </div>
               ` : ''}
@@ -2572,12 +2590,12 @@
                 <button 
                   onclick="openUploadModal('${p.id}', 'info')"
                   class="text-[11px] font-mono font-bold text-zinc-900 hover:bg-zinc-950 hover:text-white bg-white border border-zinc-300 rounded-lg px-2.5 py-1 transition-colors cursor-pointer"
-                >✏️ 수정</button>
+                ><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3.5l4 4L9 19l-5.5 1.5L5 15L16.5 3.5z" fill="#FB923C"/><path d="M16.5 3.5l4 4-2.5 2.5-4-4 2.5-2.5z" fill="#E11D48"/><polygon points="5,15 9,19 3.5,20.5" fill="#27272A"/><path d="M14 6l4 4" stroke="#FFF7ED" stroke-width="1.2"/></svg> 수정</button>
                 <button 
                   type="button"
                   onclick="deleteProject('${p.id}')"
                   class="text-[11px] font-mono font-bold text-rose-600 hover:bg-rose-600 hover:text-white bg-white border border-rose-300 rounded-lg px-2.5 py-1 transition-colors cursor-pointer"
-                >🗑️ 제외</button>
+                ><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="14" rx="2.5" fill="#F43F5E"/><rect x="3.5" y="5" width="17" height="3" rx="1.5" fill="#BE123C"/><rect x="9" y="2.5" width="6" height="2.5" rx="1" fill="#881337"/><path d="M9.5 11v6.5M14.5 11v6.5" stroke="#FFF1F2" stroke-width="1.6" stroke-linecap="round"/></svg> 제외</button>
               </div>
             </div>
 
@@ -2587,7 +2605,7 @@
                 <span id="card-tag-${p.id}" class="text-zinc-500 font-bold">${p.categoryName}</span>
                 <div class="flex items-center gap-1.5 flex-wrap">
                   <span id="card-area-${p.id}" class="px-2.5 py-1 rounded-lg bg-zinc-100 border border-zinc-200 text-zinc-950 font-extrabold">
-                    📐 ${p.area}
+                    <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2.5 21,7.5 12,12.5 3,7.5" fill="#93C5FD"/><polygon points="3,7.5 12,12.5 12,21.5 3,16.5" fill="#2563EB"/><polygon points="21,7.5 12,12.5 12,21.5 21,16.5" fill="#1E3A8A"/><path d="M7.5 7.5h9M12 5v5" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/></svg> ${p.area}
                   </span>
                   <span class="px-2.5 py-1 rounded-lg bg-white border border-zinc-200 text-zinc-500 font-semibold">
                     ${p.year}
@@ -2605,16 +2623,16 @@
 
               <!-- 2D CAD 도면 바로가기 -->
               ${activeDrawings.length > 0 ? `
-                <div class="pt-1 flex flex-wrap gap-1.5">
+                <div class="pt-1.5 flex flex-wrap gap-2">
                   ${activeDrawings.map(d => {
-                    const icon = d.key === 'floor' ? '📐' : (d.key === 'ceiling' ? '💡' : (d.key === 'elevation' ? '🏛️' : (d.key === 'detail' ? '🔍' : '📄')));
+                    const icon = archIcon(d.key === 'floor' ? 'floor' : (d.key === 'ceiling' ? 'ceiling' : (d.key === 'elevation' ? 'elevation' : (d.key === 'detail' ? 'detail' : 'doc'))));
                     const shortTitle = d.title.split(' ')[0] + (d.title.split(' ')[1] ? ' ' + d.title.split(' ')[1] : '');
                     return `
                       <button 
                         onclick="openModal('${p.id}', '${d.id}')" 
-                        class="px-2.5 py-1 rounded-lg bg-zinc-50 hover:bg-zinc-950 hover:text-white border border-zinc-200 text-[11px] font-mono font-semibold text-zinc-700 transition-all cursor-pointer"
+                        class="px-3.5 py-2 rounded-xl bg-zinc-50 hover:bg-zinc-950 hover:text-white border border-zinc-200 text-xs font-mono font-bold text-zinc-800 transition-all inline-flex items-center gap-1.5 cursor-pointer"
                         title="${d.title} 열람"
-                      >${icon} ${shortTitle} ↗</button>
+                      >${icon} <span>${shortTitle}</span> <span class="opacity-60">↗</span></button>
                     `;
                   }).join('')}
                 </div>
@@ -2635,7 +2653,7 @@
             <div class="flex flex-col sm:flex-row gap-2">
               <button
                 onclick="openModal('${p.id}', 'render', 0)"
-                class="viewer-expand flex-1 py-3 rounded-xl btn-rose-grad text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-sm cursor-pointer"
+                class="viewer-expand flex-1 py-3.5 px-5 rounded-xl btn-rose-grad text-sm font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-sm cursor-pointer"
               >
                 <span>3D &amp; 2D 전체 보기</span>
                 <span>→</span>
@@ -2645,7 +2663,7 @@
                 class="editor-only px-3.5 py-2.5 rounded-xl bg-white hover:bg-zinc-950 hover:text-white text-zinc-900 border border-zinc-300 text-xs font-mono font-bold transition-all flex items-center justify-center gap-1 cursor-pointer"
                 title="3D 렌더 및 2D 캐드 도면 관리"
               >
-                <span>⚙️ 관리</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="8.5" cy="6.5" r="3" fill="#E11D48"/><circle cx="8.5" cy="6.5" r="1.2" fill="#FFF1F2"/><rect x="3" y="10.5" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="15.5" cy="12" r="3" fill="#27272A"/><circle cx="15.5" cy="12" r="1.2" fill="#F4F4F5"/><rect x="3" y="16" width="18" height="3" rx="1.5" fill="#D4D4D8"/><circle cx="10.5" cy="17.5" r="3" fill="#FB923C"/><circle cx="10.5" cy="17.5" r="1.2" fill="#FFF7ED"/></svg> 관리</span>
               </button>
             </div>
           </div>
@@ -2846,7 +2864,7 @@
       const tName = (PORTFOLIO_TOC_STYLES.find(x => x.id === portfolioPrintToc)?.name || portfolioPrintToc);
       const fName = (PRINT_FONT_PRESETS.find(x => x.id === printFontId)?.name || printFontId).split(' (')[0];
       if (typeof showModeToast === 'function') {
-        showModeToast(true, `✅ <strong>출력 설정 저장 완료!</strong> [${lName} · 표지 ${cName} · 목차 ${tName} · ${portfolioPrintPaper} · ${fName}] 이제 [포트폴리오 다운로드]에 바로 적용됩니다.`);
+        showModeToast(true, `<svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#10B981"/><path d="M8 12.2l2.6 2.6 5.4-5.4" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> <strong>출력 설정 저장 완료!</strong> [${lName} · 표지 ${cName} · 목차 ${tName} · ${portfolioPrintPaper} · ${fName}] 이제 [포트폴리오 다운로드]에 바로 적용됩니다.`);
       } else {
         alert('출력 설정이 저장되었습니다. 이제 [포트폴리오 다운로드]에 바로 적용됩니다.');
       }
@@ -4187,7 +4205,7 @@
               class="px-2 py-1 bg-red-50 hover:bg-red-600 text-red-600 hover:text-white border border-red-200 rounded text-xs font-mono transition-colors cursor-pointer shrink-0"
               title="이 소프트웨어 항목 삭제"
             >
-              🗑️
+              
             </button>
           </div>
           <div class="flex items-center gap-2">
@@ -4276,13 +4294,13 @@
         let statusBadge = '';
         let barColor = 'bg-amber-500';
         if (pct >= 80 && pct <= 100) {
-          statusBadge = '<span class="text-emerald-700 font-bold">🟢 최적 분량 달성 (채용 공고 기준 80~100% 충족)</span>';
+          statusBadge = '<span class="text-emerald-700 font-bold"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 최적 분량 달성 (채용 공고 기준 80~100% 충족)</span>';
           barColor = 'bg-emerald-500';
         } else if (pct < 80) {
-          statusBadge = '<span class="text-amber-700 font-medium">🟡 분량 보강 권장 (목표의 80% 이상 작성 권장)</span>';
+          statusBadge = '<span class="text-amber-700 font-medium"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 분량 보강 권장 (목표의 80% 이상 작성 권장)</span>';
           barColor = 'bg-amber-500';
         } else {
-          statusBadge = '<span class="text-rose-700 font-bold">🔴 분량 초과 주의 (채용 사이트 제출 시 입력 차단 주의)</span>';
+          statusBadge = '<span class="text-rose-700 font-bold"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 분량 초과 주의 (채용 사이트 제출 시 입력 차단 주의)</span>';
           barColor = 'bg-rose-500';
         }
         const barWidth = Math.min(pct, 100);
@@ -4339,7 +4357,7 @@
                 class="px-2 py-1 text-[11px] font-mono text-rose-600 hover:bg-rose-50 border border-rose-200 rounded transition-colors cursor-pointer"
                 title="이 문항 삭제"
               >
-                🗑️ 삭제
+                삭제
               </button>
             </div>
           </div>
@@ -4354,7 +4372,7 @@
                 class="text-amber-800 hover:text-stone-900 text-[11px] font-mono font-bold flex items-center gap-1 cursor-pointer bg-amber-100 hover:bg-amber-200 border border-amber-300 px-2 py-0.5 rounded shadow-xs transition-colors"
                 title="소제목을 감각적이고 신뢰감 넘치는 제목으로 다듬습니다"
               >
-                <span>✨ 소제목 교정</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 소제목 교정</span>
               </button>
             </div>
             <input 
@@ -4378,7 +4396,7 @@
                   class="text-blue-900 hover:text-white hover:bg-blue-700 text-[11px] font-mono font-bold flex items-center gap-1 cursor-pointer bg-blue-100 border border-blue-300 px-2.5 py-1 rounded shadow-xs transition-colors"
                   title="작성하신 고유 경험을 100% 보존하면서 채용 목표 글자 수(${targetChars}자)에 맞춤 교열합니다"
                 >
-                  <span id="cover-ai-btn-text-${idx}">✨ ${targetChars}자 맞춤 AI 교정·교열</span>
+                  <span id="cover-ai-btn-text-${idx}"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> ${targetChars}자 맞춤 AI 교정·교열</span>
                 </button>
               </div>
             </div>
@@ -4463,13 +4481,13 @@
       let statusHtml = '';
       if (pct >= 80 && pct <= 100) {
         barColor = 'bg-emerald-500';
-        statusHtml = '<span class="text-emerald-700 font-bold">🟢 최적 분량 달성 (채용 공고 기준 80~100% 충족)</span>';
+        statusHtml = '<span class="text-emerald-700 font-bold"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 최적 분량 달성 (채용 공고 기준 80~100% 충족)</span>';
       } else if (pct < 80) {
         barColor = 'bg-amber-500';
-        statusHtml = '<span class="text-amber-700 font-medium">🟡 분량 보강 권장 (목표의 80% 이상 작성 권장)</span>';
+        statusHtml = '<span class="text-amber-700 font-medium"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 분량 보강 권장 (목표의 80% 이상 작성 권장)</span>';
       } else {
         barColor = 'bg-rose-500';
-        statusHtml = '<span class="text-rose-700 font-bold">🔴 분량 초과 주의 (채용 사이트 제출 시 입력 차단 주의)</span>';
+        statusHtml = '<span class="text-rose-700 font-bold"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 분량 초과 주의 (채용 사이트 제출 시 입력 차단 주의)</span>';
       }
 
       if (barEl) {
@@ -4573,7 +4591,7 @@
       renderResumeModalContents();
       updateResumeWebDOM();
       updateLandingWebDOM();
-      showUploadToast('🔄 이력서·자기소개서·표지·대문 데이터가 기본 샘플로 복원되었습니다.');
+      showUploadToast('이력서·자기소개서·표지·대문 데이터가 기본 샘플로 복원되었습니다.');
     }
 
     function updateResumeWebDOM() {
@@ -4807,7 +4825,7 @@
       if (seqBadge) {
         const shortName = item.mediaType === '3d'
           ? (item.isPrimary ? '3D 메인' : `3D #${item.renderIndex + 1}`)
-          : `${item.icon || '📐'} 2D ${item.title.split('(')[0].trim().replace(/^\d+\.\s*/, '')}`;
+          : `${item.icon || ''} 2D ${item.title.split('(')[0].trim().replace(/^\d+\.\s*/, '')}`;
         seqBadge.innerText = `${currentActiveMediaIndex + 1} / ${mediaList.length} · ${shortName}`;
       }
 
@@ -4866,17 +4884,17 @@
           imgEl.className = "w-full h-full object-contain md:object-cover";
           // ⭐️ 노란색 대표 썸네일 박스 전면 제거 (오직 감상용 단정한 모노크롬 텍스트만 유지) ⭐️
           if (isEditorMode && !item.isPrimary) {
-            tagEl.innerHTML = `<span>🖼️ 3D Perspective (${item.renderIndex + 1}/${rendersCount})</span> <button type="button" onclick="setPrimaryFromViewer()" class="bg-stone-800 hover:bg-stone-700 text-stone-200 border border-stone-600 font-mono text-[10px] px-2 py-0.5 shadow-sm transition-all cursor-pointer flex items-center gap-1" title="이 렌더를 대표 메인 썸네일로 지정">대표로 지정</button>`;
+            tagEl.innerHTML = `<span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 21,7 12,12 3,7" fill="#FDBA74"/><polygon points="3,7 12,12 12,22 3,17" fill="#FB7185"/><polygon points="21,7 12,12 12,22 21,17" fill="#BE123C"/><polygon points="12,2 21,7 12,12 3,7" fill="#FFFFFF" opacity="0.25"/><path d="M12 12v10M12 12L3 7M12 12l9-5" stroke="#FFFFFF" stroke-width="0.9" opacity="0.6"/></svg> 3D Perspective (${item.renderIndex + 1}/${rendersCount})</span> <button type="button" onclick="setPrimaryFromViewer()" class="bg-stone-800 hover:bg-stone-700 text-stone-200 border border-stone-600 font-mono text-[10px] px-2 py-0.5 shadow-sm transition-all cursor-pointer flex items-center gap-1" title="이 렌더를 대표 메인 썸네일로 지정">대표로 지정</button>`;
           } else {
-            tagEl.innerHTML = `<span>🖼️ 3D Perspective (${item.renderIndex + 1}/${rendersCount})</span>`;
+            tagEl.innerHTML = `<span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 21,7 12,12 3,7" fill="#FDBA74"/><polygon points="3,7 12,12 12,22 3,17" fill="#FB7185"/><polygon points="21,7 12,12 12,22 21,17" fill="#BE123C"/><polygon points="12,2 21,7 12,12 3,7" fill="#FFFFFF" opacity="0.25"/><path d="M12 12v10M12 12L3 7M12 12l9-5" stroke="#FFFFFF" stroke-width="0.9" opacity="0.6"/></svg> 3D Perspective (${item.renderIndex + 1}/${rendersCount})</span>`;
           }
           tagEl.className = "hidden sm:flex absolute bottom-4 right-4 bg-black/85 text-stone-200 text-xs px-3.5 py-1.5 font-mono border border-stone-700 items-center gap-2 z-10";
 
-          scaleBadge.innerText = (item.scale === '⭐ 3D MAIN' || item.scale === '3D MAIN') ? '3D PERSPECTIVE' : item.scale;
+          scaleBadge.innerText = (item.scale === '3D MAIN' || item.scale === '3D MAIN') ? '3D PERSPECTIVE' : item.scale;
           scaleBadge.className = "px-2 py-0.5 bg-stone-800 md:bg-stone-900 text-white font-mono font-bold text-[10.5px] sm:text-[11px] shrink-0";
         } else {
           imgEl.className = "w-full h-full object-contain bg-white p-2";
-          tagEl.innerHTML = `<span>📐 한국 실내건축 국가기술표준 도면 (${item.drawingIndex + 1}/${activeDrawingsCount}) · ${item.title}</span>`;
+          tagEl.innerHTML = `<span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,3 22,8.5 12,14 2,8.5" fill="#F4F4F5"/><polygon points="2,8.5 12,14 12,17.5 2,12" fill="#D4D4D8"/><polygon points="22,8.5 12,14 12,17.5 22,12" fill="#A1A1AA"/><polygon points="12,5.5 18.5,9 12,12.5 5.5,9" fill="#FDA4AF"/><polygon points="12,5.5 15.5,7.4 12,9.3 8.5,7.4" fill="#E11D48"/><path d="M12 14V17.5M2 8.5L12 14L22 8.5" stroke="#18181B" stroke-width="0.9" fill="none" opacity="0.35"/></svg> 한국 실내건축 국가기술표준 도면 (${item.drawingIndex + 1}/${activeDrawingsCount}) · ${item.title}</span>`;
           tagEl.className = "hidden sm:flex absolute bottom-4 right-4 bg-stone-900 text-white text-xs px-3.5 py-1.5 font-mono border border-stone-700 shadow-md font-bold z-10 items-center gap-2";
 
           scaleBadge.innerText = item.scale;
@@ -4989,7 +5007,7 @@
                 <img src="${item.image}" alt="${item.title}" class="w-full h-full object-contain" />
               </div>
               <div class="text-[9px] font-mono truncate text-stone-800 font-bold text-center border-t border-stone-100 pt-0.5">
-                ${item.icon || '📐'} ${shortTitle}
+                ${item.icon || ''} ${shortTitle}
               </div>
               <span class="absolute top-0.5 right-0.5 bg-stone-900 text-stone-200 font-mono text-[8px] px-1 font-bold">2D</span>
             </button>
@@ -5037,7 +5055,7 @@
       } else if (type === '2d') {
         const drawings = mediaList.filter(m => m.mediaType === '2d');
         if (drawings.length === 0) {
-          showUploadToast('⚠️ 이 프로젝트에 포함된 2D 도면이 없습니다. (모두 제외됨)');
+          showUploadToast('이 프로젝트에 포함된 2D 도면이 없습니다. (모두 제외됨)');
           return;
         }
         if (!currentItem || currentItem.mediaType !== '2d') {
@@ -5073,7 +5091,7 @@
       targetDrawing.enabled = false;
       await saveCustomData('drawings', p.id, p.drawings);
       renderProjects();
-      showUploadToast(`🚫 '${targetDrawing.title}' 도면이 제외되었습니다.`);
+      showUploadToast(`'${targetDrawing.title}' 도면이 제외되었습니다.`);
 
       const updatedMedia = getProjectActiveMedia(p);
       if (updatedMedia.length > 0) {
@@ -5162,7 +5180,7 @@
 
       const badge = document.getElementById('studio-meta-save-badge');
       if (badge) {
-        badge.innerHTML = '<span>🟢 실시간 자동 반영</span>';
+        badge.innerHTML = '<span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 실시간 자동 반영</span>';
         badge.className = 'px-2.5 py-1 text-[11px] font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 rounded flex items-center gap-1';
       }
 
@@ -5189,7 +5207,7 @@
     function triggerMetaAutoSave() {
       const badge = document.getElementById('studio-meta-save-badge');
       if (badge) {
-        badge.innerHTML = '<span>💾 실시간 저장 중...</span>';
+        badge.innerHTML = '<span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="#10B981"/><rect x="6.5" y="3" width="10" height="6.5" rx="1" fill="#ECFDF5"/><rect x="6.5" y="13" width="11" height="8" rx="1.5" fill="#047857"/><rect x="13" y="4.5" width="2" height="3.5" rx="0.6" fill="#059669"/></svg> 실시간 저장 중...</span>';
         badge.className = 'px-2.5 py-1 text-[11px] font-mono font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40 rounded flex items-center gap-1';
       }
 
@@ -5240,7 +5258,7 @@
       p.concept = generated;
       updateProjectDOMFields(p);
       triggerMetaAutoSave();
-      showUploadToast('✨ 공간 배치·동선·스타일 실무 콘셉트가 자동 작성되었습니다!');
+      showUploadToast('공간 배치·동선·스타일 실무 콘셉트가 자동 작성되었습니다!');
     }
 
     function onStudioM2Input(val) {
@@ -5391,12 +5409,12 @@
 
       const badge = document.getElementById('studio-meta-save-badge');
       if (badge) {
-        badge.innerHTML = '<span>🟢 실시간 자동 반영</span>';
+        badge.innerHTML = '<span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 실시간 자동 반영</span>';
         badge.className = 'px-2.5 py-1 text-[11px] font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 rounded flex items-center gap-1';
       }
 
       if (showToast) {
-        showUploadToast(`✅ 명칭("${p.title}"), 분류("${p.categoryName}"), 콘셉트 해설이 저장되었습니다.`);
+        showUploadToast(`명칭("${p.title}"), 분류("${p.categoryName}"), 콘셉트 해설이 저장되었습니다.`);
       }
     }
 
@@ -5533,8 +5551,8 @@
               <div class="min-w-0">
                 <div class="flex items-center gap-2 flex-wrap">
                   ${d.enabled 
-                    ? '<span class="px-2 py-0.5 bg-emerald-100 border border-emerald-300 text-emerald-800 text-[10px] font-mono font-bold">🟢 포트폴리오에 포함 중</span>'
-                    : '<span class="px-2 py-0.5 bg-rose-100 border border-rose-300 text-rose-800 text-[10px] font-mono font-bold">🚫 제외됨 (웹 &amp; PDF에서 숨김)</span>'
+                    ? '<span class="px-2 py-0.5 bg-emerald-100 border border-emerald-300 text-emerald-800 text-[10px] font-mono font-bold"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="10" cy="10" r="2" fill="#FFFFFF" opacity="0.6"/></svg> 포트폴리오에 포함 중</span>'
+                    : '<span class="px-2 py-0.5 bg-rose-100 border border-rose-300 text-rose-800 text-[10px] font-mono font-bold"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#E11D48"/><circle cx="12" cy="12" r="6.5" fill="#FFF1F2"/><path d="M7.5 7.5l9 9" stroke="#E11D48" stroke-width="2.4" stroke-linecap="round"/></svg> 제외됨 (웹 &amp; PDF에서 숨김)</span>'
                   }
                   ${d.isCustom ? '<span class="text-[10px] text-emerald-700 font-mono font-semibold">사용자 등록</span>' : ''}
                 </div>
@@ -5552,7 +5570,7 @@
                   : 'bg-emerald-600 text-white border-emerald-700 hover:bg-emerald-700'}"
                 title="${d.enabled ? '이 도면을 포트폴리오에서 제외(숨김)합니다' : '이 도면을 다시 포트폴리오에 포함합니다'}"
               >
-                <span>${d.enabled ? '🚫 이 도면 빼기 (제외)' : '➕ 다시 포함하기'}</span>
+                <span>${d.enabled ? '<svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#E11D48"/><circle cx="12" cy="12" r="6.5" fill="#FFF1F2"/><path d="M7.5 7.5l9 9" stroke="#E11D48" stroke-width="2.4" stroke-linecap="round"/></svg> 이 도면 빼기 (제외)' : '<svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="#E11D48"/><path d="M12 7.5v9M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg> 다시 포함하기'}</span>
               </button>
 
               <!-- 파일 교체 인풋 -->
@@ -5562,7 +5580,7 @@
                 class="px-2.5 py-1.5 bg-stone-900 text-white hover:bg-stone-800 text-xs font-mono transition-colors"
                 title="도면 이미지를 내 파일로 교체합니다"
               >
-                <span>📁 파일 교체</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H10l2 2.5h6.5A2.5 2.5 0 0 1 21 9v9.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-12z" fill="#F59E0B"/><rect x="3" y="8.5" width="18" height="12.5" rx="2.5" fill="#FBBF24"/></svg> 파일 교체</span>
               </button>
 
               <!-- 삭제 또는 복원 버튼 -->
@@ -5572,7 +5590,7 @@
                   class="px-2 py-1.5 bg-white text-stone-600 hover:bg-stone-100 border border-stone-300 text-xs font-mono transition-colors"
                   title="초기 샘플로 복원합니다"
                 >
-                  <span>🔄 복원</span>
+                  <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#3B82F6"/><path d="M16.5 10a5 5 0 0 0-8.6-1.5M7.5 14a5 5 0 0 0 8.6 1.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/><polygon points="17.5,7.5 17.5,11 14,10.5" fill="#FFFFFF"/><polygon points="6.5,16.5 6.5,13 10,13.5" fill="#FFFFFF"/></svg> 복원</span>
                 </button>
               ` : `
                 <button 
@@ -5580,7 +5598,7 @@
                   class="px-2 py-1.5 bg-rose-600 hover:bg-rose-700 text-white text-xs font-mono transition-colors"
                   title="이 도면을 영구 삭제합니다"
                 >
-                  <span>🗑️ 삭제</span>
+                  <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="14" rx="2.5" fill="#F43F5E"/><rect x="3.5" y="5" width="17" height="3" rx="1.5" fill="#BE123C"/><rect x="9" y="2.5" width="6" height="2.5" rx="1" fill="#881337"/><path d="M9.5 11v6.5M14.5 11v6.5" stroke="#FFF1F2" stroke-width="1.6" stroke-linecap="round"/></svg> 삭제</span>
                 </button>
               `}
             </div>
@@ -5597,7 +5615,7 @@
                   class="text-amber-600 hover:text-stone-900 font-mono font-bold text-[11px] underline flex items-center gap-1"
                   title="입력된 명칭을 분석하여 실무 포트폴리오 도면 설명을 자동 생성합니다"
                 >
-                  <span>✨ 명칭 기반 AI 실무 해설 자동 생성</span>
+                  <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 명칭 기반 AI 실무 해설 자동 생성</span>
                 </button>
               </div>
               <input 
@@ -5639,14 +5657,14 @@
               <div class="w-24 h-16 bg-stone-950 border border-stone-300 flex-shrink-0 overflow-hidden flex items-center justify-center relative shadow-sm">
                 <img src="${r.image}" alt="${r.title}" class="w-full h-full object-cover" />
                 <span class="absolute bottom-0 right-0 bg-stone-900 text-white font-mono text-[9px] px-1 font-bold">#0${idx + 1}</span>
-                ${idx === 0 ? '<span class="absolute top-0 left-0 bg-amber-400 text-stone-950 font-mono text-[9px] px-1 font-bold shadow">⭐ 대표</span>' : ''}
+                ${idx === 0 ? '<span class="absolute top-0 left-0 bg-amber-400 text-stone-950 font-mono text-[9px] px-1 font-bold shadow"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 대표</span>' : ''}
               </div>
               <div class="min-w-0">
                 <div class="flex items-center gap-2 flex-wrap">
                   <span class="text-xs font-mono font-bold text-stone-900 bg-stone-200 px-1.5 py-0.5">3D VIEW #${idx + 1}</span>
                   ${idx === 0 
-                    ? '<span class="px-2 py-0.5 bg-amber-400 text-stone-950 text-[10px] font-mono font-bold shadow-sm flex items-center gap-1">⭐ 대표 메인 썸네일</span>' 
-                    : `<button type="button" onclick="setPrimaryRender('${p.id}', '${r.id}')" class="px-2 py-0.5 bg-white hover:bg-amber-400 hover:text-stone-950 text-stone-700 border border-stone-300 hover:border-amber-500 text-[10px] font-mono font-bold transition-all shadow-sm flex items-center gap-1 cursor-pointer" title="이 렌더를 메인 대표 썸네일로 지정">⭐ 대표 썸네일로 지정</button>`
+                    ? '<span class="px-2 py-0.5 bg-amber-400 text-stone-950 text-[10px] font-mono font-bold shadow-sm flex items-center gap-1"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 대표 메인 썸네일</span>' 
+                    : `<button type="button" onclick="setPrimaryRender('${p.id}', '${r.id}')" class="px-2 py-0.5 bg-white hover:bg-amber-400 hover:text-stone-950 text-stone-700 border border-stone-300 hover:border-amber-500 text-[10px] font-mono font-bold transition-all shadow-sm flex items-center gap-1 cursor-pointer" title="이 렌더를 메인 대표 썸네일로 지정"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 대표 썸네일로 지정</button>`
                   }
                   ${r.isCustom ? '<span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 text-[10px] font-mono font-bold">MY FILE</span>' : ''}
                 </div>
@@ -5662,7 +5680,7 @@
                   class="px-2.5 py-1.5 bg-amber-100 hover:bg-amber-400 text-stone-950 border border-amber-300 hover:border-amber-500 text-xs font-mono font-bold transition-all shadow-sm flex items-center gap-1 cursor-pointer"
                   title="이 렌더 컷을 프로젝트 메인 대표 썸네일로 지정합니다"
                 >
-                  <span>⭐ 대표로 지정</span>
+                  <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 대표로 지정</span>
                 </button>
               ` : ''}
               <input type="file" id="file-render-${r.id}" accept="image/*" class="hidden" onchange="onRenderFileChange('${p.id}', '${r.id}', event)">
@@ -5671,7 +5689,7 @@
                 class="px-2.5 py-1.5 bg-stone-900 text-white hover:bg-stone-800 text-xs font-mono transition-colors"
                 title="이 렌더 이미지를 교체합니다"
               >
-                <span>📁 사진 교체</span>
+                <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H10l2 2.5h6.5A2.5 2.5 0 0 1 21 9v9.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-12z" fill="#F59E0B"/><rect x="3" y="8.5" width="18" height="12.5" rx="2.5" fill="#FBBF24"/></svg> 사진 교체</span>
               </button>
               ${p.renders.length > 1 ? `
                 <button 
@@ -5679,7 +5697,7 @@
                   class="px-2 py-1.5 bg-rose-50 text-rose-700 hover:bg-rose-100 border border-rose-200 text-xs font-mono transition-colors"
                   title="이 렌더 컷을 삭제합니다"
                 >
-                  <span>🗑️ 삭제</span>
+                  <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="14" rx="2.5" fill="#F43F5E"/><rect x="3.5" y="5" width="17" height="3" rx="1.5" fill="#BE123C"/><rect x="9" y="2.5" width="6" height="2.5" rx="1" fill="#881337"/><path d="M9.5 11v6.5M14.5 11v6.5" stroke="#FFF1F2" stroke-width="1.6" stroke-linecap="round"/></svg> 삭제</span>
                 </button>
               ` : ''}
             </div>
@@ -5695,7 +5713,7 @@
                   onclick="autoGenerateRenderDesc('${p.id}', '${r.id}')" 
                   class="text-amber-600 hover:text-stone-900 font-mono font-bold text-[11px] underline flex items-center gap-1"
                 >
-                  <span>✨ 명칭 기반 AI 실무 설명 자동 생성</span>
+                  <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> 명칭 기반 AI 실무 설명 자동 생성</span>
                 </button>
               </div>
               <input 
@@ -5759,7 +5777,7 @@
         }
       }
 
-      showUploadToast(d.enabled ? `✅ '${d.title}'이(가) 포트폴리오에 다시 포함되었습니다.` : `🚫 '${d.title}'이(가) 포트폴리오 및 PDF에서 제외(숨김)되었습니다.`);
+      showUploadToast(d.enabled ? `'${d.title}'이(가) 포트폴리오에 다시 포함되었습니다.` : `'${d.title}'이(가) 포트폴리오 및 PDF에서 제외(숨김)되었습니다.`);
     }
 
     // ⭐️ [새 도면 추가 폼 토글 및 등록]
@@ -5782,7 +5800,7 @@
       const projectCat = (document.getElementById('studio-project-category-input')?.value || (p ? p.categoryName : '') || '').trim();
       const desc = generateArchitecturalDescription('drawing', title, projectCat, projectTitle);
       document.getElementById('new-drawing-desc').value = desc;
-      showUploadToast('✨ 공간 배치·동선·스타일 기반 실무 설명이 작성되었습니다!');
+      showUploadToast('공간 배치·동선·스타일 기반 실무 설명이 작성되었습니다!');
     }
 
     function submitNewDrawing() {
@@ -5826,7 +5844,7 @@
 
           renderProjects();
           renderUploadModalContents(p.id);
-          showUploadToast(`✅ '${title}'이(가) 성공적으로 추가되었습니다!`);
+          showUploadToast(`'${title}'이(가) 성공적으로 추가되었습니다!`);
         };
         reader.readAsDataURL(file);
       } else {
@@ -5850,7 +5868,7 @@
           descInput.value = '';
           renderProjects();
           renderUploadModalContents(p.id);
-          showUploadToast(`✅ '${title}'이(가) 추가되었습니다! (파일 교체 버튼으로 도면 이미지를 등록하세요)`);
+          showUploadToast(`'${title}'이(가) 추가되었습니다! (파일 교체 버튼으로 도면 이미지를 등록하세요)`);
         });
       }
     }
@@ -5869,7 +5887,7 @@
       if (currentActiveProject && currentActiveProject.id === projectId) {
         renderModalTabs(p.id, currentActiveView);
       }
-      showUploadToast('🗑️ 도면이 삭제되었습니다.');
+      showUploadToast('도면이 삭제되었습니다.');
     }
 
     // ⭐️ [다중 3D 렌더 신규 추가 및 삭제]
@@ -5900,7 +5918,7 @@
 
         renderProjects();
         renderUploadModalContents(p.id);
-        showUploadToast(`✅ 새 3D 렌더 이미지가 추가되었습니다! (현재 총 ${p.renders.length}컷)`);
+        showUploadToast(`새 3D 렌더 이미지가 추가되었습니다! (현재 총 ${p.renders.length}컷)`);
       };
       reader.readAsDataURL(file);
       event.target.value = '';
@@ -5923,7 +5941,7 @@
       if (currentActiveProject && currentActiveProject.id === projectId && currentActiveView === 'render') {
         switchModalView('render', 0);
       }
-      showUploadToast('🗑️ 렌더 이미지가 삭제되었습니다.');
+      showUploadToast('렌더 이미지가 삭제되었습니다.');
     }
 
     // ⭐️ [3D 렌더 대표 메인 썸네일 지정 함수]
@@ -5957,7 +5975,7 @@
         switchModalView('render', 0);
       }
 
-      showUploadToast(`⭐ '${primary.title}'(이)가 프로젝트의 대표 메인 썸네일로 지정되었습니다!`);
+      showUploadToast(`'${primary.title}'(이)가 프로젝트의 대표 메인 썸네일로 지정되었습니다!`);
     }
 
     // 모달 뷰어에서 현재 보고 있는 렌더를 대표 썸네일로 지정하는 헬퍼
@@ -5990,7 +6008,7 @@
         if (currentActiveProject && currentActiveProject.id === projectId) {
           switchModalView(currentActiveView || d.id);
         }
-        showUploadToast(`✅ '${d.title}' 도면 파일이 교체되었습니다!`);
+        showUploadToast(`'${d.title}' 도면 파일이 교체되었습니다!`);
       };
       reader.readAsDataURL(file);
       event.target.value = '';
@@ -6015,7 +6033,7 @@
         if (currentActiveProject && currentActiveProject.id === projectId && currentActiveView === 'render') {
           switchModalView('render', currentActiveRenderIndex);
         }
-        showUploadToast(`✅ '${r.title}' 이미지가 교체되었습니다!`);
+        showUploadToast(`'${r.title}' 이미지가 교체되었습니다!`);
       };
       reader.readAsDataURL(file);
       event.target.value = '';
@@ -6039,38 +6057,38 @@
 
       if (type === 'resume_intro') {
         initialText = document.getElementById('input-resume-intro')?.value || RESUME_DATA.intro || '';
-        targetLabel = '👤 이력서 지원자 소개 한 줄 문구 (Quote)';
+        targetLabel = '이력서 지원자 소개 한 줄 문구 (Quote)';
         if (targetSection) targetSection.classList.add('hidden');
       } else if (type === 'cover_title') {
         const item = COVER_LETTER_DATA.items && COVER_LETTER_DATA.items[param];
         initialText = item?.title || '';
-        targetLabel = `📝 자기소개서 문항 #${param + 1} 소제목 (Title)`;
+        targetLabel = `자기소개서 문항 #${param + 1} 소제목 (Title)`;
         if (targetSection) targetSection.classList.add('hidden');
       } else if (type === 'cover_content') {
         const item = COVER_LETTER_DATA.items && COVER_LETTER_DATA.items[param];
         initialText = item?.content || '';
         const titleSnippet = item?.title ? ` (${item.title.slice(0, 18)}...)` : '';
-        targetLabel = `📝 자기소개서 문항 #${param + 1} 본문 (Content)${titleSnippet}`;
+        targetLabel = `자기소개서 문항 #${param + 1} 본문 (Content)${titleSnippet}`;
         currentAITargetChars = item?.targetChars || (param === 2 ? 1000 : 500);
         if (targetSection) targetSection.classList.remove('hidden');
         updateAITargetCharsUI();
       } else if (type === 'portfolio_subtitle') {
         initialText = document.getElementById('input-meta-subtitle')?.value || PORTFOLIO_META.portfolioSubtitle || '';
-        targetLabel = '🏷️ 포트폴리오 표지 슬로건 / 부제 (Subtitle)';
+        targetLabel = '포트폴리오 표지 슬로건 / 부제 (Subtitle)';
         if (targetSection) targetSection.classList.add('hidden');
       } else if (type === 'portfolio_intro') {
         initialText = document.getElementById('input-meta-intro')?.value || PORTFOLIO_META.portfolioIntro || '';
-        targetLabel = '🏷️ 포트폴리오 표지 기획 인트로 설명문 (Intro)';
+        targetLabel = '포트폴리오 표지 기획 인트로 설명문 (Intro)';
         if (targetSection) targetSection.classList.add('hidden');
       } else if (type === 'landing_desc') {
         initialText = document.getElementById('input-landing-hero-desc')?.value || LANDING_DATA.heroDesc || '';
-        targetLabel = '🏠 대문(Hero) 상세 소개/설명 문구';
+        targetLabel = '대문(Hero) 상세 소개/설명 문구';
         if (targetSection) targetSection.classList.add('hidden');
       } else if (type === 'project_concept') {
         const p = PROJECTS.find(item => item.id === currentUploadProjectId);
         initialText = document.getElementById('studio-project-concept-input')?.value || p?.concept || '';
         const projName = p ? (p.title || p.categoryName || '프로젝트') : '프로젝트';
-        targetLabel = `🏛️ [${projName}] 공간 기획 의도 및 콘셉트`;
+        targetLabel = `[${projName}] 공간 기획 의도 및 콘셉트`;
         if (targetSection) targetSection.classList.add('hidden');
       }
 
@@ -6108,7 +6126,7 @@
         COVER_LETTER_DATA.items[currentAIProofreadTarget.param].targetChars = valid;
         triggerCoverLetterAutoSave();
         const aiBtnText = document.getElementById(`cover-ai-btn-text-${currentAIProofreadTarget.param}`);
-        if (aiBtnText) aiBtnText.innerText = `✨ ${valid}자 맞춤 AI 교정·교열`;
+        if (aiBtnText) aiBtnText.innerText = `${valid}자 맞춤 AI 교정·교열`;
         updateCoverItemCharIndicator(currentAIProofreadTarget.param);
       }
       updateAITargetCharsUI();
@@ -6201,7 +6219,7 @@
       const oInput = document.getElementById('ai-openai-key-input');
       if (gInput) gInput.value = '';
       if (oInput) oInput.value = '';
-      showUploadToast('🗑️ 저장된 API 키가 삭제되었습니다.');
+      showUploadToast('저장된 API 키가 삭제되었습니다.');
     }
 
     async function runAIProofreading() {
@@ -6213,10 +6231,10 @@
 
       if (modeBadge) {
         if (sourceText.length > 0) {
-          modeBadge.innerText = '🟢 작성자 원문 100% 보존형 실무 교정·교열';
+          modeBadge.innerText = '작성자 원문 100% 보존형 실무 교정·교열';
           modeBadge.className = 'text-[11px] font-mono px-2.5 py-0.5 bg-emerald-100 text-emerald-800 border border-emerald-300 rounded-full font-bold shadow-xs';
         } else {
-          modeBadge.innerText = '💡 표준 실무 템플릿 제안 모드 (원문 작성 시 100% 맞춤 교정 전환)';
+          modeBadge.innerText = '표준 실무 템플릿 제안 모드 (원문 작성 시 100% 맞춤 교정 전환)';
           modeBadge.className = 'text-[11px] font-mono px-2.5 py-0.5 bg-amber-100 text-amber-900 border border-amber-300 rounded-full font-bold shadow-xs';
         }
       }
@@ -6224,7 +6242,7 @@
       if (!container) return;
       container.innerHTML = `
         <div class="p-8 text-center text-stone-500 font-mono text-xs space-y-2">
-          <div class="inline-block animate-spin text-amber-500 text-lg">⚡</div>
+          <div class="inline-block animate-spin text-amber-500 text-lg"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13.5,2 4.5,13.5 11.5,13.5 10.5,22 19.5,10.5 12.5,10.5" fill="#F59E0B"/><polygon points="13.5,2 4.5,13.5 11.5,13.5 12.5,10.5" fill="#FDE047"/></svg></div>
           <p>작성하신 내용을 바탕으로 기계투를 걷어내고 실무 건축가의 언어로 교정하는 중입니다...</p>
         </div>
       `;
@@ -6245,7 +6263,7 @@
 
       if (!candidates || candidates.length === 0) {
         if (statusBadge) {
-          statusBadge.innerText = '⚡ 초고속 실무 뉴럴 엔진 활성';
+          statusBadge.innerText = '초고속 실무 뉴럴 엔진 활성';
           statusBadge.className = 'text-[10px] font-mono px-2 py-0.5 bg-emerald-100 text-emerald-800 border border-emerald-300 rounded font-semibold';
         }
         candidates = generateOfflineAICandidates(sourceText, currentAIProofreadTarget.type, currentAIProofreadTarget.param, currentAITweak, currentAITargetChars);
@@ -6287,13 +6305,13 @@
           const target = currentAITargetChars || 500;
           const pct = Math.round((withSpace / target) * 100);
           let badgeColor = 'bg-amber-100 text-amber-900 border-amber-300';
-          let statusText = '🟡 분량 부족';
+          let statusText = '분량 부족';
           if (pct >= 80 && pct <= 100) {
             badgeColor = 'bg-emerald-100 text-emerald-900 border-emerald-300 font-bold';
-            statusText = '🟢 최적 분량 달성 (80~100%)';
+            statusText = '최적 분량 달성 (80~100%)';
           } else if (pct > 100) {
             badgeColor = 'bg-rose-100 text-rose-900 border-rose-300 font-bold';
-            statusText = '🔴 분량 초과 주의';
+            statusText = '분량 초과 주의';
           }
           charInfoHtml = `
             <div class="flex items-center gap-1.5 text-[11px] font-mono flex-wrap">
@@ -6321,7 +6339,7 @@
               </span>
               ${hasUser 
                 ? '<span class="text-[10px] font-mono px-2 py-0.5 bg-emerald-50 text-emerald-700 border border-emerald-300 rounded font-bold shadow-2xs">✓ 작성자 원문 사실 100% 보존 교열</span>' 
-                : '<span class="text-[10px] font-mono px-2 py-0.5 bg-amber-50 text-amber-800 border border-amber-300 rounded shadow-2xs">💡 실무 표준 예시 제안 (초안 입력 시 100% 맞춤 교열)</span>'}
+                : '<span class="text-[10px] font-mono px-2 py-0.5 bg-amber-50 text-amber-800 border border-amber-300 rounded shadow-2xs"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#F59E0B"/><circle cx="10" cy="9.5" r="5" fill="#FDE68A" opacity="0.35"/><path d="M12 11v5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.3" fill="#FFFFFF"/></svg> 실무 표준 예시 제안 (초안 입력 시 100% 맞춤 교열)</span>'}
             </div>
             <div class="flex items-center gap-2">
               ${charInfoHtml}
@@ -6336,7 +6354,7 @@ ${text}
               onclick="copyAICandidateText(${idx})" 
               class="px-3 py-1 text-xs font-mono text-stone-600 hover:text-stone-900 bg-stone-100 hover:bg-stone-200 border border-stone-300 rounded cursor-pointer transition-colors"
             >
-              📋 복사
+              복사
             </button>
             <button 
               type="button" 
@@ -6406,7 +6424,7 @@ ${text}
         }
       }
 
-      showUploadToast('✨ 사람이 쓴 듯한 자연스러운 실무 문장으로 즉시 반영되었습니다!');
+      showUploadToast('사람이 쓴 듯한 자연스러운 실무 문장으로 즉시 반영되었습니다!');
       closeAIProofreadModal();
     }
 
@@ -6415,7 +6433,7 @@ ${text}
       if (!candidate || !candidate.text) return;
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(candidate.text).then(() => {
-          showUploadToast('📋 문장이 클립보드에 복사되었습니다.');
+          showUploadToast('문장이 클립보드에 복사되었습니다.');
         }).catch(() => fallbackCopy(candidate.text));
       } else {
         fallbackCopy(candidate.text);
@@ -6429,7 +6447,7 @@ ${text}
       temp.select();
       document.execCommand('copy');
       document.body.removeChild(temp);
-      showUploadToast('📋 문장이 클립보드에 복사되었습니다.');
+      showUploadToast('문장이 클립보드에 복사되었습니다.');
     }
 
     function cleanUserDraft(text) {
@@ -6577,21 +6595,21 @@ ${text}
         return [
           {
             styleKey: 'natural',
-            title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+            title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
             desc: '작성하신 초안의 의미를 100% 살리고, 매끄러운 어조로 다듬은 소개문',
             badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
             text: opt1
           },
           {
             styleKey: 'competency',
-            title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+            title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
             desc: '작성하신 내용에 2D CAD·3D 시각화·시공성 검증 전문성을 보강한 문장',
             badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
             text: opt2
           },
           {
             styleKey: 'minimal',
-            title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+            title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
             desc: '초안의 핵심 키워드만을 압축하여 한눈에 꽂히는 임팩트 문장',
             badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
             text: opt3
@@ -6625,21 +6643,21 @@ ${text}
       return [
         {
           styleKey: 'natural',
-          title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+          title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
           desc: '현업 실무자가 직접 쓴 듯 매끄럽고 설득력 있는 표준 문장',
           badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
           text: opt1
         },
         {
           styleKey: 'competency',
-          title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+          title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
           desc: 'CAD 실시설계, 3D 렌더링, 시공성 등 실무 전문 역량 강조',
           badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
           text: opt2
         },
         {
           styleKey: 'minimal',
-          title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+          title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
           desc: '군더더기를 걷어내고 한눈에 각인되는 간결한 임팩트',
           badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
           text: opt3
@@ -6672,21 +6690,21 @@ ${text}
         return [
           {
             styleKey: 'natural',
-            title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+            title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
             desc: '작성하신 소제목의 의도를 온전히 담아 매끄럽게 연결한 제목',
             badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
             text: opt1
           },
           {
             styleKey: 'competency',
-            title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+            title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
             desc: '작성하신 소제목에 실무 도면 역량과 신뢰도를 결합한 제목',
             badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
             text: opt2
           },
           {
             styleKey: 'minimal',
-            title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+            title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
             desc: '군더더기를 걷어내고 작성하신 핵심 주제를 명료하게 각인시키는 제목',
             badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
             text: opt3
@@ -6727,21 +6745,21 @@ ${text}
       return [
         {
           styleKey: 'natural',
-          title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+          title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
           desc: '부드럽고 설득력 있는 문장형 표준 소제목',
           badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
           text: opt1
         },
         {
           styleKey: 'competency',
-          title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+          title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
           desc: '실무 기술과 도면 완성도를 강조한 표준 소제목',
           badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
           text: opt2
         },
         {
           styleKey: 'minimal',
-          title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+          title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
           desc: '단호하고 임팩트 있는 핵심 소제목',
           badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
           text: opt3
@@ -6788,21 +6806,21 @@ ${text}
         return [
           {
             styleKey: 'natural',
-            title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+            title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
             desc: `작성하신 경험 100% 보존 · ${target}자 표준 맞춤`,
             badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
             text: opt1
           },
           {
             styleKey: 'competency',
-            title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+            title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
             desc: `작성하신 경험에 CAD·도면화 전문성 보강 · ${target}자 표준 맞춤`,
             badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
             text: opt2
           },
           {
             styleKey: 'minimal',
-            title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+            title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
             desc: `핵심 골격 압축 임팩트형 · ${target}자 기준 요약`,
             badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
             text: opt3
@@ -6826,21 +6844,21 @@ ${text}
       return [
         {
           styleKey: 'natural',
-          title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+          title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
           desc: `기계투 없는 유려한 문장 · ${target}자 표준 분량 (85%~95% 충족)`,
           badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
           text: template.opt1
         },
         {
           styleKey: 'competency',
-          title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+          title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
           desc: `2D CAD·3D 렌더·시공성 검증 전문성 강조 · ${target}자 표준 분량`,
           badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
           text: template.opt2
         },
         {
           styleKey: 'minimal',
-          title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+          title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
           desc: `군더더기 없는 핵심 임팩트형 · ${target}자 표준 분량`,
           badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
           text: template.opt3
@@ -6954,21 +6972,21 @@ ${text}
         return [
           {
             styleKey: 'natural',
-            title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+            title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
             desc: '작성하신 표지 슬로건을 살린 세련된 영·한 결합 슬로건',
             badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
             text: opt1
           },
           {
             styleKey: 'competency',
-            title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+            title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
             desc: '작성하신 슬로건에 2D CAD 실시도면과 시공 신뢰도를 결합한 슬로건',
             badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
             text: opt2
           },
           {
             styleKey: 'minimal',
-            title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+            title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
             desc: '작성하신 슬로건의 핵심만을 압축한 강렬한 슬로건',
             badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
             text: opt3
@@ -6994,21 +7012,21 @@ ${text}
       return [
         {
           styleKey: 'natural',
-          title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+          title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
           desc: '공간 철학과 따뜻한 시선이 담긴 세련된 영·한 결합 슬로건',
           badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
           text: opt1
         },
         {
           styleKey: 'competency',
-          title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+          title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
           desc: '도면의 정밀함과 시공 신뢰도를 선명하게 각인시키는 슬로건',
           badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
           text: opt2
         },
         {
           styleKey: 'minimal',
-          title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+          title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
           desc: '단어 간의 대비와 압축미를 극대화한 강렬한 슬로건',
           badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
           text: opt3
@@ -7032,21 +7050,21 @@ ${text}
         return [
           {
             styleKey: 'natural',
-            title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+            title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
             desc: '작성하신 포트폴리오 기획 의도를 유려하고 설득력 있게 교정한 인트로',
             badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
             text: opt1
           },
           {
             styleKey: 'competency',
-            title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+            title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
             desc: '작성하신 내용에 도면 세트 완결성과 실무 검증력을 부각시킨 인트로',
             badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
             text: opt2
           },
           {
             styleKey: 'minimal',
-            title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+            title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
             desc: '군더더기를 걷어내고 작성하신 핵심 철학만을 명쾌하게 전달하는 인트로',
             badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
             text: opt3
@@ -7072,21 +7090,21 @@ ${text}
       return [
         {
           styleKey: 'natural',
-          title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+          title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
           desc: '기획과 도면화 과정을 조리 있게 설명하는 편안한 인트로',
           badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
           text: opt1
         },
         {
           styleKey: 'competency',
-          title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+          title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
           desc: '도면 세트의 구체적 구성과 기술적 완결성을 강조한 인트로',
           badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
           text: opt2
         },
         {
           styleKey: 'minimal',
-          title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+          title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
           desc: '군더더기를 뺀 핵심 설계 철학과 포부 전달',
           badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
           text: opt3
@@ -7110,21 +7128,21 @@ ${text}
         return [
           {
             styleKey: 'natural',
-            title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+            title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
             desc: '작성하신 대문 소개글의 톤앤매너를 유연하게 다듬은 환영문',
             badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
             text: opt1
           },
           {
             styleKey: 'competency',
-            title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+            title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
             desc: '작성하신 소개글에 실무 기술 스택과 완성도를 한층 강조한 전문 문구',
             badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
             text: opt2
           },
           {
             styleKey: 'minimal',
-            title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+            title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
             desc: '한눈에 핵심이 읽히는 정갈하고 현대적인 소개문',
             badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
             text: opt3
@@ -7150,21 +7168,21 @@ ${text}
       return [
         {
           styleKey: 'natural',
-          title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+          title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
           desc: '방문객과 면접관에게 환영과 신뢰를 전하는 매끄러운 안내문',
           badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
           text: opt1
         },
         {
           styleKey: 'competency',
-          title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+          title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
           desc: '실무 기술 스택과 도면 완성도를 명확히 드러내는 전문 소개문',
           badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
           text: opt2
         },
         {
           styleKey: 'minimal',
-          title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+          title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
           desc: '한눈에 핵심이 읽히는 정갈하고 현대적인 소개문',
           badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
           text: opt3
@@ -7191,21 +7209,21 @@ ${text}
         return [
           {
             styleKey: 'natural',
-            title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+            title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
             desc: '작성하신 프로젝트 내용, 구역, 특성을 100% 살린 유연한 공간 기획 콘셉트',
             badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
             text: opt1
           },
           {
             styleKey: 'competency',
-            title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+            title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
             desc: '작성하신 콘셉트에 기능적 조닝 폭, 마감재 물성, 도면화 검증을 보강한 설명',
             badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
             text: opt2
           },
           {
             styleKey: 'minimal',
-            title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+            title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
             desc: '작성하신 기획의 본질만을 간결하게 압축한 미니멀 콘셉트',
             badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
             text: opt3
@@ -7228,21 +7246,21 @@ ${text}
       return [
         {
           styleKey: 'natural',
-          title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+          title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
           desc: '공간 배치, 동선 분리, 스타일 감성이 조화롭게 어우러진 완성형 콘셉트',
           badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
           text: opt1
         },
         {
           styleKey: 'competency',
-          title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+          title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
           desc: '기능별 조닝 폭, 시공 마감재, 조명 조도 등 실무적 디테일 강조',
           badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300',
           text: opt2
         },
         {
           styleKey: 'minimal',
-          title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+          title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
           desc: '핵심 설계 의도만을 압축하여 군더더기 없이 전달하는 미니멀 콘셉트',
           badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
           text: opt3
@@ -7340,19 +7358,19 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       const meta = [
         {
           styleKey: 'natural',
-          title: '🌿 옵션 1. 자연스러운 실무형 (Natural & Professional)',
+          title: '옵션 1. 자연스러운 실무형 (Natural & Professional)',
           desc: '원문의 경험과 의도를 100% 살려 사람이 쓴 듯 매끄럽고 설득력 있는 문장',
           badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-300'
         },
         {
           styleKey: 'competency',
-          title: '📐 옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
+          title: '옵션 2. 설계 역량 & 신뢰형 (Competency & Precision)',
           desc: '원문의 내용에 2D CAD 실시설계·3D 시각화·시공성 검증 전문성을 보강한 문장',
           badgeClass: 'bg-blue-100 text-blue-800 border border-blue-300'
         },
         {
           styleKey: 'minimal',
-          title: '💎 옵션 3. 정제된 미니멀형 (Concise & Impactful)',
+          title: '옵션 3. 정제된 미니멀형 (Concise & Impactful)',
           desc: '원문의 핵심만을 압축하여 한눈에 각인되는 간결한 임팩트 문장',
           badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300'
         }
@@ -7384,7 +7402,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
             await saveProjectCustomData(p.id);
             renderProjects();
             switchModalView('render', currentActiveRenderIndex);
-            showUploadToast('✅ 현재 투시도 이미지가 교체되었습니다!');
+            showUploadToast('현재 투시도 이미지가 교체되었습니다!');
           };
           reader.readAsDataURL(file);
         }
@@ -7399,7 +7417,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
             await saveProjectCustomData(p.id);
             renderProjects();
             switchModalView(d.id);
-            showUploadToast(`✅ '${d.title}' 도면 파일이 교체되었습니다!`);
+            showUploadToast(`'${d.title}' 도면 파일이 교체되었습니다!`);
           };
           reader.readAsDataURL(file);
         }
@@ -7464,7 +7482,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       d.desc = generated;
 
       saveDrawingMeta(projectId, drawingId);
-      showUploadToast('✨ 공간 배치·동선·스타일 기반 실무 설명이 작성되었습니다!');
+      showUploadToast('공간 배치·동선·스타일 기반 실무 설명이 작성되었습니다!');
     }
 
     function autoGenerateRenderDesc(projectId, renderId) {
@@ -7484,7 +7502,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       r.desc = generated;
 
       saveRenderMeta(projectId, renderId);
-      showUploadToast('✨ 공간 연출·무드·스타일 기반 실무 설명이 작성되었습니다!');
+      showUploadToast('공간 연출·무드·스타일 기반 실무 설명이 작성되었습니다!');
     }
 
     // ⭐️ [이 프로젝트의 전체 도면 & 렌더 실무 설명 일괄 자동 생성]
@@ -7526,7 +7544,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       renderUploadModalContents(p.id);
 
       if (showToast) {
-        showUploadToast(`🎉 '${title}' 공간을 자동 인식하여 콘셉트, 도면 및 투시도 설명이 일괄 완성되었습니다!`);
+        showUploadToast(`'${title}' 공간을 자동 인식하여 콘셉트, 도면 및 투시도 설명이 일괄 완성되었습니다!`);
       }
     }
 
@@ -7830,7 +7848,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
         renderModalTabs(p.id, currentActiveView);
         if (currentActiveView === drawingId) switchModalView(drawingId);
       }
-      showUploadToast('🔄 기본 샘플 도면으로 복원되었습니다.');
+      showUploadToast('기본 샘플 도면으로 복원되었습니다.');
     }
 
     // ⭐️ [프로젝트 전체 기본 샘플 복원]
@@ -7914,7 +7932,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
         if (modalConcept) modalConcept.innerText = p.concept;
         switchModalView('render', 0);
       }
-      showUploadToast('🔄 전체 항목이 기본 샘플로 안전하게 복원되었습니다.');
+      showUploadToast('전체 항목이 기본 샘플로 안전하게 복원되었습니다.');
     }
 
     // ========================================================
@@ -8320,7 +8338,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       updatePortfolioHeaderSummary();
       renderProjectOrderModalList();
 
-      showUploadToast(`🎉 '새 프로젝트 #${newNum}'이(가) 추가되었습니다! 스튜디오에서 명칭과 도면을 구성해보세요.`);
+      showUploadToast(`'새 프로젝트 #${newNum}'이(가) 추가되었습니다! 스튜디오에서 명칭과 도면을 구성해보세요.`);
       openUploadModal(newId, 'info');
     }
 
@@ -8353,7 +8371,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       updatePortfolioHeaderSummary();
       renderProjectOrderModalList();
 
-      showUploadToast(`🗑️ '${p.title}' 프로젝트가 포트폴리오에서 제외되었습니다.`);
+      showUploadToast(`'${p.title}' 프로젝트가 포트폴리오에서 제외되었습니다.`);
     }
 
     async function moveProject(projectId, direction) {
@@ -8372,7 +8390,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       updatePortfolioHeaderSummary();
       renderProjectOrderModalList();
 
-      showUploadToast(`✅ '${moved.title}' 프로젝트가 #${targetIdx + 1}번 순서로 변경되었습니다.`);
+      showUploadToast(`'${moved.title}' 프로젝트가 #${targetIdx + 1}번 순서로 변경되었습니다.`);
     }
 
     async function setProjectOrderIndex(projectId, newIndex) {
@@ -8391,7 +8409,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       updatePortfolioHeaderSummary();
       renderProjectOrderModalList();
 
-      showUploadToast(`✅ '${moved.title}' 프로젝트가 #${newIndex + 1}번 순서로 변경되었습니다.`);
+      showUploadToast(`'${moved.title}' 프로젝트가 #${newIndex + 1}번 순서로 변경되었습니다.`);
     }
 
     async function resetProjectOrder() {
@@ -8452,7 +8470,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       updatePortfolioHeaderSummary();
       renderProjectOrderModalList();
 
-      showUploadToast('🔄 프로젝트가 기본 표준 구성으로 초기화되었습니다.');
+      showUploadToast('프로젝트가 기본 표준 구성으로 초기화되었습니다.');
     }
 
     function openProjectOrderModal() {
@@ -8552,7 +8570,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
                 class="px-2.5 py-1.5 text-xs font-mono font-bold text-stone-700 hover:text-stone-950 bg-stone-100 hover:bg-stone-200 border border-stone-300 transition-colors cursor-pointer"
                 title="프로젝트 명칭 및 설정 수정"
               >
-                ✏️ 수정
+                수정
               </button>
 
               <button 
@@ -8561,7 +8579,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
                 class="px-2.5 py-1.5 text-xs font-mono font-bold text-rose-600 hover:bg-rose-600 hover:text-white border border-rose-300 transition-colors cursor-pointer"
                 title="이 프로젝트를 포트폴리오에서 제외(삭제)"
               >
-                🗑️ 제외
+                제외
               </button>
             </div>
           </div>
@@ -8900,7 +8918,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
         togglePortfolioMode();
         return;
       }
-      const entered = prompt("🔑 [KD 포트폴리오 관리자 인증]\n본인(작성자) 전용 비밀번호를 입력하세요:");
+      const entered = prompt("[KD 포트폴리오 관리자 인증]\n본인(작성자) 전용 비밀번호를 입력하세요:");
       if (entered === null) return;
 
       if (entered.trim() === ADMIN_SECRET_PIN || entered.trim() === "kd1234") {
@@ -8910,22 +8928,22 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
         isEditorMode = true;
         document.body.classList.add('is-admin-authorized');
         applyPortfolioModeUI();
-        showModeToast(true, "🔑 <strong>관리자 인증 성공!</strong> 이제 편집 도구가 나타납니다.");
+        showModeToast(true, "<svg class='arch-ico' viewBox='0 0 24 24' aria-hidden='true'><circle cx='8' cy='15' r='5' fill='#F59E0B'/><circle cx='8' cy='15' r='2' fill='#FEF3C7'/><path d='M11.8 11.8L20 4m-2.5 2.5l2.5 2.5m-4.5-0.5l2 2' stroke='#D97706' stroke-width='2.6' stroke-linecap='round'/></svg> <strong>관리자 인증 성공!</strong> 이제 편집 도구가 나타납니다.");
       } else {
-        alert("❌ 비밀번호가 올바르지 않습니다.");
+        alert("비밀번호가 올바르지 않습니다.");
       }
     }
 
     // 관리자 로그아웃 (다시 완벽히 잠그기)
     function logoutAdmin() {
-      if (!confirm("🔒 관리자 모드를 종료하고 다시 잠그시겠습니까?\n모든 편집 버튼과 도구가 즉시 사라집니다.")) return;
+      if (!confirm("관리자 모드를 종료하고 다시 잠그시겠습니까?\n모든 편집 버튼과 도구가 즉시 사라집니다.")) return;
       localStorage.removeItem('kd_admin_auth');
       localStorage.removeItem('kd_portfolio_mode');
       isAdminAuthorized = false;
       isEditorMode = false;
       document.body.classList.remove('is-admin-authorized');
       applyPortfolioModeUI();
-      showModeToast(false, "🔒 <strong>일반 방문자 모드로 잠겼습니다.</strong>");
+      showModeToast(false, "<svg class='arch-ico' viewBox='0 0 24 24' aria-hidden='true'><path d='M8 11V7.5a4 4 0 0 1 8 0V11' stroke='#71717A' stroke-width='2.4' fill='none'/><rect x='4.5' y='10.5' width='15' height='11' rx='3' fill='#27272A'/><circle cx='12' cy='16' r='1.8' fill='#FB7185'/></svg> <strong>일반 방문자 모드로 잠겼습니다.</strong>");
     }
 
     // 은밀한 로고 3회 연속 클릭 트리거
@@ -8979,7 +8997,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
         if (btn) {
           btn.className = "mode-floating-btn flex items-center gap-1.5 px-3 py-2 rounded-full bg-amber-400 hover:bg-amber-300 text-stone-950 font-mono text-xs font-bold border-2 border-stone-900 shadow-2xl cursor-pointer";
         }
-        if (icon) icon.innerText = "✏️";
+        if (icon) icon.innerText = "";
         if (text) text.innerText = "편집 모드";
         if (sub) sub.innerText = "[감상 전환]";
       } else {
@@ -8987,7 +9005,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
         if (btn) {
           btn.className = "mode-floating-btn flex items-center gap-1.5 px-3 py-2 rounded-full bg-stone-900/90 hover:bg-stone-950 backdrop-blur-md text-stone-200 hover:text-white font-mono text-xs font-semibold border border-stone-700 shadow-2xl cursor-pointer";
         }
-        if (icon) icon.innerText = "🔒";
+        if (icon) icon.innerText = "";
         if (text) text.innerText = "감상 모드";
         if (sub) sub.innerText = "[편집 전환]";
       }
@@ -9004,8 +9022,8 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
         (isEdit ? 'bg-amber-400 text-stone-950 border-2 border-stone-900' : 'bg-stone-950 text-white border border-stone-700') + 
         ' flex items-center gap-2';
       toast.innerHTML = customMsg ? `<span>${customMsg}</span>` : 
-        (isEdit ? '<span>✏️ <strong>편집 모드가 켜졌습니다.</strong> 수정 및 도면 관리 도구가 활성화됩니다.</span>' : 
-                  '<span>🔒 <strong>면접관 감상 모드가 켜졌습니다.</strong> 모든 편집 도구가 숨겨집니다.</span>');
+        (isEdit ? '<span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3.5l4 4L9 19l-5.5 1.5L5 15L16.5 3.5z" fill="#FB923C"/><path d="M16.5 3.5l4 4-2.5 2.5-4-4 2.5-2.5z" fill="#E11D48"/><polygon points="5,15 9,19 3.5,20.5" fill="#27272A"/><path d="M14 6l4 4" stroke="#FFF7ED" stroke-width="1.2"/></svg> <strong>편집 모드가 켜졌습니다.</strong> 수정 및 도면 관리 도구가 활성화됩니다.</span>' : 
+                  '<span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 11V7.5a4 4 0 0 1 8 0V11" stroke="#71717A" stroke-width="2.4" fill="none"/><rect x="4.5" y="10.5" width="15" height="11" rx="3" fill="#27272A"/><circle cx="12" cy="16" r="1.8" fill="#FB7185"/></svg> <strong>면접관 감상 모드가 켜졌습니다.</strong> 모든 편집 도구가 숨겨집니다.</span>');
       setTimeout(() => {
         toast.className = 'fixed top-6 right-6 z-[99999] px-4 py-3 rounded-lg shadow-2xl text-xs font-mono font-bold transition-all duration-300 transform translate-y-[-20px] opacity-0 pointer-events-none';
       }, 3000);
@@ -9016,7 +9034,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
     // ========================================================
     async function exportCurrentWebsiteHTML() {
       try {
-        showModeToast(true, "⏳ <strong>수정본을 패키징하는 중입니다...</strong>");
+        showModeToast(true, "<svg class='arch-ico' viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9.5' fill='#3B82F6'/><path d='M16.5 10a5 5 0 0 0-8.6-1.5M7.5 14a5 5 0 0 0 8.6 1.5' stroke='#FFFFFF' stroke-width='2' stroke-linecap='round' fill='none'/><polygon points='17.5,7.5 17.5,11 14,10.5' fill='#FFFFFF'/><polygon points='6.5,16.5 6.5,13 10,13.5' fill='#FFFFFF'/></svg> <strong>수정본을 패키징하는 중입니다...</strong>");
 
         // 1. 현재 배포된 원본 index.html 가져오기
         let html = "";
@@ -9086,7 +9104,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
         if (modal) {
           modal.classList.remove('hidden');
         } else {
-          alert("🎉 index.html 파일이 다운로드되었습니다!\nGitHub 업로드 페이지에 끌어다 놓으시면 면접관에게도 영구 반영됩니다.");
+          alert("index.html 파일이 다운로드되었습니다!\nGitHub 업로드 페이지에 끌어다 놓으시면 면접관에게도 영구 반영됩니다.");
         }
       } catch (err) {
         console.error("Export error:", err);
@@ -9111,7 +9129,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       class="flex items-center gap-1.5 px-3 py-1.5 rounded-l-full bg-emerald-600 hover:bg-emerald-500 text-white font-mono text-xs font-bold border-t border-b border-l border-emerald-400 shadow-sm cursor-pointer transition-all"
       title="현재 수정한 모든 내용이 영구 반영된 index.html 파일을 다운로드합니다"
     >
-      <span>💾</span>
+      <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="#10B981"/><rect x="6.5" y="3" width="10" height="6.5" rx="1" fill="#ECFDF5"/><rect x="6.5" y="13" width="11" height="8" rx="1.5" fill="#047857"/><rect x="13" y="4.5" width="2" height="3.5" rx="0.6" fill="#059669"/></svg></span>
       <span>수정본 저장</span>
     </button>
     <button 
@@ -9120,7 +9138,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       class="flex items-center gap-1.5 px-3 py-1.5 bg-stone-900/95 text-white hover:bg-stone-800 font-mono text-xs font-semibold border-t border-b border-stone-700 shadow-sm cursor-pointer transition-all"
       title="감상 모드와 편집 모드를 전환합니다"
     >
-      <span id="mode-toggle-icon">✏️</span>
+      <span id="mode-toggle-icon"><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3.5l4 4L9 19l-5.5 1.5L5 15L16.5 3.5z" fill="#FB923C"/><path d="M16.5 3.5l4 4-2.5 2.5-4-4 2.5-2.5z" fill="#E11D48"/><polygon points="5,15 9,19 3.5,20.5" fill="#27272A"/><path d="M14 6l4 4" stroke="#FFF7ED" stroke-width="1.2"/></svg></span>
       <span id="mode-toggle-text">편집 모드</span>
       <span id="mode-toggle-subtext" class="text-[10px] opacity-70 hidden sm:inline">[감상 전환]</span>
     </button>
@@ -9130,7 +9148,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
       class="px-2.5 py-1.5 rounded-r-full bg-stone-800 hover:bg-rose-600 text-stone-300 hover:text-white font-mono text-[11px] font-bold border-t border-b border-r border-stone-600 shadow-sm cursor-pointer transition-all"
       title="관리자 모드를 완전히 종료하고 방문자 모드로 잠급니다"
     >
-      <span>🔒 잠금</span>
+      <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 11V7.5a4 4 0 0 1 8 0V11" stroke="#71717A" stroke-width="2.4" fill="none"/><rect x="4.5" y="10.5" width="15" height="11" rx="3" fill="#27272A"/><circle cx="12" cy="16" r="1.8" fill="#FB7185"/></svg> 잠금</span>
     </button>
   </div>
 
@@ -9139,7 +9157,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
     <div class="bg-white border-2 border-stone-900 max-w-lg w-full p-6 sm:p-8 space-y-6 shadow-2xl animate-in fade-in zoom-in-95 duration-200">
       <div class="flex items-start gap-4">
         <div class="w-12 h-12 rounded-full bg-emerald-100 border border-emerald-300 flex items-center justify-center text-2xl shrink-0">
-          🎉
+          <svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg>
         </div>
         <div class="space-y-1">
           <h3 class="text-lg sm:text-xl font-bold text-stone-950">
@@ -9176,7 +9194,7 @@ ${sourceText || '(초안 없음. 해당 항목에 어울리는 최상의 실무 
           rel="noopener noreferrer"
           class="w-full sm:w-auto px-5 py-2.5 bg-stone-950 hover:bg-stone-800 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 shadow-md cursor-pointer transition-colors"
         >
-          <span>🚀 GitHub 업로드 페이지 바로가기</span>
+          <span><svg class="arch-ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" fill="#F97316"/><polygon points="12,2 15,9 12,12 9,9" fill="#FDBA74"/><polygon points="12,12 15,15 12,22 9,15" fill="#E11D48"/></svg> GitHub 업로드 페이지 바로가기</span>
           <span>↗</span>
         </a>
       </div>
