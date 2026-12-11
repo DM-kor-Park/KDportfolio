@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>원빈 포트폴리오 레이아웃 · 테마 실시간 미리보기 (확장판)</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .blueprint-grid {
+      background-image:
+        linear-gradient(to right, rgba(30, 58, 95, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 58, 95, 0.06) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .swiss-grid {
+      background-image:
+        linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .dark-grid {
+      background-image:
+        linear-gradient(to right, rgba(212, 175, 55, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(212, 175, 55, 0.07) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .transition-smooth { transition: all 0.22s ease; }
+    .no-scrollbar::-webkit-scrollbar { height: 6px; }
+    .no-scrollbar::-webkit-scrollbar-thumb { background: rgba(120, 113, 108, 0.35); border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-stone-100 text-stone-900 antialiased p-4 sm:p-8">
+  <div class="max-w-7xl mx-auto space-y-5">
+
+    <!-- 상단 헤더 -->
+    <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-stone-300">
+      <div>
+        <div class="text-xs font-mono uppercase tracking-wider text-stone-500">Interactive Layout &amp; Style Explorer</div>
+        <h1 class="text-xl sm:text-2xl font-bold mt-0.5 text-stone-950">원빈님 포트폴리오 다양한 레이아웃 미리보기</h1>
+        <p class="text-sm text-stone-600 mt-1">10가지 프로젝트 레이아웃 × 10가지 첫 화면 구도 × 10가지 색감 테마 × 3가지 모서리 스타일을 자유롭게 조합해 보세요.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <div id="combo-badge" class="px-3.5 py-2 rounded-lg bg-white border border-stone-300 text-xs font-semibold text-stone-800 shadow-sm">
+          로딩 중...
+        </div>
+        <a href="index.html" target="_blank" class="px-3.5 py-2 rounded-lg bg-stone-900 hover:bg-stone-700 text-white text-xs font-semibold transition-smooth">
+          현재 index.html 열기 ↗
+        </a>
+      </div>
+    </div>
+
+    <!-- 컨트롤 패널 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+      <!-- 1. 프로젝트 레이아웃 -->
+      <div class="lg:col-span-4 bg-white border border-stone-200 rounded-xl p-4 space-y-3 shadow-sm">
+        <div class="flex items-center justify-between">
+          <div class="text-sm font-bold flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-stone-900 text-white text-xs font-bold">1</span>
+            <span>프로젝트 레이아웃 (10종)</span>
+          </div>
+        </div>
+        <div id="layout-buttons" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs"></div>
+      </div>
+
+      <!-- 2. 첫 화면(대문) 구도 -->
+      <div class="lg:col-span-4 bg-white border border-stone-200 rounded-xl p-4 space-y-3 shadow-sm">
+        <div class="text-sm font-bold flex items-center gap-2">
+          <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-stone-900 text-white text-xs font-bold">2</span>
+          <span>첫 화면 구도 (10종)</span>
+        </div>
+        <div id="hero-buttons" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs"></div>
+      </div>
+
+      <!-- 3. 색감 테마 + 모서리 스타일 -->
+      <div class="lg:col-span-4 bg-white border border-stone-200 rounded-xl p-4 space-y-4 shadow-sm">
+        <div class="space-y-2.5">
+          <div class="text-sm font-bold flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-stone-900 text-white text-xs font-bold">3</span>
+            <span>색감 &amp; 분위기 (10종)</span>
+          </div>
+          <div id="theme-buttons" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs"></div>
+        </div>
+        <div class="pt-3 border-t border-stone-200 space-y-2">
+          <div class="text-xs font-bold text-stone-700">4. 프레임 모서리 스타일</div>
+          <div id="radius-buttons" class="grid grid-cols-3 gap-1.5 text-[11px]"></div>
+        </div>
+        <div class="pt-3 border-t border-stone-200 space-y-2">
+          <div class="text-xs font-bold text-stone-700">5. 버튼 &amp; 배지 색상 스타일</div>
+          <div id="btnstyle-buttons" class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 text-[11px]"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 라이브 웹사이트 미리보기 프레임 -->
+    <div class="bg-white border border-stone-300 rounded-2xl overflow-hidden shadow-lg">
+      <div class="flex items-center justify-between px-4 py-3 bg-stone-50 border-b border-stone-200 text-xs text-stone-500">
+        <div class="flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-red-400"></span>
+          <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+          <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+          <span class="ml-2 font-mono text-stone-600">wonbin-portfolio.github.io</span>
+        </div>
+        <span class="font-mono">Live Layout Preview</span>
+      </div>
+
+      <div id="preview-canvas" class="transition-smooth p-6 sm:p-10"></div>
+    </div>
+
+    <!-- 하단 안내 -->
+    <div class="bg-white border border-stone-200 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3 text-sm shadow-sm">
+      <div>
+        <span class="font-bold text-stone-900">현재 선택한 조합:</span>
+        <span id="summary-text" class="ml-1.5 font-semibold text-rose-600"></span>
+      </div>
+      <div class="text-xs text-stone-500">
+        마음에 드는 레이아웃 번호/이름을 채팅창에 알려주시면 실제 <code class="px-1.5 py-0.5 bg-stone-100 rounded">index.html</code>에 바로 적용해 드립니다.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const LAYOUTS = [
+      { id: 'bento',      name: '벤토 모듈 그리드형',     desc: '비대칭 크기의 모던 스튜디오 카드 조합 (트렌디)' },
+      { id: 'zigzag',     name: '지그재그 스토리텔링형',  desc: '홀수·짝수 행마다 이미지/설명이 좌우 교차 배치' },
+      { id: 'indexlist',  name: '건축 인덱스 테이블형',   desc: '스위스 건축사무소식 목록 클릭 → 우측 실시간 프리뷰' },
+      { id: 'masonry',    name: '갤러리 매스너리형',      desc: '높이가 다른 2~3열 비주얼 중심 리듬 배치' },
+      { id: 'horizontal', name: '가로 전시관 슬라이드형', desc: '도록처럼 좌우 스크롤로 감상하는 전시 트랙' },
+      { id: 'cinema21',   name: '21:9 시네마 스펙시트형', desc: '현재 index.html 적용형 · 와이드 렌더 + 3열 스펙' },
+      { id: 'editorial',  name: '에디토리얼 매거진형',    desc: '1번 대표작 대형 와이드 + 2~5번 2열 갤러리' },
+      { id: 'archive',    name: '건축 아카이브 그리드형', desc: '균일한 2열 카드 + 도면 번호/면적/기간 강조' },
+      { id: 'sidebar',    name: '좌측 고정 사이드바형',   desc: '왼쪽 프로필·내비 고정 + 오른쪽 작품 스크롤' },
+      { id: 'showcase',   name: '7:5 1열 쇼케이스형',     desc: '대형 이미지(7) + 우측 설명(5) 1열 스택형' }
+    ];
+
+    const HEROES = [
+      { id: 'split',           name: '스플릿 히어로',       desc: '좌측 슬로건·버튼 / 우측 대표작' },
+      { id: 'typo',            name: '대형 타이포 중심',    desc: '여백 + 대형 영문 타이틀 + 스펙' },
+      { id: 'banner',          name: '풀블리드 배너형',     desc: '배경 이미지 위 텍스트 오버레이' },
+      { id: 'centered',        name: '센터드 전시관형',     desc: '중앙 타이틀 + 파노라마 이미지' },
+      { id: 'minimal_bar',     name: '초미니멀 인덱스형',   desc: '상단 컴팩트 → 작품 바로 노출' },
+      { id: 'collage',         name: '3컷 모자이크 콜라주', desc: '우측 3D·서브컷 다중 프리뷰' },
+      { id: 'arch_card',       name: '프로필 명함 + 렌더',  desc: '디자이너 스펙 카드 + 대표작' },
+      { id: 'blueprint_split', name: '3D × 2D 도면 대비형', desc: '투시도와 CAD 평면도 나란히 배치' },
+      { id: 'magazine_cover',  name: '매거진 표지형',       desc: '잡지 커버 감성 + 이슈 넘버' },
+      { id: 'video_frame',     name: '시네마 레터박스형',   desc: '21:9 와이드 컷 + 하단 바' }
+    ];
+
+    const THEMES = [
+      {
+        id: 'swiss_rose',
+        name: '스위스 미니멀 + 로즈',
+        desc: '순백색 + 차콜 + 로즈 레드 포인트',
+        swatch: ['#FFFFFF', '#18181B', '#E11D48'],
+        pageBg: '#FAFAFA',
+        gridClass: 'swiss-grid',
+        surface: '#FFFFFF',
+        surfaceAlt: '#F4F4F5',
+        border: '#E4E4E7',
+        text: '#09090B',
+        muted: '#52525B',
+        accent: '#E11D48',
+        accentText: '#FFFFFF',
+        gradVivid: 'linear-gradient(135deg, #E11D48 0%, #FB7185 50%, #F97316 100%)',
+        gradSoft: 'linear-gradient(135deg, #9F1239 0%, #E11D48 100%)',
+        gradText: '#FFFFFF',
+        chipBg: '#FFE4E6',
+        chipText: '#BE123C'
+      },
+      {
+        id: 'blueprint',
+        name: '블루프린트 아키텍트',
+        desc: '오프화이트 + 딥 네이비 + 그리드',
+        swatch: ['#F7F9FC', '#1E3A5F', '#2563EB'],
+        pageBg: '#F7F9FC',
+        gridClass: 'blueprint-grid',
+        surface: '#FFFFFF',
+        surfaceAlt: '#EFF6FF',
+        border: '#CBD5E1',
+        text: '#0F172A',
+        muted: '#475569',
+        accent: '#1E3A5F',
+        accentText: '#FFFFFF',
+        gradVivid: 'linear-gradient(135deg, #1E3A5F 0%, #2563EB 100%)',
+        gradSoft: 'linear-gradient(135deg, #0F172A 0%, #334155 100%)',
+        gradText: '#FFFFFF',
+        chipBg: '#DBEAFE',
+        chipText: '#1E3A5F'
+      },
+      {
+        id: 'warm',
+        name: '웜 갤러리 스튜디오',
+        desc: '샌드 베이지 + 브라운 + 테라코타',
+        swatch: ['#F6F1EA', '#3E2F26', '#B85D3B'],
+        pageBg: '#F6F1EA',
+        gridClass: '',
+        surface: '#FFFDF9',
+        surfaceAlt: '#F3ECE2',
+        border: '#DDD0C0',
+        text: '#2C221C',
+        muted: '#6D5B4F',
+        accent: '#B85D3B',
+        accentText: '#FFFFFF',
+        gradVivid: 'linear-gradient(135deg, #B85D3B 0%, #D97706 100%)',
+        gradSoft: 'linear-gradient(135deg, #7C3F28 0%, #B85D3B 100%)',
+        gradText: '#FFFFFF',
+        chipBg: '#F3DFD5',
+        chipText: '#8C3F23'
+      },
+      {
+        id: 'dark',
+        name: '다크 모놀리스',
+        desc: '딥 차콜 + 웜 화이트 + 브라스 골드',
+        swatch: ['#141413', '#F5F2EB', '#C9A45C'],
+        pageBg: '#141413',
+        gridClass: 'dark-grid',
+        surface: '#1E1D1B',
+        surfaceAlt: '#262420',
+        border: '#38342E',
+        text: '#F5F2EB',
+        muted: '#A8A297',
+        accent: '#C9A45C',
+        accentText: '#141413',
+        gradVivid: 'linear-gradient(135deg, #C9A45C 0%, #F59E0B 100%)',
+        gradSoft: 'linear-gradient(135deg, #9A7B3E 0%, #E2C37E 100%)',
+        gradText: '#141413',
+        chipBg: '#2F2A20',
+        chipText: '#E2C37E'
+      },
+      {
+        id: 'sage_botanic',
+        name: '세이지 & 내추럴 우드',
+        desc: '아이보리 + 포레스트 그린',
+        swatch: ['#F6F7F4', '#1F2924', '#3D6B52'],
+        pageBg: '#F6F7F4',
+        gridClass: '',
+        surface: '#FFFFFF',
+        surfaceAlt: '#EDF2EE',
+        border: '#D6DFD8',
+        text: '#1F2924',
+        muted: '#586960',
+        accent: '#3D6B52',
+        accentText: '#FFFFFF',
+        gradVivid: 'linear-gradient(135deg, #2D5A43 0%, #10B981 100%)',
+        gradSoft: 'linear-gradient(135deg, #1F2924 0%, #3D6B52 100%)',
+        gradText: '#FFFFFF',
+        chipBg: '#DCECE2',
+        chipText: '#2A4E3B'
+      },
+      {
+        id: 'concrete_mono',
+        name: '콘크리트 모노크롬',
+        desc: '노출 콘크리트 + 잉크 블랙',
+        swatch: ['#EDEDEB', '#111111', '#52525B'],
+        pageBg: '#EDEDEB',
+        gridClass: 'swiss-grid',
+        surface: '#F7F7F5',
+        surfaceAlt: '#E4E4E0',
+        border: '#D4D4CE',
+        text: '#111111',
+        muted: '#52525B',
+        accent: '#18181B',
+        accentText: '#FFFFFF',
+        gradVivid: 'linear-gradient(135deg, #111111 0%, #52525B 100%)',
+        gradSoft: 'linear-gradient(135deg, #27272A 0%, #71717A 100%)',
+        gradText: '#FFFFFF',
+        chipBg: '#DFDFDA',
+        chipText: '#18181B'
+      },
+      {
+        id: 'nordic_pastel',
+        name: '노르딕 오트밀 & 스카이',
+        desc: '웜 화이트 + 더스티 블루',
+        swatch: ['#FAF9F6', '#27272A', '#4A7C9B'],
+        pageBg: '#FAF9F6',
+        gridClass: '',
+        surface: '#FFFFFF',
+        surfaceAlt: '#EEF4F8',
+        border: '#E2E0DA',
+        text: '#27272A',
+        muted: '#64748B',
+        accent: '#4A7C9B',
+        accentText: '#FFFFFF',
+        gradVivid: 'linear-gradient(135deg, #3B82F6 0%, #06B6D4 100%)',
+        gradSoft: 'linear-gradient(135deg, #2E5B75 0%, #6B9AB8 100%)',
+        gradText: '#FFFFFF',
+        chipBg: '#E0EEF5',
+        chipText: '#2E5B75'
+      },
+      {
+        id: 'burgundy_editorial',
+        name: '크림 & 와인 버건디',
+        desc: '에크루 + 딥 버건디 매거진',
+        swatch: ['#FBF8F3', '#1C1917', '#881337'],
+        pageBg: '#FBF8F3',
+        gridClass: '',
+        surface: '#FFFFFF',
+        surfaceAlt: '#F9EEF0',
+        border: '#E7DFD5',
+        text: '#1C1917',
+        muted: '#6B5E57',
+        accent: '#881337',
+        accentText: '#FFFFFF',
+        gradVivid: 'linear-gradient(135deg, #881337 0%, #E11D48 100%)',
+        gradSoft: 'linear-gradient(135deg, #4C0519 0%, #9F1239 100%)',
+        gradText: '#FFFFFF',
+        chipBg: '#F8DCE2',
+        chipText: '#881337'
+      },
+      {
+        id: 'navy_gold',
+        name: '미드나잇 네이비 & 골드',
+        desc: '하이엔드 호텔·상업 감성',
+        swatch: ['#0F172A', '#F8FAFC', '#D4AF37'],
+        pageBg: '#0F172A',
+        gridClass: 'dark-grid',
+        surface: '#17223B',
+        surfaceAlt: '#1E2C4D',
+        border: '#2D3E63',
+        text: '#F8FAFC',
+        muted: '#94A3B8',
+        accent: '#D4AF37',
+        accentText: '#0F172A',
+        gradVivid: 'linear-gradient(135deg, #D4AF37 0%, #FDE047 100%)',
+        gradSoft: 'linear-gradient(135deg, #A17E1A 0%, #EAB308 100%)',
+        gradText: '#0F172A',
+        chipBg: '#263452',
+        chipText: '#F3D778'
+      },
+      {
+        id: 'cyber_studio',
+        name: '테크 스튜디오 다크',
+        desc: '딥 블랙 + 일렉트릭 시안',
+        swatch: ['#09090B', '#FAFAFA', '#0EA5E9'],
+        pageBg: '#09090B',
+        gridClass: 'dark-grid',
+        surface: '#141418',
+        surfaceAlt: '#1C1C22',
+        border: '#27272F',
+        text: '#FAFAFA',
+        muted: '#A1A1AA',
+        accent: '#0EA5E9',
+        accentText: '#09090B',
+        gradVivid: 'linear-gradient(135deg, #0EA5E9 0%, #6366F1 100%)',
+        gradSoft: 'linear-gradient(135deg, #0284C7 0%, #22D3EE 100%)',
+        gradText: '#FFFFFF',
+        chipBg: '#0F293A',
+        chipText: '#38BDF8'
+      }
+    ];
+
+    const RADII = [
+      { id: 'sharp', name: '직각 샤프', card: '0px', btn: '0px', badge: '0px', shadow: 'none' },
+      { id: 'round', name: '소프트 라운드', card: '18px', btn: '10px', badge: '9999px', shadow: '0 4px 20px rgba(0,0,0,0.04)' },
+      { id: 'float', name: '플로팅 카드', card: '22px', btn: '12px', badge: '9999px', shadow: '0 14px 32px rgba(0,0,0,0.08)' }
+    ];
+
+    const BTN_STYLES = [
+      { id: 'solid',      name: '단색' },
+      { id: 'grad_vivid', name: '그라데이션 A' },
+      { id: 'grad_soft',  name: '그라데이션 B' },
+      { id: 'outline',    name: '아웃라인' }
+    ];
+
+    const PROJECTS = [
+      {
+        no: '01',
+        cat: '주거 · 단독주택',
+        title: '기능 특화형 단독주택 공간 설계',
+        area: '99.17㎡ (30py)',
+        time: '32시간',
+        concept: '거실·주방·서재·침실 등 공간별 기능을 명확히 분리하고 사용자 동선과 수납 편리성을 극대화한 주거 설계',
+        tools: 'AutoCAD · SketchUp · D5 Render · Gemini',
+        img: 'assets/renders/residence_render_01.jpg',
+        cad: 'assets/cad/p1_floor.svg'
+      },
+      {
+        no: '02',
+        cat: '상업 · 헤어살롱',
+        title: '프리미엄 헤어살롱 & 뷰티 라운지',
+        area: '66.12㎡ (20py)',
+        time: '24시간',
+        concept: '고객 대기·시술·샴푸 존의 프라이버시와 자연광 유입을 조화시킨 미니멀 라운지형 살롱',
+        tools: 'AutoCAD · SketchUp · D5 Render',
+        img: 'assets/user_drawings/salon_render_01.png',
+        cad: 'assets/cad/p2_floor.svg'
+      },
+      {
+        no: '03',
+        cat: '업무 · 오피스',
+        title: '스마트 워크 크리에이티브 오피스',
+        area: '165.29㎡ (50py)',
+        time: '40시간',
+        concept: '협업 라운지와 집중 업무 포드를 유기적으로 연결한 하이브리드 워크스페이스',
+        tools: 'AutoCAD · SketchUp · D5 Render',
+        img: 'assets/renders/office_render_01.jpg',
+        cad: 'assets/cad/p3_floor.svg'
+      },
+      {
+        no: '04',
+        cat: '가구 · 오브제',
+        title: '‘Curve & Shadow’ 라운지 체어 & 테이블',
+        area: 'W850×D780',
+        time: '16시간',
+        concept: '곡면 합판과 매트 스틸 프레임의 대비로 빛과 그림자의 조형미를 살린 가구 디자인',
+        tools: 'SketchUp · D5 Render · Photoshop',
+        img: 'assets/renders/furniture_render_01.jpg',
+        cad: 'assets/cad/p4_floor.svg'
+      },
+      {
+        no: '05',
+        cat: '상업 · F&B 카페',
+        title: '모던 브런치 카페 & 커뮤니티 라운지',
+        area: '115.70㎡ (35py)',
+        time: '36시간',
+        concept: '오픈 키친 바를 중심으로 홀 좌석과 테라스 경계를 자연스럽게 잇는 상업 공간',
+        tools: 'AutoCAD · SketchUp · D5 Render · Gemini',
+        img: 'assets/renders/residence_render_02.jpg',
+        cad: 'assets/cad/p1_elevation.svg'
+      }
+    ];
+
+    const state = {
+      layout: 'bento',
+      hero: 'split',
+      theme: 'swiss_rose',
+      radius: 'round',
+      btnStyle: 'solid',
+      activeIndexId: 0
+    };
+
+    function getRadius() {
+      return RADII.find(r => r.id === state.radius);
+    }
+
+    function getAccentStyle(t) {
+      if (state.btnStyle === 'grad_vivid') {
+        return `background:${t.gradVivid}; color:${t.gradText};`;
+      }
+      if (state.btnStyle === 'grad_soft') {
+        return `background:${t.gradSoft}; color:${t.gradText};`;
+      }
+      if (state.btnStyle === 'outline') {
+        return `background:transparent; color:${t.accent}; border:1.5px solid ${t.accent};`;
+      }
+      return `background:${t.accent}; color:${t.accentText};`;
+    }
+
+    function renderHero(t, r) {
+      if (state.hero === 'split') {
+        return `
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center pb-8 mb-8" style="border-bottom:1px solid ${t.border};">
+            <div class="lg:col-span-7 space-y-3">
+              <span class="inline-block px-3 py-1 text-xs font-mono font-semibold" style="background:${t.chipBg}; color:${t.chipText}; border-radius:${r.badge};">WONBIN · INTERIOR ARCH</span>
+              <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight" style="color:${t.text};">Built on CAD,<br/><span style="opacity:0.65; font-weight:500;">Elevated by AI Vision.</span></h2>
+              <p class="text-sm leading-relaxed" style="color:${t.muted};">AI 기반 실내건축 공간설계를 탐구하는 신입 디자이너 원빈입니다. 탄탄한 CAD 도면 기본기 위에 실시간 3D 렌더링과 AI 시각화를 더해 설득력 있는 공간을 제안합니다.</p>
+              <div class="flex flex-wrap gap-2.5 pt-2">
+                <span class="px-4 py-2 text-xs font-semibold" style="${getAccentStyle(t)} border-radius:${r.btn};">프로젝트 보기 ↓</span>
+                <span class="px-4 py-2 text-xs font-semibold" style="background:${t.surface}; color:${t.text}; border:1px solid ${t.border}; border-radius:${r.btn};">PDF 포트폴리오 다운로드</span>
+              </div>
+            </div>
+            <div class="lg:col-span-5 overflow-hidden" style="border:1px solid ${t.border}; background:${t.surface}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <img src="assets/renders/residence_render_01.jpg" alt="대표 3D 투시도" class="w-full h-56 sm:h-64 object-cover" />
+            </div>
+          </div>
+        `;
+      }
+      if (state.hero === 'typo') {
+        return `
+          <div class="pb-8 mb-8 space-y-4" style="border-bottom:1px solid ${t.border};">
+            <span class="inline-block px-3 py-1 text-xs font-mono font-semibold" style="background:${t.chipBg}; color:${t.chipText}; border-radius:${r.badge};">JUNIOR INTERIOR ARCHITECT · WONBIN</span>
+            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight" style="color:${t.text};">
+              Built on CAD,<br/><span style="opacity:0.6; font-weight:400;">Elevated by AI Vision.</span>
+            </h2>
+            <p class="text-sm max-w-2xl leading-relaxed" style="color:${t.muted};">탄탄한 CAD 도면의 기본기 위에 실시간 3D 렌더링과 AI 시각화를 더해, 빠르고 설득력 있는 공간 제안을 완성합니다.</p>
+            <div class="grid grid-cols-3 gap-4 pt-4 text-xs font-mono" style="border-top:1px solid ${t.border}; color:${t.text};">
+              <div><span style="color:${t.muted};">PROJECTS</span><div class="text-sm font-bold mt-0.5">05 WORKS</div></div>
+              <div><span style="color:${t.muted};">LICENSE</span><div class="text-sm font-bold mt-0.5">실내건축기능사</div></div>
+              <div><span style="color:${t.muted};">TOOLS</span><div class="text-sm font-bold mt-0.5">CAD · SU · D5 · AI</div></div>
+            </div>
+          </div>
+        `;
+      }
+      if (state.hero === 'centered') {
+        return `
+          <div class="pb-8 mb-8 text-center space-y-5" style="border-bottom:1px solid ${t.border};">
+            <span class="inline-block px-3 py-1 text-xs font-mono font-semibold" style="background:${t.chipBg}; color:${t.chipText}; border-radius:${r.badge};">SPATIAL ARCHIVE 2026</span>
+            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight" style="color:${t.text};">Built on CAD, Elevated by AI Vision.</h2>
+            <p class="text-sm max-w-xl mx-auto leading-relaxed" style="color:${t.muted};">신입 실내건축 디자이너 원빈의 주거 · 상업 · 오피스 · 가구 포트폴리오 전시관</p>
+            <div class="overflow-hidden max-w-4xl mx-auto" style="border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <img src="assets/renders/residence_render_01.jpg" alt="파노라마 대표작" class="w-full h-52 sm:h-64 object-cover" />
+            </div>
+          </div>
+        `;
+      }
+      if (state.hero === 'minimal_bar') {
+        return `
+          <div class="flex flex-wrap items-end justify-between gap-4 pb-5 mb-6" style="border-bottom:1px solid ${t.border};">
+            <div>
+              <div class="text-xs font-mono font-semibold" style="color:${t.accent};">WONBIN · INTERIOR DESIGNER</div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold mt-1" style="color:${t.text};">Selected Spatial Works (05)</h2>
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs font-mono">
+              <span class="px-3 py-1.5" style="background:${t.surface}; border:1px solid ${t.border}; color:${t.muted}; border-radius:${r.btn};">실내건축기능사</span>
+              <span class="px-3 py-1.5 font-semibold" style="${getAccentStyle(t)} border-radius:${r.btn};">PDF 다운로드</span>
+            </div>
+          </div>
+        `;
+      }
+      if (state.hero === 'collage') {
+        return `
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center pb-8 mb-8" style="border-bottom:1px solid ${t.border};">
+            <div class="lg:col-span-5 space-y-3">
+              <span class="inline-block px-3 py-1 text-xs font-mono font-semibold" style="background:${t.chipBg}; color:${t.chipText}; border-radius:${r.badge};">SPATIAL CURATION · 05</span>
+              <h2 class="text-3xl font-extrabold leading-tight" style="color:${t.text};">Built on CAD,<br/>Elevated by AI.</h2>
+              <p class="text-xs leading-relaxed" style="color:${t.muted};">주거·상업·오피스·가구까지 폭넓은 공간 스펙트럼을 CAD 도면과 3D 렌더링으로 구현합니다.</p>
+              <div class="pt-1 flex gap-2">
+                <span class="px-4 py-2 text-xs font-semibold" style="${getAccentStyle(t)} border-radius:${r.btn};">작품 감상하기 ↓</span>
+              </div>
+            </div>
+            <div class="lg:col-span-7 grid grid-cols-12 gap-2.5">
+              <div class="col-span-7 overflow-hidden" style="border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+                <img src="assets/renders/residence_render_01.jpg" alt="콜라주1" class="w-full h-56 object-cover" />
+              </div>
+              <div class="col-span-5 flex flex-col gap-2.5">
+                <div class="overflow-hidden flex-1" style="border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+                  <img src="assets/user_drawings/salon_render_01.png" alt="콜라주2" class="w-full h-[106px] object-cover" />
+                </div>
+                <div class="overflow-hidden flex-1" style="border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+                  <img src="assets/renders/office_render_01.jpg" alt="콜라주3" class="w-full h-[106px] object-cover" />
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+      if (state.hero === 'arch_card') {
+        return `
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 pb-8 mb-8" style="border-bottom:1px solid ${t.border};">
+            <div class="lg:col-span-5 p-6 flex flex-col justify-between gap-4" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <div class="space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-mono font-bold" style="color:${t.accent};">ARCHITECT PROFILE</span>
+                  <span class="text-[11px] font-mono px-2 py-0.5" style="background:${t.chipBg}; color:${t.chipText}; border-radius:${r.badge};">신입</span>
+                </div>
+                <div class="text-2xl font-extrabold" style="color:${t.text};">원빈 <span class="text-sm font-normal" style="color:${t.muted};">Wonbin</span></div>
+                <p class="text-xs leading-relaxed" style="color:${t.muted};">성실하고 긍정적인 마인드로 항상 임하는 활발한 성격의 신입 실내건축 디자이너입니다.</p>
+              </div>
+              <div class="space-y-1.5 text-[11px] font-mono pt-3" style="border-top:1px dashed ${t.border}; color:${t.text};">
+                <div class="flex justify-between"><span style="color:${t.muted};">자격증</span><span>실내건축기능사 · 1종보통</span></div>
+                <div class="flex justify-between"><span style="color:${t.muted};">핵심 툴</span><span>CAD(90) · SU(90) · D5(85) · AI(90)</span></div>
+              </div>
+            </div>
+            <div class="lg:col-span-7 relative overflow-hidden" style="border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <img src="assets/renders/residence_render_01.jpg" alt="대표작" class="w-full h-60 sm:h-64 object-cover" />
+              <div class="absolute bottom-3 left-3 right-3 px-4 py-2.5 backdrop-blur-md flex items-center justify-between text-xs" style="background:rgba(255,255,255,0.85); color:#09090B; border-radius:${r.btn};">
+                <span class="font-bold">01. 기능 특화형 단독주택 공간 설계</span>
+                <span class="font-mono text-[11px]">99.17㎡ (30py)</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+      if (state.hero === 'blueprint_split') {
+        return `
+          <div class="space-y-4 pb-8 mb-8" style="border-bottom:1px solid ${t.border};">
+            <div class="flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <span class="text-xs font-mono font-bold" style="color:${t.accent};">FROM 2D CAD TO 3D AI VISION</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold mt-0.5" style="color:${t.text};">정밀한 도면과 감각적 공간 렌더링의 결합</h2>
+              </div>
+              <span class="text-xs font-mono" style="color:${t.muted};">원빈 · 신입 실내건축 디자이너</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="relative overflow-hidden" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+                <img src="assets/cad/p1_floor.svg" alt="2D CAD 도면" class="w-full h-52 object-contain p-3 bg-white" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 text-[11px] font-mono font-bold" style="background:${t.chipBg}; color:${t.chipText}; border-radius:${r.badge};">2D CAD FLOOR PLAN</span>
+              </div>
+              <div class="relative overflow-hidden" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+                <img src="assets/renders/residence_render_01.jpg" alt="3D 렌더링" class="w-full h-52 object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 text-[11px] font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">3D D5 + AI RENDER</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+      if (state.hero === 'magazine_cover') {
+        return `
+          <div class="pb-8 mb-8 space-y-4" style="border-bottom:1px solid ${t.border};">
+            <div class="flex items-center justify-between text-xs font-mono pb-2" style="border-bottom:2px solid ${t.text}; color:${t.text};">
+              <span class="font-bold">ISSUE NO. 01 — 2026 PORTFOLIO</span>
+              <span>INTERIOR ARCHITECTURE</span>
+            </div>
+            <div class="text-center py-2">
+              <h2 class="text-4xl sm:text-6xl font-black tracking-tight uppercase" style="color:${t.text};">WONBIN ARCHIVE</h2>
+              <p class="text-xs font-mono mt-1" style="color:${t.muted};">Built on CAD, Elevated by AI Vision · 5 Selected Spatial Works</p>
+            </div>
+            <div class="relative overflow-hidden" style="border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <img src="assets/renders/residence_render_01.jpg" alt="매거진 커버" class="w-full h-64 sm:h-72 object-cover" />
+              <div class="absolute bottom-4 left-4 px-3.5 py-2 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.btn};">COVER STORY · PROJECT 01</div>
+            </div>
+          </div>
+        `;
+      }
+      if (state.hero === 'video_frame') {
+        return `
+          <div class="pb-8 mb-8 space-y-3" style="border-bottom:1px solid ${t.border};">
+            <div class="relative overflow-hidden" style="border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <img src="assets/renders/residence_render_01.jpg" alt="시네마틱 뷰" class="w-full aspect-[21/9] object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/20"></div>
+              <div class="absolute bottom-5 left-6 right-6 flex flex-wrap items-end justify-between gap-3 text-white">
+                <div>
+                  <div class="text-[11px] font-mono opacity-80">WONBIN · JUNIOR INTERIOR ARCHITECT</div>
+                  <h2 class="text-2xl sm:text-4xl font-extrabold mt-0.5">Built on CAD, Elevated by AI Vision.</h2>
+                </div>
+                <span class="px-4 py-2 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.btn};">05 WORKS ↓</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+      return `
+        <div class="relative overflow-hidden p-8 sm:p-12 mb-8" style="border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+          <img src="assets/renders/residence_render_01.jpg" alt="배너 배경" class="absolute inset-0 w-full h-full object-cover" />
+          <div class="absolute inset-0" style="background:linear-gradient(110deg, rgba(15,23,42,0.84) 0%, rgba(15,23,42,0.52) 60%, rgba(15,23,42,0.25) 100%);"></div>
+          <div class="relative space-y-3 max-w-xl text-white">
+            <span class="inline-block px-3 py-1 text-xs font-mono bg-white/20 backdrop-blur-xs" style="border-radius:${r.badge};">WONBIN SPATIAL PORTFOLIO</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">Built on CAD,<br/>Elevated by AI Vision.</h2>
+            <p class="text-sm text-white/90 leading-relaxed">AI 기반 실내건축 공간설계를 탐구하는 신입 디자이너 원빈의 대표 작품 아카이브입니다.</p>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCard(p, t, r, heightClass = 'h-48 sm:h-52') {
+      return `
+        <div class="overflow-hidden flex flex-col" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+          <div class="relative overflow-hidden">
+            <img src="${p.img}" alt="${p.title}" class="w-full ${heightClass} object-cover" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">PROJECT ${p.no}</span>
+          </div>
+          <div class="p-4 space-y-1.5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono" style="color:${t.muted};">
+                <span>${p.cat}</span>
+                <span class="font-semibold" style="color:${t.text};">${p.area}</span>
+              </div>
+              <div class="text-base font-bold leading-snug mt-1" style="color:${t.text};">${p.title}</div>
+            </div>
+            <div class="text-[11px] pt-2 line-clamp-2" style="color:${t.muted};">${p.concept}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderProjects(t, r) {
+      // 1. 벤토 모듈 그리드형
+      if (state.layout === 'bento') {
+        const p1 = PROJECTS[0], p2 = PROJECTS[1], p3 = PROJECTS[2], p4 = PROJECTS[3], p5 = PROJECTS[4];
+        return `
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+            <div class="md:col-span-7 overflow-hidden flex flex-col justify-between" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <div class="relative">
+                <img src="${p1.img}" alt="${p1.title}" class="w-full h-64 sm:h-72 object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">FEATURED · ${p1.no}</span>
+              </div>
+              <div class="p-5 space-y-1.5">
+                <div class="flex justify-between text-xs font-mono" style="color:${t.muted};"><span>${p1.cat}</span><span style="color:${t.text};">${p1.area}</span></div>
+                <div class="text-lg font-bold" style="color:${t.text};">${p1.title}</div>
+                <div class="text-xs" style="color:${t.muted};">${p1.concept}</div>
+              </div>
+            </div>
+            <div class="md:col-span-5 flex flex-col gap-4">
+              <div class="flex-1 overflow-hidden flex flex-col" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+                <div class="relative">
+                  <img src="${p2.img}" alt="${p2.title}" class="w-full h-40 object-cover" />
+                  <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">NO.${p2.no}</span>
+                </div>
+                <div class="p-4">
+                  <div class="flex justify-between text-[11px] font-mono" style="color:${t.muted};"><span>${p2.cat}</span><span style="color:${t.text};">${p2.area}</span></div>
+                  <div class="text-sm font-bold mt-1" style="color:${t.text};">${p2.title}</div>
+                </div>
+              </div>
+              <div class="p-4 flex items-center justify-between gap-3" style="background:${t.surfaceAlt}; border:1px solid ${t.border}; border-radius:${r.card};">
+                <div>
+                  <div class="text-[11px] font-mono" style="color:${t.accent};">CAD &amp; 3D WORKFLOW</div>
+                  <div class="text-sm font-bold mt-0.5" style="color:${t.text};">전 작품 도면 · 투시도 연속 뷰어 지원</div>
+                </div>
+                <span class="px-3 py-1.5 text-xs font-mono font-semibold shrink-0" style="${getAccentStyle(t)} border-radius:${r.btn};">5 WORKS</span>
+              </div>
+            </div>
+            <div class="md:col-span-4">${renderCard(p3, t, r, 'h-44')}</div>
+            <div class="md:col-span-4">${renderCard(p4, t, r, 'h-44')}</div>
+            <div class="md:col-span-4">${renderCard(p5, t, r, 'h-44')}</div>
+          </div>
+        `;
+      }
+
+      // 2. 지그재그 스토리텔링형
+      if (state.layout === 'zigzag') {
+        return `<div class="space-y-6">` + PROJECTS.map((p, idx) => {
+          const isEven = idx % 2 === 1;
+          return `
+            <div class="grid grid-cols-1 lg:grid-cols-12 overflow-hidden items-stretch" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <div class="lg:col-span-6 relative ${isEven ? 'lg:order-2' : ''}">
+                <img src="${p.img}" alt="${p.title}" class="w-full h-56 sm:h-64 object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">PROJECT ${p.no}</span>
+              </div>
+              <div class="lg:col-span-6 p-6 flex flex-col justify-between gap-4 ${isEven ? 'lg:order-1' : ''}">
+                <div class="space-y-2">
+                  <div class="flex flex-wrap justify-between gap-2 text-xs font-mono" style="color:${t.muted};">
+                    <span>${p.cat}</span>
+                    <span class="font-semibold" style="color:${t.text};">${p.area} · ${p.time}</span>
+                  </div>
+                  <div class="text-xl font-bold" style="color:${t.text};">${p.title}</div>
+                  <p class="text-xs leading-relaxed" style="color:${t.muted};">${p.concept}</p>
+                </div>
+                <div class="flex items-center justify-between pt-3 text-xs font-mono" style="border-top:1px dashed ${t.border};">
+                  <span style="color:${t.muted};">${p.tools}</span>
+                  <span class="font-bold" style="color:${t.accent};">도면 보기 →</span>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('') + `</div>`;
+      }
+
+      // 3. 건축 인덱스 테이블형 (클릭 인터랙티브)
+      if (state.layout === 'indexlist') {
+        const active = PROJECTS[state.activeIndexId] || PROJECTS[0];
+        const listRows = PROJECTS.map((p, idx) => {
+          const isActive = idx === state.activeIndexId;
+          return `
+            <button type="button" onclick="setActiveIndex(${idx})"
+              class="w-full text-left px-4 py-3.5 flex items-center justify-between gap-3 transition-smooth cursor-pointer"
+              style="background:${isActive ? t.surfaceAlt : t.surface}; border-bottom:1px solid ${t.border};">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="text-xs font-mono font-bold px-2 py-0.5 shrink-0" style="${isActive ? getAccentStyle(t) : `background:${t.chipBg}; color:${t.chipText};`} border-radius:${r.badge};">${p.no}</span>
+                <div class="truncate">
+                  <div class="text-sm font-bold truncate" style="color:${t.text};">${p.title}</div>
+                  <div class="text-[11px] font-mono" style="color:${t.muted};">${p.cat}</div>
+                </div>
+              </div>
+              <div class="text-right shrink-0 text-xs font-mono" style="color:${isActive ? t.accent : t.muted};">
+                <div>${p.area}</div>
+                <div class="text-[10px]">${p.time}</div>
+              </div>
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+            <div class="lg:col-span-6 overflow-hidden" style="border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <div class="px-4 py-2.5 text-[11px] font-mono font-bold uppercase tracking-wider" style="background:${t.surfaceAlt}; border-bottom:1px solid ${t.border}; color:${t.muted};">
+                Project Index (클릭하여 우측 프리뷰 전환)
+              </div>
+              ${listRows}
+            </div>
+            <div class="lg:col-span-6 overflow-hidden" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <div class="relative">
+                <img src="${active.img}" alt="${active.title}" class="w-full h-64 object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">PROJECT ${active.no}</span>
+              </div>
+              <div class="p-5 space-y-3">
+                <div class="flex justify-between text-xs font-mono" style="color:${t.muted};">
+                  <span>${active.cat}</span>
+                  <span style="color:${t.text};">${active.area} · ${active.time}</span>
+                </div>
+                <div class="text-lg font-bold" style="color:${t.text};">${active.title}</div>
+                <p class="text-xs leading-relaxed" style="color:${t.muted};">${active.concept}</p>
+                <div class="flex items-center justify-between pt-2 text-xs font-mono" style="border-top:1px solid ${t.border};">
+                  <span style="color:${t.muted};">${active.tools}</span>
+                  <span class="font-bold" style="color:${t.accent};">전체 도면 뷰어 →</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // 4. 갤러리 매스너리형
+      if (state.layout === 'masonry') {
+        const heights = ['h-64', 'h-44', 'h-56', 'h-48', 'h-60'];
+        return `
+          <div class="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
+            ${PROJECTS.map((p, idx) => `
+              <div class="break-inside-avoid overflow-hidden" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+                <div class="relative">
+                  <img src="${p.img}" alt="${p.title}" class="w-full ${heights[idx]} object-cover" />
+                  <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">NO.${p.no}</span>
+                </div>
+                <div class="p-4 space-y-1">
+                  <div class="flex justify-between text-[11px] font-mono" style="color:${t.muted};"><span>${p.cat}</span><span style="color:${t.text};">${p.area}</span></div>
+                  <div class="text-sm font-bold" style="color:${t.text};">${p.title}</div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      // 5. 가로 전시관 슬라이드형
+      if (state.layout === 'horizontal') {
+        return `
+          <div class="space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono" style="color:${t.muted};">
+              <span>← 좌우로 스크롤하여 작품을 감상하세요 →</span>
+              <span>TOTAL 05 WORKS</span>
+            </div>
+            <div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar snap-x snap-mandatory">
+              ${PROJECTS.map(p => `
+                <div class="min-w-[290px] sm:min-w-[340px] snap-start shrink-0 overflow-hidden flex flex-col" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+                  <div class="relative">
+                    <img src="${p.img}" alt="${p.title}" class="w-full h-52 object-cover" />
+                    <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">PROJECT ${p.no}</span>
+                  </div>
+                  <div class="p-4 space-y-2 flex-1 flex flex-col justify-between">
+                    <div>
+                      <div class="flex justify-between text-[11px] font-mono" style="color:${t.muted};"><span>${p.cat}</span><span style="color:${t.text};">${p.area}</span></div>
+                      <div class="text-base font-bold mt-1" style="color:${t.text};">${p.title}</div>
+                    </div>
+                    <div class="text-[11px] font-mono pt-2" style="border-top:1px solid ${t.border}; color:${t.accent};">자세히 보기 →</div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      // 6. 21:9 시네마 스펙시트형 (현재 index.html)
+      if (state.layout === 'cinema21') {
+        return `<div class="space-y-8">` + PROJECTS.slice(0, 3).map(p => `
+          <div class="space-y-3">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div class="flex items-baseline gap-2.5">
+                <span class="text-2xl font-black font-mono" style="color:${t.accent};">${p.no}.</span>
+                <span class="text-lg font-bold" style="color:${t.text};">${p.title}</span>
+              </div>
+              <span class="text-xs font-mono px-2.5 py-1" style="background:${t.chipBg}; color:${t.chipText}; border-radius:${r.badge};">${p.area} · ${p.time}</span>
+            </div>
+            <div class="relative overflow-hidden" style="border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <img src="${p.img}" alt="${p.title}" class="w-full aspect-[21/9] object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">${p.cat}</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 p-4 text-xs" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.btn};">
+              <div><div class="font-mono font-bold mb-1" style="color:${t.muted};">CONCEPT</div><div style="color:${t.text};">${p.concept}</div></div>
+              <div><div class="font-mono font-bold mb-1" style="color:${t.muted};">2D CAD</div><div class="font-mono" style="color:${t.accent};">평면 · 천장 · 입면 도면 보기 →</div></div>
+              <div><div class="font-mono font-bold mb-1" style="color:${t.muted};">TOOLS</div><div style="color:${t.text};">${p.tools}</div></div>
+            </div>
+          </div>
+        `).join('') + `</div>`;
+      }
+
+      // 7. 에디토리얼 매거진형
+      if (state.layout === 'editorial') {
+        const first = renderCard(PROJECTS[0], t, r, 'h-64 sm:h-80');
+        const rest = PROJECTS.slice(1).map(p => renderCard(p, t, r, 'h-48')).join('');
+        return `<div class="space-y-4">${first}<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">${rest}</div></div>`;
+      }
+
+      // 8. 건축 아카이브 그리드형
+      if (state.layout === 'archive') {
+        const rows = PROJECTS.map(p => `
+          <div class="overflow-hidden flex flex-col" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+            <div class="relative">
+              <img src="${p.img}" alt="${p.title}" class="w-full h-48 object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">NO.${p.no}</span>
+            </div>
+            <div class="p-4 space-y-2">
+              <div class="flex flex-wrap justify-between gap-2 text-xs font-mono pb-2" style="border-bottom:1px dashed ${t.border}; color:${t.muted};">
+                <span>${p.cat}</span>
+                <span style="color:${t.text};">${p.area} · ${p.time}</span>
+              </div>
+              <div class="text-base font-bold" style="color:${t.text};">${p.title}</div>
+            </div>
+          </div>
+        `).join('');
+        return `<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">${rows}</div>`;
+      }
+
+      // 9. 7:5 1열 쇼케이스형
+      if (state.layout === 'showcase') {
+        const stack = PROJECTS.map(p => `
+          <div class="grid grid-cols-1 lg:grid-cols-12 overflow-hidden" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+            <div class="lg:col-span-7 relative">
+              <img src="${p.img}" alt="${p.title}" class="w-full h-56 sm:h-64 object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono font-bold" style="${getAccentStyle(t)} border-radius:${r.badge};">PROJECT ${p.no}</span>
+            </div>
+            <div class="lg:col-span-5 p-6 flex flex-col justify-between gap-3">
+              <div class="space-y-2">
+                <div class="flex flex-wrap justify-between gap-2 text-xs font-mono" style="color:${t.muted};">
+                  <span>${p.cat}</span>
+                  <span style="color:${t.text};">${p.area}</span>
+                </div>
+                <div class="text-lg font-bold" style="color:${t.text};">${p.title}</div>
+                <div class="text-xs" style="color:${t.muted};">${p.concept}</div>
+              </div>
+              <div class="text-xs font-mono font-semibold" style="color:${t.accent};">도면 &amp; 3D 자세히 보기 →</div>
+            </div>
+          </div>
+        `).join('');
+        return `<div class="space-y-4">${stack}</div>`;
+      }
+
+      return '';
+    }
+
+    function renderPreview() {
+      const t = THEMES.find(x => x.id === state.theme);
+      const l = LAYOUTS.find(x => x.id === state.layout);
+      const h = HEROES.find(x => x.id === state.hero);
+      const r = getRadius();
+      const b = BTN_STYLES.find(x => x.id === state.btnStyle);
+
+      document.getElementById('combo-badge').textContent = `${l.name} · ${h.name} · ${t.name}`;
+      document.getElementById('summary-text').textContent = `${l.name} + ${h.name} + ${t.name} (${r.name} / ${b.name})`;
+
+      const canvas = document.getElementById('preview-canvas');
+      canvas.className = `transition-smooth p-6 sm:p-10 ${t.gridClass}`;
+      canvas.style.backgroundColor = t.pageBg;
+
+      if (state.layout === 'sidebar') {
+        const cards = PROJECTS.map(p => renderCard(p, t, r, 'h-48')).join('');
+        canvas.innerHTML = `
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <aside class="lg:col-span-3 p-5 flex flex-col justify-between gap-6 self-start" style="background:${t.surface}; border:1px solid ${t.border}; border-radius:${r.card}; box-shadow:${r.shadow};">
+              <div class="space-y-2.5">
+                <div class="text-xs font-mono font-bold" style="color:${t.accent};">■ PORTFOLIO</div>
+                <div class="text-xl font-extrabold" style="color:${t.text};">원빈</div>
+                <div class="text-xs leading-relaxed" style="color:${t.muted};">신입 실내건축 디자이너<br/>실내건축기능사 보유</div>
+                <div class="pt-4 space-y-2 text-xs font-mono" style="border-top:1px solid ${t.border}; color:${t.text};">
+                  <div>→ 01. 홈 (Hero)</div>
+                  <div>→ 02. 프로젝트 (5)</div>
+                  <div>→ 03. 프로필 &amp; 툴</div>
+                  <div>→ 04. 이력서·PDF</div>
+                </div>
+              </div>
+              <div class="text-xs font-mono" style="color:${t.muted};">의정부 · CAD · SU · D5 · AI</div>
+            </aside>
+            <main class="lg:col-span-9">
+              ${renderHero(t, r)}
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">${cards}</div>
+            </main>
+          </div>
+        `;
+      } else {
+        canvas.innerHTML = `
+          <header class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-6 text-xs" style="border-bottom:1px solid ${t.border}; color:${t.text};">
+            <div class="font-mono font-bold tracking-wider text-sm">■ WONBIN PORTFOLIO</div>
+            <div class="flex items-center gap-4 font-mono" style="color:${t.muted};">
+              <span>WORKS (5)</span>
+              <span>PROFILE</span>
+              <span class="px-3 py-1 font-semibold" style="${getAccentStyle(t)} border-radius:${r.btn};">PDF 다운로드</span>
+            </div>
+          </header>
+          ${renderHero(t, r)}
+          ${renderProjects(t, r)}
+        `;
+      }
+    }
+
+    function renderControls() {
+      const makeBtn = (item, active, key, extraRight = '') => `
+        <button type="button" onclick="selectOpt('${key}','${item.id}')"
+          class="text-left px-3 py-2 rounded-lg border transition-smooth cursor-pointer ${
+            active
+              ? 'bg-stone-900 text-white border-stone-900 font-semibold shadow-sm'
+              : 'bg-stone-50 text-stone-800 border-stone-200 hover:bg-stone-100'
+          }">
+          <div class="flex items-center justify-between gap-2">
+            <span>${item.name}</span>
+            ${extraRight}
+          </div>
+          ${item.desc ? `<div class="text-[11px] opacity-75 font-normal mt-0.5">${item.desc}</div>` : ''}
+        </button>
+      `;
+
+      document.getElementById('layout-buttons').innerHTML = LAYOUTS.map(i => makeBtn(i, state.layout === i.id, 'layout')).join('');
+      document.getElementById('hero-buttons').innerHTML = HEROES.map(i => makeBtn(i, state.hero === i.id, 'hero')).join('');
+      document.getElementById('theme-buttons').innerHTML = THEMES.map(i => {
+        const sw = `<span class="flex items-center gap-1">${i.swatch.map(c => `<span class="inline-block w-3 h-3 rounded-full border border-black/20" style="background:${c}"></span>`).join('')}</span>`;
+        return makeBtn(i, state.theme === i.id, 'theme', sw);
+      }).join('');
+      document.getElementById('radius-buttons').innerHTML = RADII.map(i => `
+        <button type="button" onclick="selectOpt('radius','${i.id}')"
+          class="px-2 py-1.5 rounded-lg border text-center transition-smooth cursor-pointer ${
+            state.radius === i.id
+              ? 'bg-stone-900 text-white border-stone-900 font-semibold'
+              : 'bg-stone-50 text-stone-700 border-stone-200 hover:bg-stone-100'
+          }">${i.name}</button>
+      `).join('');
+      document.getElementById('btnstyle-buttons').innerHTML = BTN_STYLES.map(i => `
+        <button type="button" onclick="selectOpt('btnStyle','${i.id}')"
+          class="px-2 py-1.5 rounded-lg border text-center transition-smooth cursor-pointer ${
+            state.btnStyle === i.id
+              ? 'bg-stone-900 text-white border-stone-900 font-semibold'
+              : 'bg-stone-50 text-stone-700 border-stone-200 hover:bg-stone-100'
+          }">${i.name}</button>
+      `).join('');
+    }
+
+    function selectOpt(key, val) {
+      state[key] = val;
+      renderControls();
+      renderPreview();
+    }
+
+    function setActiveIndex(idx) {
+      state.activeIndexId = idx;
+      renderPreview();
+    }
+
+    renderControls();
+    renderPreview();
+  </script>
+</body>
+</html>
